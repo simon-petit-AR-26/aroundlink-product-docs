@@ -19,8 +19,9 @@ ya existe en otra parte. Cada entrada remite al objeto del que procede, y es ah�
 fecha se modifica — de lo contrario dos versiones del mismo vencimiento acabarían por
 contradecirse.
 
-La agenda **se abre en la cuadrícula del mes**. Alterna a una **vista de lista** cuando
-prefiere leerlo todo seguido, y filtra por:
+La agenda **se abre en la cuadrícula del mes**. Dos botones alternan entre la **vista de
+mes** y la **vista de lista**; en un día cargado, «+N more» abre la lista en ese mes.
+Usted filtra por:
 
 - **la familia** — Semestres, Campañas, Socios, Nominación, Acogida, Aplicación, Otros;
 - **la dirección** — salientes o entrantes;
@@ -28,6 +29,16 @@ prefiere leerlo todo seguido, y filtra por:
 
 Los filtros se acumulan, y la barra de filtros permanece a la vista mientras la lista se
 desplaza.
+
+**La vista de lista** lo ordena todo en una tabla: la fecha con su hora, el tipo, la
+institución concernida — un enlace a su ficha —, el título, el año académico y una columna
+**Due** que cuenta los días restantes, en rojo si hay retraso, en naranja a una semana. Las
+fechas se agrupan por mes, **Overdue** primero; un botón despliega las fechas pasadas,
+plegadas por defecto. Como toda lista, se ordena y elige sus columnas.
+
+![La agenda en vista de lista](../assets/screenshots/agenda-liste.png)
+
+*La vista de lista de la agenda: el retraso primero, luego cada mes, con la cuenta atrás de la columna Due.*
 
 También puede **añadir una fecha** a mano, para lo que no existe en ningún otro sitio: una
 reunión de comisión, un plazo interno.

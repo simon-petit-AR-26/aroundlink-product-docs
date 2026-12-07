@@ -27,7 +27,7 @@ and filters, and the table's footer counts what you see.
 
 ![Consolidated agreements list](../assets/screenshots/accords-liste.png)
 
-*Your 85 agreements, with the count per family under the title and the total places at the bottom.*
+*Your agreements, with the count per family under the title and the total places at the bottom.*
 
 **Acting on several agreements.** Tick rows: **Change status** deactivates them — they stop
 offering places and leave the students' search, nothing is deleted — or reactivates them.

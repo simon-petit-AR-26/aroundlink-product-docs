@@ -13,12 +13,15 @@ la fois.
 
 **Comment ça marche.** Chaque ligne est un étudiant. La liste se trie et se filtre
 sur toutes ses colonnes — niveau, campus, année, campagnes, tags, statut d'accès.
-Deux colonnes disent où en est son compte : **Access** — l'invitation est-elle partie —
-et **Connected** — s'en est-il servi.
+Presque tous les filtres acceptent **plusieurs valeurs à la fois** — deux nationalités,
+trois promotions, deux états de nomination — et proposent une valeur « vide » pour
+retrouver ce qui n'est pas renseigné. Deux colonnes disent où en est son compte :
+**Access** — l'invitation est-elle partie — et **Connected** — s'en est-il servi.
 
 En sélectionnant plusieurs étudiants, vous leur ouvrez les accès, posez ou retirez
 des tags, envoyez un e-mail, un message interne ou une relance — en une seule
-opération. La liste s'importe et s'exporte depuis un tableur.
+opération. **Select all N** étend la sélection à tout ce que les filtres retiennent,
+au-delà de la page affichée. La liste s'importe et s'exporte depuis un tableur.
 
 **Mobility status** montre **une pastille par campagne**, la plus récente d'abord : campagne,
 statut, période, destination, type d'accord — chaque élément dès qu'il est connu. Une

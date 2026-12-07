@@ -19,14 +19,25 @@ ciò che esiste già altrove. Ogni voce rimanda all'oggetto da cui proviene, ed 
 data si modifica — altrimenti due versioni della stessa scadenza finirebbero per
 contraddirsi.
 
-L'agenda **si apre sulla griglia del mese**. Passate a una **vista elenco** quando preferite
-leggere tutto di seguito, e filtrate per:
+L'agenda **si apre sulla griglia del mese**. Due pulsanti alternano tra la **vista mese** e
+la **vista elenco**; su un giorno carico, «+N more» apre l'elenco su quel mese. Filtrate
+per:
 
 - **la famiglia** — Semestri, Campagne, Partner, Nomina, Accoglienza, Applicazione, Altro;
 - **la direzione** — in uscita o in entrata;
 - **solo il vostro team**, per mettere da parte ciò che non vi riguarda.
 
 I filtri si cumulano, e la barra dei filtri resta sotto gli occhi mentre l'elenco scorre.
+
+**La vista elenco** dispone tutto in tabella: la data con la sua ora, il tipo, l'istituto
+interessato — un link alla sua scheda —, il titolo, l'anno accademico e una colonna **Due**
+che conta i giorni restanti, in rosso se in ritardo, in arancione a una settimana. Le date
+si raggruppano per mese, **Overdue** in testa; un pulsante dispiega le date passate, chiuse
+per impostazione predefinita. Come ogni elenco, si ordina e sceglie le sue colonne.
+
+![L'agenda in vista elenco](../assets/screenshots/agenda-liste.png)
+
+*La vista elenco dell'agenda: il ritardo prima, poi ogni mese, con il conto alla rovescia della colonna Due.*
 
 Potete anche **aggiungere una data** a mano, per ciò che non esiste altrove: una riunione di
 commissione, una scadenza interna.

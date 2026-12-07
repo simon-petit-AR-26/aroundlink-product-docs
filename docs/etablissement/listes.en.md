@@ -24,6 +24,18 @@ filters on**.
 
 *The "Filters · Institutions" window, over the list: tick a country, the table updates behind it.*
 
+**The address follows your reading.** The search, the sort, the page and the page size are
+written into the page's address: reload, go back or send the link to a colleague, and the
+list is found in the same place.
+
+**Selecting beyond the page.** While a selection is under way, the action bar offers
+**Select all N**: it extends the selection to everything the filters keep, not just the
+rows on screen — to tag, remind or write to the whole batch at once.
+
+**Empty or filtered, the list says so.** A truly empty list says so plainly; a list emptied
+by the search or the filters announces it and offers **Clear filters** to bring everything
+back in one click.
+
 ## Saving a view
 
 The bookmark icon saves what you see — columns, filters and sort — under a name: **Save
@@ -47,12 +59,12 @@ size** in card view: S, M or L.
 
 *Outgoing students as cards: photo, name, cohort, nationality and status, then the chosen columns.*
 
-**Settings ▸ Account ▸ Display** sets, for each list, how it opens: as a list or as cards, the
+**Settings ▸ Institution ▸ Display** sets, for each list, how it opens: as a list or as cards, the
 row height, the card size. This setting is personal and stays in your browser.
 
 ![The Display setting](../assets/screenshots/parametres-display.png)
 
-*Settings ▸ Account ▸ Display: for each list, the opening view, the row height and the card size.*
+*Settings ▸ Institution ▸ Display: for each list, the opening view, the row height and the card size.*
 
 ## Filling an empty cell
 

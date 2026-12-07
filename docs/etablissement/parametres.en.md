@@ -5,6 +5,12 @@ structure (campuses, organizational units, academic levels), team and permission
 management, the user directory, personalised working views, and the connection to
 external systems. It is the control centre of the international relations office.
 
+**Finding your way around.** The main families — Account, Institution, Documents,
+Workflows, Integrations, Imports, Connectors, EWP, History — form the tab bar at the
+top. Inside a family, sub-sections are picked in a **left side pane** that stays
+visible while you work; the breadcrumb always says where you are, and every screen's
+address can be shared as is.
+
 ## Campuses
 
 **What it's for.** Declare your institution's campuses (name, city, country, one
@@ -84,6 +90,11 @@ Plugging it in happens elsewhere — on a campaign or on a welcome session. Ever
 detailed on the [Mobility paths](parcours.md) page, and a **guide** sits next to the
 workshop in the tool.
 
+The **student follow-up** of a path is no longer read here: it lives where you track
+mobilities — a campaign's **Mobility** tab for outgoing students, **Incoming ▸ Mobility**
+for incoming ones. On those boards, the path's name leads back to its editor; an old
+follow-up link opens the path's editor directly.
+
 ## Connectors: email, calendar, API
 
 **What it's for.** Bringing together in one place the three ways of linking AroundLink to
@@ -137,7 +148,11 @@ anything is written.
    fields are marked.
 3. **Review before importing** — each row: ready, in error or to decide. Cells can be fixed
    on the spot. An unknown value is **never created without your say-so**. For a duplicate,
-   you choose to fill empty fields only, to replace, or to create a new record.
+   you choose to fill empty fields only, to replace, or to create a new record. When the
+   faulty value names something of yours — a partner, a campus, a level, a period, a tag —
+   the screen offers to **pick the right record from your own list**, with a search; if the
+   same value appears on several rows, one checkbox fixes them all at once, and you can
+   always type another value instead.
 4. **Import N rows**. Above 500 rows, the import runs in the background: a notification and
    an email tell you when it ends.
 

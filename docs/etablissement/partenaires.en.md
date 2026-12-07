@@ -240,6 +240,35 @@ it already carries. Three campuses therefore do not add three agreements.
     it, and its places would go with it. Switch it off first — the screen says so and
     refuses clearly. The deletion is then confirmed, and it is definitive.
 
+## The exchange balance with a partner
+
+**What it's for.** Answering, figures in hand, the question that opens every
+agreement review: *are we balanced with this partner?*
+
+**Who it's for.** <span class="al-audience">IRO manager / coordinator</span>
+
+**How it works.** On a partner's file, the **Agreements** tab carries a side pane:
+the list of its agreements, then **Balance** and **Students**.
+
+**Balance** draws one column per school year: one bar for your outgoing students, one
+for your incoming ones, each separating what the partner has **accepted** from what
+**awaits their decision**, with the number of planned places as a marker and the
+year's balance as a chip — "+2" when you send more than you receive. A menu narrows
+the reading to a single agreement.
+
+![A partner's exchange balance](../assets/screenshots/partenaire-balance.png)
+
+*One column per year: outgoing and incoming face to face, the planned-places line, and each year's balance as a chip.*
+
+**Students** lists the mobilities carried out with this partner, in both directions:
+the student, the direction, the year, the period, the agreement, the status. The list
+filters, sorts and exports, and each name opens the student's file.
+
+**Use case.**
+> Before renewing an agreement, the coordinator opens Balance: three years in a row
+> at "+3". She reaches the negotiation table asking for more incoming places, the
+> printed Students list in hand.
+
 ## Institution lookup (autocomplete)
 
 **What it's for.** Speed up data entry by suggesting known institutions as you

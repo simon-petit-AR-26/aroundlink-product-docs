@@ -25,6 +25,34 @@ classement de promotion lorsqu'ils ont été importés.
 > Avant de valider une nomination, le coordinateur ouvre la fiche pour vérifier le
 > niveau de langue et la moyenne de l'étudiant.
 
+### Un seul dossier, une année scolaire à la fois
+
+**À quoi ça sert.** Suivre un étudiant sur plusieurs années — une césure, un
+redoublement, deux mobilités à deux ans d'écart — sans dupliquer sa fiche ni
+mélanger les années.
+
+**Comment ça marche.** Sous les onglets, le sélecteur **School year** dit quelle
+année vous lisez ; la plus récente est marquée *latest*. Tout l'écran suit l'année
+choisie : niveau, promotion, mobilités, documents, contrat pédagogique, relevé de
+notes. **Add school year** ouvre une nouvelle année : elle démarre du dernier
+niveau et de la dernière promotion, que vous ajustez ensuite — les années passées
+restent telles quelles.
+
+À partir de deux années, la vue d'ensemble affiche le tableau **School years** :
+chaque ligne porte l'année, le niveau et les mobilités de cette année, avec un
+lien pour basculer. Dans la liste des étudiants, la colonne **Year** se filtre sur
+plusieurs années ; quand ce filtre est posé, ouvrir une ligne ouvre la fiche sur
+l'année de la ligne.
+
+![Le sélecteur d'année scolaire d'une fiche étudiant](../assets/screenshots/etudiant-annees.png)
+
+*Le tableau School years d'une fiche sur deux années : l'année lue est marquée « Viewing », l'autre porte sa mobilité et se rejoint d'un clic.*
+
+**Cas d'usage.**
+> Une étudiante partie un semestre en licence repart en master. Le bureau ajoute
+> l'année en cours d'un clic : la mobilité de licence reste lisible dans son année,
+> et la nouvelle candidature démarre sur un profil propre.
+
 ### L'onglet Mobility
 
 **À quoi ça sert.** Répondre, en ouvrant un dossier, à la question qu'on se pose
