@@ -24,6 +24,18 @@ tout à zéro. La fermer **garde les filtres actifs**.
 
 *La fenêtre « Filters · Institutions », posée sur la liste : on coche un pays, le tableau se met à jour derrière.*
 
+**L'adresse suit votre lecture.** La recherche, le tri, la page et le nombre de lignes par
+page s'écrivent dans l'adresse de la page : rechargez, revenez en arrière ou envoyez le lien
+à un collègue, il retrouve la liste au même endroit.
+
+**Sélectionner au-delà de la page.** Quand une sélection est en cours, la barre d'actions
+propose **Select all N** : elle étend la sélection à tout ce que les filtres retiennent, pas
+seulement aux lignes affichées — pour taguer, relancer ou écrire à tout le lot d'un coup.
+
+**Vide ou filtré, la liste le dit.** Une liste réellement vide le dit simplement ; une liste
+vidée par la recherche ou les filtres l'annonce et propose **Clear filters** pour tout
+réafficher d'un clic.
+
 ## Enregistrer une vue
 
 L'icône de signet enregistre ce que vous voyez — colonnes, filtres et tri — sous un nom :
@@ -48,13 +60,13 @@ En bas à droite, à côté de la pagination, vous réglez la **hauteur des lign
 
 *Les sortants en cartes : la photo, le nom, la promotion, la nationalité et le statut, puis les colonnes choisies.*
 
-**Paramètres ▸ Account ▸ Display** fixe, pour chaque liste, comment elle s'ouvre : en liste
-ou en cartes, la hauteur des lignes, la taille des cartes. Ce réglage vous est personnel et
-reste propre à votre navigateur.
+**Paramètres ▸ Institution ▸ Display** fixe, pour chaque liste, comment elle s'ouvre : en
+liste ou en cartes, la hauteur des lignes, la taille des cartes. Ce réglage vous est
+personnel et reste propre à votre navigateur.
 
 ![Le réglage Display](../assets/screenshots/parametres-display.png)
 
-*Settings ▸ Account ▸ Display : pour chaque liste, la vue d'ouverture, la hauteur des lignes et la taille des cartes.*
+*Settings ▸ Institution ▸ Display : pour chaque liste, la vue d'ouverture, la hauteur des lignes et la taille des cartes.*
 
 ## Remplir une case vide
 

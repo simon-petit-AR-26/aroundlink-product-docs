@@ -186,7 +186,7 @@ Le même avis se modère à trois endroits, et la décision est la même :
 
 ![Modération des avis](../assets/screenshots/mon-etablissement-avis.png)
 
-*Les avis, répartis entre en attente, acceptés et refusés. Chaque avis porte son thème, sa note et son auteur, et vous choisissez de l'accepter en interne, de l'accepter et de le publier, ou de le refuser.*
+*Les avis, répartis entre en attente, acceptés et refusés. Chaque avis dit de quel établissement il parle — « About: Your Institution » ou le nom de la destination — et les onglets séparent ceux qui portent sur vous de ceux écrits par vos étudiants.*
 
 **Cas d'usage.**
 > Un étudiant de retour d'Antalya laisse un avis 4 étoiles avec photos ; le

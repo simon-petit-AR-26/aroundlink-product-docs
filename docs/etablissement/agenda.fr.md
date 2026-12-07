@@ -19,8 +19,9 @@ assemble ce qui existe déjà ailleurs. Chaque entrée renvoie à l'objet dont e
 c'est là que la date se modifie — sinon deux versions de la même échéance finiraient par se
 contredire.
 
-L'agenda **s'ouvre sur la grille du mois**. Vous basculez vers une **vue liste** quand
-vous préférez tout lire d'affilée, et vous filtrez sur :
+L'agenda **s'ouvre sur la grille du mois**. Deux boutons basculent entre la **vue mois**
+et la **vue liste** ; sur un jour chargé, « +N more » ouvre la liste sur ce mois. Vous
+filtrez sur :
 
 - **la famille** — Semestres, Campagnes, Partenaires, Nomination, Onboarding, Application,
   Autre ;
@@ -28,6 +29,16 @@ vous préférez tout lire d'affilée, et vous filtrez sur :
 - **votre équipe seule**, pour écarter ce qui ne vous concerne pas.
 
 Les filtres se cumulent, et la barre de filtres reste sous vos yeux quand la liste défile.
+
+**La vue liste** range tout en tableau : la date avec son heure, le type, l'établissement
+concerné — un lien vers sa fiche —, le titre, l'année scolaire et une colonne **Due** qui
+compte les jours restants, en rouge pour le retard, en orange à une semaine. Les dates se
+groupent par mois, **Overdue** en tête ; un bouton déroule les dates passées, repliées par
+défaut. Comme toute liste, elle se trie et choisit ses colonnes.
+
+![L'agenda en vue liste](../assets/screenshots/agenda-liste.png)
+
+*La vue liste de l'agenda : le retard d'abord, puis chaque mois, avec le compte à rebours de la colonne Due.*
 
 Vous pouvez aussi **ajouter une date** à la main, pour ce qui n'existe nulle part ailleurs :
 une réunion de commission, une date limite interne.

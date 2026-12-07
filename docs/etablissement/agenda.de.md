@@ -19,8 +19,9 @@ zusammen, was anderswo bereits besteht. Jeder Eintrag verweist auf das Objekt, a
 stammt, und dort wird der Termin geändert — sonst würden zwei Fassungen derselben Frist
 einander widersprechen.
 
-Der Kalender **öffnet sich in der Monatsraster-Ansicht**. In die **Listenansicht** wechseln
-Sie, wenn Sie alles hintereinander lesen möchten, und Sie filtern nach:
+Der Kalender **öffnet sich in der Monatsraster-Ansicht**. Zwei Schaltflächen wechseln
+zwischen **Monatsansicht** und **Listenansicht**; an einem vollen Tag öffnet „+N more"
+die Liste in diesem Monat. Sie filtern nach:
 
 - **der Familie** — Semester, Kampagnen, Partner, Nominierung, Onboarding, Anwendung,
   Sonstiges;
@@ -28,6 +29,17 @@ Sie, wenn Sie alles hintereinander lesen möchten, und Sie filtern nach:
 - **nur Ihrem Team**, um auszublenden, was Sie nicht betrifft.
 
 Die Filter wirken zusammen, und die Filterleiste bleibt im Blick, während die Liste scrollt.
+
+**Die Listenansicht** ordnet alles in einer Tabelle: das Datum mit seiner Uhrzeit, der Typ,
+die betroffene Hochschule — ein Link zu ihrer Akte —, der Titel, das Studienjahr und eine
+Spalte **Due**, die die verbleibenden Tage zählt, rot bei Verzug, orange ab einer Woche.
+Die Termine gruppieren sich nach Monat, **Overdue** zuerst; eine Schaltfläche klappt die
+vergangenen Termine aus, die standardmäßig eingeklappt sind. Wie jede Liste lässt sie sich
+sortieren und ihre Spalten wählen.
+
+![Der Kalender in der Listenansicht](../assets/screenshots/agenda-liste.png)
+
+*Die Listenansicht des Kalenders: der Verzug zuerst, dann jeder Monat, mit dem Countdown der Spalte Due.*
 
 Sie können auch **einen Termin von Hand hinzufügen**, für das, was nirgends sonst besteht:
 eine Kommissionssitzung, eine interne Frist.

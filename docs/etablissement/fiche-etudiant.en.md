@@ -24,6 +24,32 @@ information, their GPA and their cohort ranking where those have been imported.
 > Before confirming a nomination, the coordinator opens the file to check the
 > student's language level and GPA.
 
+### One file, one school year at a time
+
+**What it's for.** Following a student over several years — a gap year, a repeated
+year, two mobilities two years apart — without duplicating their file or mixing
+the years.
+
+**How it works.** Under the tabs, the **School year** selector says which year you
+are reading; the most recent is marked *latest*. The whole screen follows the chosen
+year: level, cohort, mobilities, documents, learning agreement, transcript.
+**Add school year** opens a new year: it starts from the latest level and cohort,
+which you then adjust — past years stay as they are.
+
+From two years on, the overview shows the **School years** table: each row carries
+the year, the level and that year's mobilities, with a link to switch. In the
+students list, the **Year** column filters on several years; while that filter is
+set, opening a row opens the file on the row's year.
+
+![A student file's school year selector](../assets/screenshots/etudiant-annees.png)
+
+*The School years table of a file over two years: the year being read is marked "Viewing", the other carries its mobility and is one click away.*
+
+**Use case.**
+> A student who left for one semester during her bachelor leaves again in her
+> master. The office adds the current year in one click: the bachelor mobility
+> stays readable in its year, and the new application starts on a clean profile.
+
 ### The Mobility tab
 
 **What it's for.** Answering, when you open a file, the question you actually ask:

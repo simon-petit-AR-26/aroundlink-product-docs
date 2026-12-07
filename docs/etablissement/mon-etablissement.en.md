@@ -179,7 +179,7 @@ The same review is moderated in three places, and the decision is the same:
 
 ![Moderating reviews](../assets/screenshots/mon-etablissement-avis.png)
 
-*The reviews, split between pending, accepted and refused. Each carries its topic, rating and author, and you choose to accept it internally, accept and publish it, or refuse it.*
+*The reviews, split between pending, accepted and refused. Each one says which institution it is about — "About: Your Institution" or the destination's name — and the tabs separate those about you from those written by your students.*
 
 **Use case.**
 > A student back from Antalya leaves a 4-star review with photos; the coordinator

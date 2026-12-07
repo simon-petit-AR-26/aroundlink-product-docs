@@ -19,8 +19,9 @@ exists elsewhere. Each entry links back to the object it comes from, and that is
 date is edited — otherwise two versions of the same deadline would end up contradicting
 each other.
 
-The agenda **opens on the month grid**. You switch to a **list view** when you would
-rather read everything in a row, and you filter on:
+The agenda **opens on the month grid**. Two buttons switch between the **month view**
+and the **list view**; on a busy day, "+N more" opens the list on that month. You
+filter on:
 
 - **the family** — Semesters, Campaigns, Partners, Nomination, Onboarding, Application,
   Other;
@@ -28,6 +29,16 @@ rather read everything in a row, and you filter on:
 - **your team only**, to set aside what does not concern you.
 
 Filters stack, and the filter bar stays in view as the list scrolls.
+
+**The list view** lays everything out as a table: the date with its time, the type, the
+institution concerned — a link to its file —, the title, the school year and a **Due**
+column counting the days left, red when overdue, orange within a week. Dates group by
+month, **Overdue** first; a button unfolds past dates, folded by default. Like any list,
+it sorts and picks its columns.
+
+![The agenda in list view](../assets/screenshots/agenda-liste.png)
+
+*The agenda's list view: overdue first, then each month, with the Due column's countdown.*
 
 You can also **add a date** by hand, for what exists nowhere else: a committee meeting, an
 internal deadline.

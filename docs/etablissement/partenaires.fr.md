@@ -253,6 +253,35 @@ chacune annonçant ce qu'elle porte déjà. Trois campus n'ajoutent donc pas tro
     choisir, et ses places partiraient avec elle. Éteignez-la d'abord — l'écran le dit et
     refuse clairement. La suppression se confirme ensuite, et elle est définitive.
 
+## La balance des échanges avec un partenaire
+
+**À quoi ça sert.** Répondre, chiffres à l'appui, à la question qui ouvre chaque
+revue d'accord : *sommes-nous à l'équilibre avec ce partenaire ?*
+
+**Pour qui.** <span class="al-audience">gestionnaire RI / coordinateur</span>
+
+**Comment ça marche.** Sur la fiche d'un partenaire, l'onglet **Agreements** porte un
+volet latéral : la liste de ses accords, puis **Balance** et **Students**.
+
+**Balance** dessine une colonne par année scolaire : une barre pour vos sortants, une
+pour vos entrants, chacune séparant ce que le partenaire a **accepté** de ce qui
+**attend sa décision**, avec le nombre de places prévues en repère et le solde de
+l'année en pastille — « +2 » quand vous envoyez plus que vous ne recevez. Un menu
+restreint la lecture à un seul accord.
+
+![La balance des échanges d'un partenaire](../assets/screenshots/partenaire-balance.png)
+
+*Une colonne par année : sortants et entrants face à face, le trait des places prévues, et le solde de chaque année en pastille.*
+
+**Students** liste les mobilités réalisées avec ce partenaire, dans les deux sens :
+l'étudiant, la direction, l'année, la période, l'accord, le statut. La liste se
+filtre, se trie et s'exporte, et chaque nom ouvre le dossier de l'étudiant.
+
+**Cas d'usage.**
+> Avant de renouveler un accord, la coordinatrice ouvre Balance : trois années
+> d'affilée à « +3 ». Elle arrive à la table de négociation en demandant plus de
+> places entrantes, la liste Students imprimée à l'appui.
+
 ## Recherche d'établissement (autocomplétion)
 
 **À quoi ça sert.** Accélérer la saisie en suggérant des établissements connus au

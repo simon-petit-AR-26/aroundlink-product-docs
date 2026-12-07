@@ -27,7 +27,7 @@ année. Chaque colonne se trie et se filtre, et le bas du tableau compte ce que 
 
 ![Liste consolidée des accords](../assets/screenshots/accords-liste.png)
 
-*Vos 85 accords, avec le compte par famille sous le titre et le total des places en bas.*
+*Vos accords, avec le compte par famille sous le titre et le total des places en bas.*
 
 **Agir sur plusieurs accords.** Cochez des lignes : **Change status** les désactive — ils
 n'offrent plus de places et quittent la recherche des étudiants, rien n'est supprimé — ou les

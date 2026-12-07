@@ -6,6 +6,12 @@ de l'équipe et de ses droits, l'annuaire des utilisateurs, les vues de travail
 personnalisées et la connexion aux systèmes externes. C'est le centre de contrôle
 du bureau des relations internationales.
 
+**Comment on s'y déplace.** Les grandes familles — Account, Institution, Documents,
+Workflows, Integrations, Imports, Connectors, EWP, History — forment la barre d'onglets
+du haut. À l'intérieur d'une famille, les sous-sections se choisissent dans un **volet
+latéral gauche**, qui reste visible pendant que vous travaillez ; le fil d'Ariane
+rappelle toujours où vous êtes, et l'adresse de chaque écran se partage telle quelle.
+
 ## Campus
 
 **À quoi ça sert.** Déclarer les campus de votre établissement (nom, ville, pays,
@@ -91,6 +97,11 @@ l'archive. Le branchement, lui, se fait ailleurs — sur une campagne ou sur une
 d'accueil. Tout est détaillé sur la page [Parcours de mobilité](parcours.md), et un
 **guide** est posé à côté de l'atelier dans l'outil.
 
+Le **suivi des étudiants** d'un parcours ne se lit plus ici : il vit là où vous suivez
+les mobilités — l'onglet **Mobility** d'une campagne pour les sortants,
+**Incoming ▸ Mobility** pour les entrants. Sur ces tableaux, le nom du parcours ramène
+à son éditeur ; un ancien lien de suivi ouvre directement l'éditeur du parcours.
+
 ## Connectors : e-mail, calendrier, API
 
 **À quoi ça sert.** Réunir au même endroit les trois façons de relier AroundLink à ce
@@ -146,7 +157,11 @@ liste. Quatre étapes :
 3. **Review before importing** — chaque ligne : prête, en erreur ou à trancher. Les cellules
    se corrigent sur place. Une valeur inconnue n'est **jamais créée sans votre accord**. Pour
    un doublon, vous choisissez de ne remplir que les champs vides, de remplacer, ou de créer
-   une nouvelle fiche.
+   une nouvelle fiche. Quand la valeur en défaut désigne quelque chose qui vous appartient —
+   un partenaire, un campus, un niveau, une période, un tag — l'écran propose de **choisir
+   la bonne fiche dans votre propre liste**, avec une recherche ; si la même valeur revient
+   sur plusieurs lignes, une case corrige toutes ces lignes d'un coup, et vous pouvez
+   toujours taper une autre valeur à la place.
 4. **Import N rows**. Au-delà de 500 lignes, l'import tourne en arrière-plan : une
    notification et un e-mail vous préviennent à la fin.
 
