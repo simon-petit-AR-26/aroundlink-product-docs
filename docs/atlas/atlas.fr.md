@@ -58,6 +58,19 @@ votre recherche.
 
 *La page d'un partenaire qui a publié la sienne : ses photos, ses campus, son catalogue, et à droite ses prochaines échéances et les avis d'étudiants.*
 
+**Ce que l'établissement a déclaré.** Quand un établissement a complété sa page par le
+formulaire AroundLink et que sa fiche a été relue, une carte **Declared by the
+institution** — sous-titrée *Reviewed by AroundLink* — s'ajoute sous sa page : ses
+accréditations, ses langues d'enseignement, les tests de langue qu'il accepte, les
+niveaux qu'il accueille, et son calendrier — semestre d'automne et de printemps, chacun
+avec ses dates et ses échéances de nomination et de candidature. Le pied de carte,
+**Follow**, porte ses réseaux sociaux. Le bandeau le dit alors clairement : ce que
+l'établissement a déclaré a été relu, le reste vient des registres publics.
+
+![La carte du profil déclaré d'un établissement](../assets/screenshots/atlas-profil-declare.png)
+
+*Ce que l'établissement a déclaré, relu avant publication : calendrier, exigences de langue, niveaux accueillis.*
+
 **Lui demander de compléter sa page.** En haut de la page d'un établissement, une jauge
 **Page** dit où il en est, sur quatre éléments : coordonnées, dates de semestre, niveaux de
 langue, réseaux sociaux. Tant qu'elle n'est pas pleine, **Ask** ouvre *Ask to complete the

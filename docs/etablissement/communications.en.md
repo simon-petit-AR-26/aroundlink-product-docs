@@ -17,7 +17,10 @@ record.
 
 - the **audiences** — **Outgoing students (active)**, **Incoming students (active)**,
   **Partners (IROs of partner universities)** — and optional filters: **Campus**, **Student
-  status**, **Country**, with a recipient counter before sending;
+  status**, **Country** and **Partner tag**, with a recipient counter before sending.
+  **Partner tag** keeps only the recipients tied to a partner carrying one of the chosen
+  tags: outgoing students on a mobility there, incoming students coming from it, or the
+  partner itself — the field only appears if you have partner tags;
 - the **channels** — **In-app notification**, **Email**, **Dashboard pin**, **Direct
   message**.
 

@@ -39,6 +39,13 @@ départ se déposent dans **My profile ▸ Documents**, et ce que vous lui remet
 > Un étudiant nominé lit « Nomination sent — awaiting confirmation » ; trois semaines plus
 > tard, l'accueil confirme et sa to-do apparaît, avec le contact à qui écrire pour le logement.
 
+!!! note "Deux mobilités la même année ?"
+    Une rangée **Mobility** apparaît en tête de My exchange, du contrat pédagogique, du
+    relevé et de l'agenda : chaque mobilité a ses dates, son contrat, son relevé et sa
+    liste de tâches — l'étudiant prépare la seconde pendant la première. Les dates de son
+    école restent communes ; les échéances de l'université d'accueil suivent la mobilité
+    affichée.
+
 ### Sa liste de tâches
 
 **Comment ça marche.** La page porte **la to-do de sa mobilité** : les étapes du

@@ -289,6 +289,10 @@ The tab appears as soon as a place is held in the campaign. You can nominate a w
 selection in one go: the batch is processed in slices, its progress stays visible, and an
 interrupted batch resumes where it stopped instead of starting over.
 
+If the partner asked for your nominations through a [call](etudiants.md#answering-your-partners-calls),
+the window offers to answer it — or to nominate outside any call: your send lands in the
+right folder on their side.
+
 **What the partner receives.** A message **in your colours** — your logo, your name, the
 signature of the person following the file — listing the nominated students with their
 level, and nothing else. A nomination of eight students goes out as **one message**, not

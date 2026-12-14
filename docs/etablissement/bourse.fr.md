@@ -56,6 +56,10 @@ Des encarts signalent ce qui demande un geste : les dossiers trop versés, les d
 attendent leurs pièces de fin de mobilité (**Remind** relance les étudiants), et les
 documents qui ne servent plus et peuvent être supprimés.
 
+![L'écran d'un programme de bourse](../assets/screenshots/bourse-pipeline.png)
+
+*Les indicateurs du programme, la barre Pipeline et les dossiers colonne par colonne, de l'attribution à la clôture.*
+
 **Cas d'usage.**
 > En septembre, la responsable ouvre son programme : la barre Pipeline montre 12 dossiers
 > en « Advance to pay » dont le plus ancien attend depuis 9 jours. Un clic, et ce sont eux
@@ -110,6 +114,9 @@ Le statut se déduit de ces jalons et des versements, dans l'ordre : un dossier 
 versement ; passer outre demande un motif. Un versement enregistré ne se réécrit plus :
 pour le corriger, on recalcule la bourse.
 
+Le parcours de la bourse se lit aussi sur le **profil de l'étudiant** : une carte y
+suit l'avancement de son dossier, et une bourse annulée y reste lisible.
+
 Un dossier se **supprime** tant que rien n'a été versé ; ensuite, il s'**annule** (motif
 obligatoire) et peut être **rouvert**. Son **historique** dit qui a changé quoi, et quand.
 
@@ -145,9 +152,12 @@ approuve, qui vire.
 
 1. **Préparer.** **Payments ▸ New payment request** : avance ou solde, puis les dossiers à
    payer. Ceux qui ne peuvent pas l'être disent pourquoi (bloqué, déjà dans une demande,
-   dossier annulé). **Submit for approval** envoie la demande.
+   dossier annulé), et un **IBAN absent ou invalide** est signalé dès cette étape.
+   **Submit for approval** envoie la demande.
 2. **Approuver.** La personne qui porte la fonction **Payment approval** la voit dans
-   **Awaiting your approval**, puis **Approve** ou **Send back** avec un motif.
+   **Awaiting your approval**, puis **Approve** ou **Send back** avec un motif. Ni la
+   personne qui a préparé la demande ni celle qui l'a soumise ne peuvent l'approuver :
+   il faut un deuxième regard.
 3. **Virer.** Le comptable ouvre **Payments**, une rubrique à lui sous **Institution** : les
    lots approuvés à virer, avec bénéficiaire, IBAN, BIC, référence et montant. **Mark as
    paid** enregistre le virement, **Attach receipt** joint la preuve. Il ne voit aucun
@@ -161,7 +171,9 @@ approuve, qui vire.
 | **Approved** | à virer |
 | **Paid** | virée |
 
-L'étudiant est prévenu quand un versement est enregistré.
+L'étudiant est prévenu quand un versement est enregistré ; la personne qui a préparé
+la demande et celle qui l'a approuvée le sont à chaque virement, avec un résumé quand
+tout le lot est payé.
 
 **Cas d'usage.**
 > La gestionnaire prépare la demande des avances d'octobre, la directrice l'approuve, le
@@ -178,7 +190,8 @@ la main, et vérifier que les deux restent d'accord.
 
 - **Erasmus file** — pour tout le programme ou une sélection, au gabarit exact du
   Beneficiary Module. Un contrôle passe avant : les lignes qui seraient refusées sont
-  retenues, et un défaut bloquant empêche le téléchargement.
+  retenues — chaque donnée manquante pointe vers le dossier où la corriger — et un
+  défaut bloquant empêche le téléchargement.
 - **Mail merge file** — le fichier de publipostage des conventions ; les dossiers exportés
   passent en « Contract sent ».
 - **Export history** — quel fichier, par qui, quand.

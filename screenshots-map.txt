@@ -18,7 +18,7 @@ partenaire-informations.png	/institutions/:id	2026-12-07
 partenaire-cours.png	/my-institution/student-info/courses	2026-12-07
 partenaire-bibliotheque.png	/institutions/:id/student-info/library	2026-08-31
 places-matrice.png	/institutions/:id/iia-agreements/:id/places	2026-12-07
-bourse-pipeline.png	/bourse	2026-08-31
+bourse-pipeline.png	/bourse/:id	2026-12-14
 diffusion-nouveau-message.png	/diffusion	2026-12-07
 atlas-carte.png	/atlas	2026-12-07
 atlas-cartes.png	/atlas	2026-12-07
@@ -82,3 +82,7 @@ suivi-mobilite-tableau.png	/campaigns/:id/mobility	2026-12-07
 agenda-liste.png	/agenda	2026-12-07
 etudiant-annees.png	/students/:id	2026-12-07
 partenaire-balance.png	/institutions/:id/agreements/balance	2026-12-07
+appels-suivi.png	/students/incoming?tab=nominations	2026-12-14
+appels-repondre.png	/students/outgoing?tab=nominations	2026-12-14
+etudiant-multi-mobilite.png	/students/:id/documents	2026-12-14
+atlas-profil-declare.png	/atlas/:rorId	2026-12-14

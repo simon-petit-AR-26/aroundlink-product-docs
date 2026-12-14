@@ -256,6 +256,10 @@ for your incoming ones, each separating what the partner has **accepted** from w
 year's balance as a chip — "+2" when you send more than you receive. A menu narrows
 the reading to a single agreement.
 
+Three buttons — **All**, **Studies**, **Internships** — separate study exchanges from
+internships: each view keeps only the students of that mobility form and hides empty
+years; the planned-places marker only shows on **All**.
+
 ![A partner's exchange balance](../assets/screenshots/partenaire-balance.png)
 
 *One column per year: outgoing and incoming face to face, the planned-places line, and each year's balance as a chip.*

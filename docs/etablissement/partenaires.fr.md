@@ -269,6 +269,10 @@ pour vos entrants, chacune séparant ce que le partenaire a **accepté** de ce q
 l'année en pastille — « +2 » quand vous envoyez plus que vous ne recevez. Un menu
 restreint la lecture à un seul accord.
 
+Trois boutons — **All**, **Studies**, **Internships** — séparent les échanges d'études
+des stages : chaque vue ne garde que les étudiants de cette forme de mobilité et masque
+les années vides ; le repère des places prévues ne s'affiche que sur **All**.
+
 ![La balance des échanges d'un partenaire](../assets/screenshots/partenaire-balance.png)
 
 *Une colonne par année : sortants et entrants face à face, le trait des places prévues, et le solde de chaque année en pastille.*

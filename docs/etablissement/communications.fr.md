@@ -18,7 +18,11 @@ vous envoyez, et vous gardez une trace.
 
 - les **audiences** — **Outgoing students (active)**, **Incoming students (active)**,
   **Partners (IROs of partner universities)** — et des filtres facultatifs : **Campus**,
-  **Student status**, **Country**, avec un compteur de destinataires avant l'envoi ;
+  **Student status**, **Country** et **Partner tag**, avec un compteur de destinataires
+  avant l'envoi. **Partner tag** ne garde que les destinataires liés à un partenaire qui
+  porte l'une des étiquettes choisies : sortants en mobilité chez lui, entrants qui en
+  viennent, ou le partenaire lui-même — le champ n'apparaît que si vous avez des
+  étiquettes de partenaires ;
 - les **canaux** — **In-app notification**, **Email**, **Dashboard pin**, **Direct
   message**.
 

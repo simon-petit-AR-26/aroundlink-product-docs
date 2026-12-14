@@ -45,3 +45,33 @@ A + Accepted » ne retrouve pas un étudiant accepté dans une autre campagne.
     La nomination chez un partenaire ne part pas de cette liste : elle intervient
     depuis la [campagne](campagnes.md), une fois l'étudiant affecté à une
     destination.
+
+## Répondre aux appels de vos partenaires
+
+**À quoi ça sert.** Quand un partenaire vous demande vos nominations par un appel, tout se
+passe sur une seule page — plus de listes d'étudiants envoyées par e-mail.
+
+**Pour qui.** <span class="al-audience">gestionnaire RI / coordinateur</span>
+
+**Comment ça marche.** **Outgoing ▸ Calls** liste les appels reçus ; une pastille compte
+ceux qui attendent encore votre réponse. La page d'un appel rappelle ses périodes, sa date
+limite et l'accord concerné, puis vous composez votre liste dans **Students you nominate** :
+glissez vos étudiants, ajoutez-les un par un avec **Add a student**, ou déposez un fichier
+avec **Import a list**. **Send N nominations** envoie tout au partenaire.
+
+Votre liste change après l'envoi ? Corrigez-la et cliquez **Update your nominations** : le
+partenaire voit exactement la même chose que vous. Et si vous n'envoyez personne cette
+année, **No nomination this year** le lui dit proprement — ses relances s'arrêtent.
+
+Quand vous nominez depuis une [campagne](campagnes.md), la fenêtre vous propose de répondre
+à un appel en cours ou de nominer **hors appel** : la nomination arrive alors rangée dans le
+bon dossier chez le partenaire.
+
+![La page de réponse à un appel à nomination](../assets/screenshots/appels-repondre.png)
+
+*L'appel d'un partenaire : ses attentes à gauche, votre liste d'étudiants à nominer, et l'envoi en un clic.*
+
+**Cas d'usage.**
+> Un partenaire espagnol demande ses nominations pour l'automne. La coordinatrice glisse
+> ses quatre étudiants affectés, en ajoute un cinquième à la main, et envoie — le
+> partenaire est prévenu dans la minute.

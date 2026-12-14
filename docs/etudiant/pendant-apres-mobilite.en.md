@@ -39,6 +39,13 @@ The to-do tasks take them there.
 > A nominated student reads "Nomination sent — awaiting confirmation"; three weeks later
 > the host confirms and their to-do appears, with the contact to write to about housing.
 
+!!! note "Two mobilities in the same year?"
+    A **Mobility** row appears at the top of My exchange, the learning agreement, the
+    transcript and the agenda: each mobility has its own dates, agreement, transcript and
+    to-do list — the student prepares the next one while on the current one. Their
+    school's dates stay shared; the host university's deadlines follow the selected
+    mobility.
+
 ### Their task list
 
 **How it works.** The page carries **the to-do of their mobility**: the steps of the

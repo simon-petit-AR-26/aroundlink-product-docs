@@ -301,6 +301,10 @@ L'onglet apparaît dès qu'une place est tenue dans la campagne. Vous pouvez nom
 sélection d'un seul geste : le lot se traite par tranches, son avancement reste visible, et
 un lot interrompu reprend là où il s'est arrêté au lieu de repartir de zéro.
 
+Si le partenaire vous a demandé vos nominations par un [appel](etudiants.md#repondre-aux-appels-de-vos-partenaires),
+la fenêtre propose d'y répondre — ou de nominer hors appel : votre envoi arrive rangé dans
+le bon dossier chez lui.
+
 **Ce que reçoit le partenaire.** Un message **à vos couleurs** — votre logo, votre nom, la
 signature de la personne qui suit le dossier — qui liste les étudiants nommés avec leur
 niveau, et rien d'autre. Une nomination de huit étudiants part en **un seul message**, pas

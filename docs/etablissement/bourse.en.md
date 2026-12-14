@@ -55,6 +55,10 @@ Panels point out what needs action: overpaid files, files waiting on end-of-mobi
 documents (**Remind** chases the students), and documents no longer needed that can be
 deleted.
 
+![A grant programme's screen](../assets/screenshots/bourse-pipeline.png)
+
+*The programme's indicators, the Pipeline bar and the files column by column, from award to closure.*
+
 **Use case.**
 > In September, the head of office opens her programme: the Pipeline bar shows 12 files in
 > "Advance to pay", the oldest waiting for 9 days. One click and the list shows just those.
@@ -107,6 +111,9 @@ The status follows from those milestones and the payments, in order: a file only
 payment; overriding requires a reason. A recorded payment can no longer be rewritten: to
 correct it, you recalculate the grant.
 
+The grant's journey can also be read on the **student's profile**: a card follows the
+file's progress there, and a cancelled grant stays readable on it.
+
 A file can be **deleted** as long as nothing has been paid; after that it is **cancelled**
 (reason required) and can be **reopened**. Its **history** says who changed what, and when.
 
@@ -139,10 +146,13 @@ who transfers.
 **How it works.**
 
 1. **Prepare.** **Payments ▸ New payment request**: advance or balance, then the files to
-   pay. Those that cannot be paid say why (blocked, already in a request, file cancelled).
-   **Submit for approval** sends the request.
+   pay. Those that cannot be paid say why (blocked, already in a request, file cancelled),
+   and a **missing or invalid IBAN** is flagged at this very step. **Submit for
+   approval** sends the request.
 2. **Approve.** Whoever holds the **Payment approval** function sees it under **Awaiting
-   your approval**, then **Approve** or **Send back** with a reason.
+   your approval**, then **Approve** or **Send back** with a reason. Neither the person
+   who prepared the request nor the one who submitted it can approve it: a second pair
+   of eyes is required.
 3. **Transfer.** The accountant opens **Payments**, a section of their own under
    **Institution**: approved batches to transfer, with beneficiary, IBAN, BIC, reference and
    amount. **Mark as paid** records the transfer, **Attach receipt** adds the proof. They
@@ -156,7 +166,9 @@ who transfers.
 | **Approved** | to transfer |
 | **Paid** | transferred |
 
-The student is told when a payment is recorded.
+The student is told when a payment is recorded; the person who prepared the request
+and the one who approved it are told at each transfer, with a summary once the whole
+batch is paid.
 
 **Use case.**
 > The officer prepares October's advances request, the director approves it, the accountant
@@ -172,8 +184,9 @@ hand, and check the two stay in agreement.
 **How it works.** **Erasmus & mail merge** opens the export screen:
 
 - **Erasmus file** — for the whole programme or a selection, in the Beneficiary Module's
-  exact template. A check runs first: rows that would be rejected are held back, and a
-  blocking issue prevents the download.
+  exact template. A check runs first: rows that would be rejected are held back —
+  each missing piece of data points to the file where it can be fixed — and a blocking
+  issue prevents the download.
 - **Mail merge file** — the mail-merge file for grant agreements; exported files move to
   "Contract sent".
 - **Export history** — which file, by whom, when.

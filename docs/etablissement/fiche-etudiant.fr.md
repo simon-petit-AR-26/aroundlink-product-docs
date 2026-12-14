@@ -53,6 +53,33 @@ l'année de la ligne.
 > l'année en cours d'un clic : la mobilité de licence reste lisible dans son année,
 > et la nouvelle candidature démarre sur un profil propre.
 
+### Plusieurs mobilités la même année
+
+**À quoi ça sert.** Un étudiant qui part à l'automne chez un partenaire et au
+printemps chez un autre garde **un seul dossier** — chaque mobilité a ses dates,
+son contrat pédagogique, son relevé et ses documents.
+
+**Comment ça marche.** Dès qu'un étudiant a deux mobilités acceptées la même
+année, une rangée **Mobility** apparaît sous les onglets : chaque bouton porte
+l'établissement d'accueil et la période. Le choix suit de page en page. Les
+documents propres au séjour — certificats, relevé, logement, voyage, assurance,
+visa — appartiennent à la mobilité choisie ; tout le reste du dossier est
+partagé. Côté étudiant, le même sélecteur l'accompagne sur son espace : son
+contrat, son relevé et les échéances de l'université d'accueil suivent la
+mobilité affichée.
+
+Pour créer la seconde mobilité, la fenêtre **Nominate** propose un champ
+**Period** : laissez « Student's usual period », ou choisissez l'autre semestre.
+
+![Le sélecteur de mobilité d'une fiche étudiant](../assets/screenshots/etudiant-multi-mobilite.png)
+
+*Deux mobilités la même année : la rangée Mobility bascule la fiche de l'une à l'autre, documents compris.*
+
+**Cas d'usage.**
+> Un étudiant fait son automne à Riga et son printemps à Séville. Deux contrats
+> pédagogiques, deux relevés, deux jeux de documents — et toujours une seule
+> fiche, une seule identité, un seul historique.
+
 ### L'onglet Mobility
 
 **À quoi ça sert.** Répondre, en ouvrant un dossier, à la question qu'on se pose
