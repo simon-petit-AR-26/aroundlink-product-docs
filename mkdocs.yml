@@ -321,5 +321,6 @@ nav:
       - Architecture &amp; technologies: plateforme/architecture.md
       - Sécurité &amp; données: plateforme/securite.md
   - Annexes:
+      - Comment faire: annexes/comment-faire.md
       - Quand quelque chose ne passe pas: blocages.md
       - Glossaire: annexes/glossaire.md
