@@ -1,3 +1,10 @@
+---
+questions:
+  - Comment j'importe mes étudiants ?
+  - Comment j'ajoute un collègue et je lui donne un rôle ?
+  - Où je règle les périodes de mobilité ?
+  - Où je règle le délai de relance des nominations ?
+---
 # Paramètres & équipe
 
 Les **Paramètres** rassemblent la configuration administrative de votre

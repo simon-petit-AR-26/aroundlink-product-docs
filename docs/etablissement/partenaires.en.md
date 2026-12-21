@@ -1,3 +1,10 @@
+---
+questions:
+  - How do I add a partner?
+  - How do I hide a partner from my students?
+  - How do I merge two duplicate records?
+  - Where do I see whether exchanges are balanced with a partner?
+---
 # Institutions
 
 **International ▸ Institutions** gathers the institutions your office works with. The screen has

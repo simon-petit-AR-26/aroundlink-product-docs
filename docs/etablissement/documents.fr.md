@@ -37,7 +37,7 @@ types de documents, pour qu'un type inutile cesse d'apparaître sur la page de d
 
 **Pour qui.** <span class="al-audience">gestionnaire RI / coordinateur</span>
 
-**Comment ça marche.** Dans Paramètres → Documents, chaque type de document dispose d'un
+**Comment ça marche.** Dans **Paramètres ▸ Documents**, chaque type de document dispose d'un
 interrupteur ON/OFF enregistré par établissement.
 
 ![Choix des types de documents demandés](../assets/screenshots/parametres-types-documents.png)

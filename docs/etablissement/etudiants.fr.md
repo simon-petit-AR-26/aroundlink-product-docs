@@ -1,3 +1,9 @@
+---
+questions:
+  - Comment j'ouvre l'accès d'un étudiant ?
+  - Comment je réponds à l'appel d'un partenaire ?
+  - Comment j'envoie un message à une sélection d'étudiants ?
+---
 # Étudiants sortants
 
 Les étudiants que vous envoyez en mobilité. Ceux que vous accueillez ont

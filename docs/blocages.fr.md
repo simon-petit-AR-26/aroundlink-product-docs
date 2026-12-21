@@ -1,3 +1,10 @@
+---
+questions:
+  - Pourquoi ça ne marche pas ?
+  - Pourquoi ce bouton est grisé ?
+  - Mon étudiant ne voit pas sa campagne, pourquoi ?
+  - Le virement ne part pas, pourquoi ?
+---
 # Quand quelque chose ne passe pas
 
 Les situations qu'on rencontre vraiment, avec leur cause et ce qu'il faut faire. Elles ont

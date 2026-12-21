@@ -1,3 +1,10 @@
+---
+questions:
+  - How do I import my students?
+  - How do I add a colleague and give them a role?
+  - Where do I set the mobility periods?
+  - Where do I set the nomination reminder delay?
+---
 # Settings & team
 
 **Settings** bring together your institution's administrative configuration: its

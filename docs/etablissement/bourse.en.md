@@ -1,3 +1,13 @@
+---
+questions:
+  - How do I award a grant to a student?
+  - Why won't the transfer go out?
+  - Who validates a student's RIB?
+  - How do I pay an advance?
+  - How do I declare my students to the Beneficiary Module?
+  - Why is the balance held when everything is uploaded?
+  - How do I correct a transfer already recorded?
+---
 # Mobility grants
 
 Mobility grants handle the Erasmus+ financial side — and that of your other funding: your

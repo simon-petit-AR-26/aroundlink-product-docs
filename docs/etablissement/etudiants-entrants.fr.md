@@ -1,3 +1,10 @@
+---
+questions:
+  - Comment je demande leurs nominations à mes partenaires ?
+  - Comment j'importe une liste d'étudiants entrants ?
+  - Comment je sais qui a répondu à mon appel ?
+  - Un partenaire ne nomine personne cette année, comment il me le dit ?
+---
 # Étudiants entrants
 
 Les étudiants que vous accueillez, y compris ceux que vos partenaires vous nomment. Ceux que

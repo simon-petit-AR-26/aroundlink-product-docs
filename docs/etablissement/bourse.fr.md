@@ -1,3 +1,13 @@
+---
+questions:
+  - Comment j'attribue une bourse à un étudiant ?
+  - Pourquoi le virement ne part pas ?
+  - Qui valide le RIB d'un étudiant ?
+  - Comment je paie une avance ?
+  - Comment je déclare mes étudiants au Beneficiary Module ?
+  - Pourquoi le solde est bloqué alors que tout est déposé ?
+  - Comment je corrige un virement déjà enregistré ?
+---
 # Bourse de mobilité
 
 La bourse de mobilité gère le volet financier Erasmus+ — et celui de vos autres

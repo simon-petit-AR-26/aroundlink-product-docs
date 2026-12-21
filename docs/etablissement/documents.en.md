@@ -35,7 +35,7 @@ default, all types are active.
 
 **Who it's for.** <span class="al-audience">RI manager / coordinator</span>
 
-**How it works.** In Settings → Documents, each document type has an ON/OFF switch saved
+**How it works.** In **Settings ▸ Documents**, each document type has an ON/OFF switch saved
 per institution.
 
 ![Choosing which document types are requested](../assets/screenshots/parametres-types-documents.png)

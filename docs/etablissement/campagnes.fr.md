@@ -1,3 +1,11 @@
+---
+questions:
+  - Comment je crée une campagne ?
+  - Comment j'ouvre ma campagne aux étudiants ?
+  - Comment je lance l'affectation ?
+  - Pourquoi un étudiant ne voit aucune destination ?
+  - Comment je nomine mes étudiants chez un partenaire ?
+---
 # Campagnes de mobilité
 
 Le module Campagnes structure les sessions de candidature : les étudiants éligibles

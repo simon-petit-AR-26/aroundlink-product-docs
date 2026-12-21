@@ -1,3 +1,9 @@
+---
+questions:
+  - How do I open a student's access?
+  - How do I answer a partner's call?
+  - How do I message a selection of students?
+---
 # Outgoing students
 
 The students you send on mobility. The ones you host have [their own list](etudiants-entrants.md),

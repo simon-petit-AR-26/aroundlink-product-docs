@@ -1,3 +1,10 @@
+---
+questions:
+  - Why doesn't it work?
+  - Why is this button greyed out?
+  - My student can't see their campaign — why?
+  - The transfer won't go out — why?
+---
 # When something will not go through
 
 The situations you actually meet, with their cause and what to do. Almost all of them have

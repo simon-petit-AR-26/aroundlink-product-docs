@@ -1,3 +1,9 @@
+---
+questions:
+  - Où je vois tout le dossier d'un étudiant ?
+  - Un étudiant part deux fois dans l'année, comment je gère ?
+  - Comment j'ajoute une nouvelle année scolaire à un dossier ?
+---
 # Le dossier d'un étudiant
 
 Qu'il parte ou qu'il arrive, chaque étudiant a une fiche qui rassemble tout son dossier : son

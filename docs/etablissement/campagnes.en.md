@@ -1,3 +1,11 @@
+---
+questions:
+  - How do I create a campaign?
+  - How do I open my campaign to students?
+  - How do I run the allocation?
+  - Why does a student see no destination?
+  - How do I nominate my students to a partner?
+---
 # Mobility campaigns
 
 The Campaigns module structures application rounds: eligible students rank their

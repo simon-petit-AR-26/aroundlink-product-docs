@@ -1,3 +1,9 @@
+---
+questions:
+  - Where do I see a student's whole file?
+  - A student leaves twice in one year — how do I handle it?
+  - How do I add a new school year to a file?
+---
 # A student's record
 
 Outgoing or incoming, every student has a fiche gathering their whole file: identity,

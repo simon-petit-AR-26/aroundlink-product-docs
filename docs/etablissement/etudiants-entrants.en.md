@@ -1,3 +1,10 @@
+---
+questions:
+  - How do I ask my partners for their nominations?
+  - How do I import a list of incoming students?
+  - How do I know who answered my call?
+  - A partner is nominating nobody this year — how do they tell me?
+---
 # Incoming students
 
 The students you host, including those your partners nominate to you. The ones you send have

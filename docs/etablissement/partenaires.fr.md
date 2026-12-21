@@ -1,3 +1,10 @@
+---
+questions:
+  - Comment j'ajoute un partenaire ?
+  - Comment je masque un partenaire à mes étudiants ?
+  - Comment je fusionne deux fiches en double ?
+  - Où je vois si les échanges sont équilibrés avec un partenaire ?
+---
 # Institutions
 
 **International ▸ Institutions** rassemble les établissements avec lesquels votre bureau travaille.

@@ -59,6 +59,18 @@ Quatre mots pour quatre moments distincts d'un même dossier, dans cet ordre :
 | **Proposition** | L'outil la suggère, le coordinateur la confirme et l'envoie | Une destination qu'on lui offre, qu'il peut encore refuser |
 | **Affectation** | Le coordinateur, ou l'acceptation de l'étudiant | La destination retenue — le dossier a un siège |
 | **Nomination** | Le coordinateur, vers le partenaire | L'annonce officielle à l'établissement d'accueil |
+| **Atlas** | L'annuaire mondial des établissements, construit sur le registre public ROR : on y cherche un établissement même sans accord avec lui. Voir [Atlas](../atlas/atlas.md). |
+| **Appel à nomination** (*call*) | La demande qu'un établissement envoie à ses partenaires pour qu'ils lui nomment leurs étudiants, avec ses périodes et sa date limite. Voir [Étudiants entrants](../etablissement/etudiants-entrants.md). |
+| **Matchmaking** | Le tour d'affectation d'une campagne : l'outil place les étudiants sur les destinations selon leurs vœux, leur classement et les places disponibles. |
+| **Place planifiée** | Une place ouverte pour un profil précis — année, niveau, promotion, période. Un étudiant ne voit, et ne peut demander, qu'une destination où une place est planifiée **pour sa ligne**. |
+| **Campus** | Un site d'un établissement. Un partenaire multi-campus porte une fiche par campus, avec ses propres adresses et contacts. |
+| **Avance** | Le premier versement d'une bourse, avant le départ. |
+| **Solde** | Le second versement d'une bourse, après le retour — jamais payable avant la date de fin prévue de la mobilité. |
+| **RIB** | Le relevé d'identité bancaire que l'étudiant dépose avec son IBAN. Tant que le service bourse ne l'a pas validé, **aucun virement ne part**. |
+| **Trop-perçu** (*overpayment*) | L'écart quand un recalcul fait descendre la bourse sous ce qui a déjà été versé. À récupérer auprès de l'étudiant : l'outil ne reprend rien de lui-même. |
+| **Dérogation** (*override*) | Le fait de payer malgré une pièce manquante, contre un motif écrit qui reste affiché avec le nom de son auteur. |
+| **Enveloppe** (*allocation*) | La dotation d'un programme de bourse ; les **poches** en sont les sous-enveloppes par catégorie. |
+| **Next action** | La colonne de l'écran d'un programme de bourse qui dit, pour chaque dossier, le geste qui revient au service et son retard éventuel. |
 
 Un étudiant peut avoir cinq vœux, une proposition, une affectation et une nomination. Ce
 n'est pas la même chose à quatre endroits : c'est quatre étapes.
