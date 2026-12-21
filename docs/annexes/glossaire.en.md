@@ -43,6 +43,18 @@ The acronyms and terms you meet across AroundLink and international mobility.
 | **Direct assignment** | A campaign setting where the coordinator's decision creates the placement, without the student accepting. |
 | **Class rank** | Each student's imported rank in their cohort, which the matching round uses to serve students in order. |
 | **Multi-tenant (SaaS)** | The architecture where each client institution is isolated from others on a shared platform. |
+| **Atlas** | The world directory of institutions, built on the public ROR registry: you can look up an institution even without an agreement with it. See [Atlas](../atlas/atlas.md). |
+| **Call for nominations** | The request an institution sends its partners so they nominate their students, with its periods and its deadline. See [Incoming students](../etablissement/etudiants-entrants.md). |
+| **Matchmaking** | A campaign's allocation round: the tool places students on destinations according to their wishes, their ranking and the places available. |
+| **Planned place** | A place opened for a precise profile — year, level, cohort, period. A student only sees, and can only ask for, a destination where a place is planned **on their own line**. |
+| **Campus** | A site of an institution. A multi-campus partner carries one record per campus, with its own addresses and contacts. |
+| **Advance** | A grant's first instalment, before departure. |
+| **Balance** | A grant's second instalment, after the return — never payable before the mobility's planned end date. |
+| **RIB** | The bank details document the student uploads with their IBAN. Until the grants office validates it, **no transfer goes out**. |
+| **Overpayment** | The gap when a recalculation brings a grant below what has already been paid. To recover from the student: the tool takes nothing back on its own. |
+| **Override** | Paying despite a missing piece, against a written reason that stays on screen with its author's name. |
+| **Allocation** | A grant programme's envelope; **pockets** are its sub-envelopes by category. |
+| **Next action** | The column on a grant programme's screen that says, for each file, the move that is the office's and how late it is. |
 
 ## Words that get confused
 
@@ -59,18 +71,6 @@ Four words for four distinct moments of the same file, in this order:
 | **Proposal** | The tool suggests it, the coordinator confirms and sends it | A destination offered to them, which they can still decline |
 | **Placement** | The coordinator, or the student's acceptance | The destination retained — the file has a seat |
 | **Nomination** | The coordinator, towards the partner | The official announcement to the host institution |
-| **Atlas** | The world directory of institutions, built on the public ROR registry: you can look up an institution even without an agreement with it. See [Atlas](../atlas/atlas.md). |
-| **Call for nominations** | The request an institution sends its partners so they nominate their students, with its periods and its deadline. See [Incoming students](../etablissement/etudiants-entrants.md). |
-| **Matchmaking** | A campaign's allocation round: the tool places students on destinations according to their wishes, their ranking and the places available. |
-| **Planned place** | A place opened for a precise profile — year, level, cohort, period. A student only sees, and can only ask for, a destination where a place is planned **on their own line**. |
-| **Campus** | A site of an institution. A multi-campus partner carries one record per campus, with its own addresses and contacts. |
-| **Advance** | A grant's first instalment, before departure. |
-| **Balance** | A grant's second instalment, after the return — never payable before the mobility's planned end date. |
-| **RIB** | The bank details document the student uploads with their IBAN. Until the grants office validates it, **no transfer goes out**. |
-| **Overpayment** | The gap when a recalculation brings a grant below what has already been paid. To recover from the student: the tool takes nothing back on its own. |
-| **Override** | Paying despite a missing piece, against a written reason that stays on screen with its author's name. |
-| **Allocation** | A grant programme's envelope; **pockets** are its sub-envelopes by category. |
-| **Next action** | The column on a grant programme's screen that says, for each file, the move that is the office's and how late it is. |
 
 A student may have five wishes, one proposal, one placement and one nomination. It is not the
 same thing in four places: it is four steps.
