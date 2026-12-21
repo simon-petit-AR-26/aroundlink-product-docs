@@ -148,3 +148,59 @@ date is required too.
 
 Any component added or removed after validation asks for a justification. That is a
 requirement of the agreement, not a setting.
+
+## On the grant side
+
+### "The transfer won't go out"
+
+Four causes, in this order, and the screen always says which one.
+
+**No validated RIB.** The most frequent one. The student typed their IBAN, but nobody has
+compared the number with the document yet: the file reads **RIB to check**, and the
+transfer row, **RIB not validated**. Open the file, compare the IBAN with the uploaded RIB,
+and validate.
+
+**No IBAN at all**, or **an IBAN whose check digits fail** — *IBAN missing*, *IBAN
+invalid*. The student must type it, or correct it: you do not type it for them.
+
+**A piece is missing.** The instalment's tile lists what releases it, with an empty circle
+in front of whatever has not arrived. If you want to pay anyway, **Pay anyway (override)**
+allows it against a written reason — which stays on screen afterwards, with your name.
+
+**The stay is not over.** A balance is never payable before the mobility's planned end
+date, even with every piece in: the tile reads **After the stay**.
+
+### "I cannot approve this payment request"
+
+You either prepared it or sent it. Neither can approve it: a second pair of eyes is
+required. That is deliberate — it protects the school as much as it protects you.
+
+### "I cannot see the bank details in full"
+
+The IBAN stays masked for everyone; **Reveal** uncovers it for a minute, and the viewing is
+recorded with your name and the time. If the button does not appear, your role does not
+carry the **Bank details** function.
+
+### "This student is not in my file for the Agency"
+
+The **Declare to the Agency** page says so, at the top: *to complete first*. Each missing
+detail there is a named task — birth date, nationality, Erasmus+ months already done, means
+of transport — with the field to answer it right there.
+
+Two cases are not yours: a file **neither awarded nor cancelled** never goes in, and the
+identifiers only the Erasmus registry assigns to institutions are flagged **"AroundLink
+completes this. Nothing to do on your side."**
+
+### "The grant amount changed on its own"
+
+It was **recalculated**: a corrected departure or return date changes the funded duration,
+so the amount. The file says so at the top, with the old amount, the new one and the scale
+detail. If the new amount falls below what was already paid, the gap shows as an
+**overpayment** — to recover from the student; the tool takes nothing back on its own.
+
+### "The student says they never received the transfer"
+
+After each recorded payment, the student answers the question in their space. A "no" comes
+back in **Payments ▸ Reported by students** and in your programme's **Student says**
+column. Nine times out of ten it is the bank details: reopen the RIB before calling the
+bank.

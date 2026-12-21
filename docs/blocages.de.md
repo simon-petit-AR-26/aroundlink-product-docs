@@ -154,3 +154,62 @@ Datum des Tests Pflicht.
 
 Jeder nach der Freigabe hinzugefügte oder entfernte Bestandteil verlangt eine Begründung. Das
 ist eine Anforderung des Vertrags, keine Einstellung.
+
+## Rund um das Stipendium
+
+### „Die Überweisung geht nicht raus"
+
+Vier Ursachen, in dieser Reihenfolge, und der Bildschirm nennt immer die richtige.
+
+**Kein validierter RIB.** Die häufigste. Die Studentin hat ihre IBAN eingegeben, aber
+niemand hat die Nummer bisher mit dem Dokument verglichen: die Akte zeigt **RIB to check**,
+die Überweisungszeile **RIB not validated**. Öffnen Sie die Akte, vergleichen Sie die IBAN
+mit dem hochgeladenen RIB und validieren Sie.
+
+**Gar keine IBAN** oder **eine IBAN mit falscher Prüfziffer** — *IBAN missing*, *IBAN
+invalid*. Die Studentin muss sie eingeben oder korrigieren: Sie tippen sie nicht an ihrer
+Stelle.
+
+**Ein Dokument fehlt.** Das Feld der Rate listet auf, was sie freigibt, mit einem leeren
+Kreis vor allem, was nicht eingegangen ist. Wenn Sie dennoch zahlen wollen, erlaubt
+**Pay anyway (override)** dies gegen eine schriftliche Begründung — die anschließend mit
+Ihrem Namen sichtbar bleibt.
+
+**Der Aufenthalt ist nicht zu Ende.** Eine Restzahlung ist nie vor dem geplanten Enddatum
+der Mobilität fällig, auch wenn alle Dokumente vorliegen: das Feld zeigt **After the stay**.
+
+### „Ich kann diesen Zahlungsantrag nicht genehmigen"
+
+Sie haben ihn vorbereitet oder eingereicht. Beides schließt die Genehmigung aus: es braucht
+ein zweites Augenpaar. Das ist so gewollt — es schützt die Hochschule ebenso wie Sie.
+
+### „Ich sehe die Bankverbindung nicht vollständig"
+
+Die IBAN bleibt für alle maskiert; **Reveal** zeigt sie eine Minute lang, und der Zugriff
+wird mit Ihrem Namen und der Uhrzeit protokolliert. Erscheint die Schaltfläche nicht, trägt
+Ihre Rolle die Funktion **Bank details** nicht.
+
+### „Diese Studentin fehlt in meiner Datei für die Agentur"
+
+Die Seite **Declare to the Agency** sagt es oben: *to complete first*. Jede fehlende Angabe
+ist dort eine benannte Aufgabe — Geburtsdatum, Staatsangehörigkeit, bereits absolvierte
+Erasmus+-Monate, Verkehrsmittel — mit dem Feld, um direkt dort zu antworten.
+
+Zwei Fälle liegen nicht bei Ihnen: eine **weder bewilligte noch stornierte** Akte kommt nie
+in die Datei, und die Kennungen, die nur das Erasmus-Register den Einrichtungen zuteilt,
+sind mit **„AroundLink completes this. Nothing to do on your side."** gekennzeichnet.
+
+### „Der Stipendienbetrag hat sich von selbst geändert"
+
+Er wurde **neu berechnet**: ein korrigiertes Abreise- oder Rückkehrdatum ändert die
+geförderte Dauer und damit den Betrag. Die Akte sagt es oben, mit dem alten Betrag, dem
+neuen und der Herleitung aus dem Satz. Liegt der neue Betrag unter dem bereits Gezahlten,
+erscheint die Differenz als **Überzahlung** — bei der Studentin zurückzufordern; das
+Werkzeug holt nichts von selbst zurück.
+
+### „Die Studentin sagt, sie habe die Überweisung nicht erhalten"
+
+Nach jeder erfassten Zahlung beantwortet die Studentin die Frage in ihrem Bereich. Ein
+„Nein" taucht in **Payments ▸ Reported by students** und in der Spalte **Student says**
+Ihres Programms auf. In neun von zehn Fällen liegt es an der Bankverbindung: öffnen Sie den
+RIB erneut, bevor Sie die Bank anrufen.
