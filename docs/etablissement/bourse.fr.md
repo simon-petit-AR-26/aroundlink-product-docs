@@ -31,39 +31,36 @@ la choisit pas sur l'écran.
 
 ## L'écran d'un programme
 
-**À quoi ça sert.** Voir où en est l'argent et où en est chaque dossier, sur un seul écran.
+**À quoi ça sert.** Voir où en est l'argent, et surtout **ce qu'il reste à faire**, dossier
+par dossier.
 
 **Pour qui.** <span class="al-audience">service bourse / coordinateur RI</span>
 
-**Comment ça marche.** En tête, quatre indicateurs : **Agency allocation** (la dotation de
-l'agence), **Engaged (signed GA)**, **Paid (advances + balances)** et **Docs pending**.
-Si le programme est découpé en enveloppes, le tableau **Budget by category** donne pour
-chacune le prévu, l'engagé, le versé et le **reste**.
+**Comment ça marche.** En tête, l'enveloppe et ce qu'elle est devenue : **Allocation**, puis
+**Awarded** (attribué), **Engaged (signed)** (engagé par une convention signée), **Paid**
+(versé) et **Left to award** (ce qu'il reste à attribuer), chacun avec son pourcentage.
 
-La barre **Pipeline** compte les dossiers par statut et l'attente la plus ancienne ; un clic
-filtre la liste. Les dossiers se lisent en **Kanban** ou en **Table** :
+Sous la barre d'outils, un tableau donne une ligne par dossier :
 
-| Colonne | Statuts qu'elle regroupe |
+| Colonne | Ce qu'elle dit |
 |---|---|
-| **Before award** | To award, Zero grant, Waiting list |
-| **Contract** | Contract to generate, Contract sent, Contract signed |
-| **Advance** | Advance to pay, Advance paid |
-| **In mobility** | In mobility |
-| **Final documents** | Final documents expected, Certificate received, Balance to pay, Balance paid |
-| **Closed** | Closed |
+| **Status** | où en est le dossier : *To award*, *Contract to generate*, *Contract sent*, *Advance to pay*, *In mobility*, *Balance paid*, *Closed* |
+| **Documents** | une pastille par pièce demandée — verte quand elle est validée, rouge quand elle manque — et le compte, « 4/6 » |
+| **Student says** | ce que l'étudiant a répondu, et quand : *Applying*, ou *No answer yet* |
+| **Next action** | **le geste qui vous revient**, et son retard : « Waiting for the signed contract — 4 days late », « Advance to pay », « To award — or set aside » |
 
-Des encarts signalent ce qui demande un geste : les dossiers trop versés, les dossiers qui
-attendent leurs pièces de fin de mobilité (**Remind** relance les étudiants), et les
-documents qui ne servent plus et peuvent être supprimés.
+C'est **Next action** qui porte l'écran : plus besoin de deviner quel dossier appelle un
+geste, la colonne le dit, et le retard s'affiche en rouge. Le tri, les filtres et le choix
+des colonnes se règlent comme sur vos autres listes, et cocher des lignes fait apparaître la
+barre d'actions groupées.
 
-![L'écran d'un programme de bourse](../assets/screenshots/bourse-pipeline.png)
+![L'écran d'un programme de bourse](../assets/screenshots/bourse-programme.png)
 
-*Les indicateurs du programme, la barre Pipeline et les dossiers colonne par colonne, de l'attribution à la clôture.*
+*L'enveloppe en tête, puis chaque dossier avec ses pièces, ce que l'étudiant a répondu, et le geste qui reste à faire.*
 
 **Cas d'usage.**
-> En septembre, la responsable ouvre son programme : la barre Pipeline montre 12 dossiers
-> en « Advance to pay » dont le plus ancien attend depuis 9 jours. Un clic, et ce sont eux
-> que la liste affiche.
+> En arrivant le matin, la gestionnaire trie sur **Next action** : deux contrats à envoyer,
+> une avance à payer, et un relevé de notes en retard de sept jours. Sa journée est faite.
 
 ## Attribuer les bourses
 
@@ -101,28 +98,72 @@ de laisser passer.
 
 **Pour qui.** <span class="al-audience">service bourse</span>
 
-**Comment ça marche.** Le dossier porte le détail financier, les coordonnées bancaires, les
-documents et six jalons datés : **Grant Agreement signed**, **Learning Agreement signed**,
-**Arrival confirmed**, **Certificate of attendance**, **Transcript of Records**, **EU Survey
-received**.
+**Comment ça marche.** La fenêtre suit l'ordre du parcours : la **mobilité** (type, dates
+prévues, besoins particuliers, motif d'inclusion), puis le **montant** — **Suggest** le
+calcule depuis le barème —, puis **l'avance et le solde côte à côte**.
 
-Le statut se déduit de ces jalons et des versements, dans l'ordre : un dossier n'atteint
-**Closed** qu'après le versement du solde et la réception des pièces finales.
+Chacun de ces deux carrés est une **liste des pièces qui le débloquent** : une coche verte
+quand la pièce est validée, une horloge quand elle attend votre contrôle, un rond vide
+quand elle manque. Un clic sur une ligne descend jusqu'au document concerné. Le carré porte
+l'état du versement : *Ready to pay*, *Waiting*, *In request*, *Paid*, et aussi
+**RIB to check** ou **After the stay** quand c'est ce qui retient l'argent.
 
-**Les conditions de versement.** Chaque pièce peut, selon vos réglages, **ne rien bloquer**,
-**bloquer l'avance** ou **bloquer le solde**. Le dossier nomme ce qui manque pour chaque
-versement ; passer outre demande un motif. Un versement enregistré ne se réécrit plus :
-pour le corriger, on recalcule la bourse.
+Une fois payé, le carré dit **qui a payé et quand**, donne le justificatif bancaire à
+revoir ou télécharger, et affiche **la réponse de l'étudiant** : *Received, says the
+student*, *NOT received, says the student*, ou *Student hasn't confirmed*.
 
-Le parcours de la bourse se lit aussi sur le **profil de l'étudiant** : une carte y
-suit l'avancement de son dossier, et une bourse annulée y reste lisible.
+Vous pouvez passer outre un blocage — **Pay anyway (override)** — en écrivant pourquoi. Le
+manque reste affiché ensuite, avec votre nom et la date : rien ne disparaît.
+
+Plus bas, **une seule liste de documents**, groupée par étape du parcours, chacun avec son
+état et son déposant. Une pièce en attente se **valide ou se refuse depuis son aperçu** ; un
+refus demande un motif, que l'étudiant lit avant de redéposer. Une pièce que vous recevez
+par e-mail se dépose depuis le dossier, avec ses dates ; une ligne validée par le contrat
+pédagogique en ligne le dit — *Validated via Online Learning Agreement*.
 
 Un dossier se **supprime** tant que rien n'a été versé ; ensuite, il s'**annule** (motif
-obligatoire) et peut être **rouvert**. Son **historique** dit qui a changé quoi, et quand.
+obligatoire) et peut être **rouvert** : l'argent déjà versé reste aux comptes, le dossier
+quitte le circuit de paiement. Son **historique** dit qui a changé quoi, et quand.
+
+!!! tip "Le solde attend la fin du séjour"
+    Les pièces de fin de mobilité peuvent arriver en avance, **pas le solde** : il n'est
+    payable qu'une fois la date de fin prévue passée. D'ici là, le carré affiche
+    **After the stay**. Côté étudiant, la même attente se lit en clair : *Your mobility
+    ends — 14 Dec 2026*.
 
 **Cas d'usage.**
-> L'avance d'un étudiant reste bloquée : le dossier indique que le Learning Agreement n'est
-> pas signé. Il l'est le lendemain, et l'avance devient versable.
+> L'avance d'un étudiant reste bloquée : son carré indique que le contrat pédagogique n'est
+> pas signé. Il l'est le lendemain, la coche passe au vert, et l'avance devient payable.
+
+## Les coordonnées bancaires, et ce qu'elles commandent
+
+**À quoi ça sert.** Ne virer qu'à un compte vérifié, sans retaper un IBAN.
+
+**Pour qui.** <span class="al-audience">service bourse · étudiant</span>
+
+**Comment ça marche.** L'étudiant saisit lui-même son IBAN et dépose son RIB. Vous
+comparez l'un à l'autre, puis vous validez : la ligne porte alors **Validated** avec sa
+date et la mention « Entered by the student — checked against the RIB ». Tant qu'elle
+attend, le dossier affiche **RIB to check**.
+
+Ce n'est plus un réglage parmi d'autres : **aucun virement ne part sans RIB validé**. Là
+où un versement est retenu pour cette raison, l'écran le dit — « RIB not validated » —
+plutôt que de laisser chercher.
+
+Une fois le RIB validé, **l'étudiant ne peut plus changer son numéro** sans déposer un
+nouveau RIB : ce que vous avez vérifié ne bouge plus dans votre dos.
+
+L'IBAN ne s'affiche jamais en clair : il reste masqué, et **Reveal** le dévoile à la
+demande, pour une minute. Chaque fois que quelqu'un le révèle, **son nom et l'heure sont
+enregistrés**. L'étudiant, de son côté, relit ses propres coordonnées masquées.
+
+![Les coordonnées bancaires d'un dossier de bourse](../assets/screenshots/bourse-rib.png)
+
+*Le RIB validé : l'IBAN masqué, le titulaire, et la mention que toute révélation est tracée.*
+
+**Cas d'usage.**
+> Une étudiante dépose son RIB le lundi ; la gestionnaire compare, valide, et l'avance
+> devient payable le jour même — sans un seul chiffre retapé.
 
 ## Les barèmes et les règles
 
@@ -135,7 +176,11 @@ programme.
 durée financée, taux de séjour, barème de voyage, compléments, pourcentage d'avance,
 documents demandés, blocages de versement — avec ce qui s'écarte du réglage par défaut de la
 Commission —, relances (premier rappel après la fin de mobilité, puis tous les N jours) et
-clôture du programme.
+clôture du programme. Le RIB n'y figure plus : sa validation commande désormais tout
+versement, sans réglage à poser.
+
+Les règles qui valent pour toute l'école, elles, ont quitté le programme : elles vivent
+dans **Paramètres ▸ Institution ▸ Grants**.
 
 **Cas d'usage.**
 > Pour sa bourse régionale, l'école fixe l'avance à 70 % et décide que le relevé de notes
@@ -158,10 +203,13 @@ approuve, qui vire.
    **Awaiting your approval**, puis **Approve** ou **Send back** avec un motif. Ni la
    personne qui a préparé la demande ni celle qui l'a soumise ne peuvent l'approuver :
    il faut un deuxième regard.
-3. **Virer.** Le comptable ouvre **Payments**, une rubrique à lui sous **Institution** : les
-   lots approuvés à virer, avec bénéficiaire, IBAN, BIC, référence et montant. **Mark as
-   paid** enregistre le virement, **Attach receipt** joint la preuve. Il ne voit aucun
-   dossier d'étudiant.
+3. **Virer.** Le comptable ouvre **Payments**, une rubrique à lui sous **Institution** :
+   **une seule liste à plat**, une ligne par versement, avec l'étudiant et sa photo, le
+   versement concerné (*Advance* ou *Balance*), le montant, l'IBAN masqué et le titulaire —
+   tous deux copiables d'un clic — le RIB à télécharger, et le programme. Un virement
+   n'est marqué payé **qu'avec son justificatif bancaire** ; une fois enregistré, sa date
+   ou son justificatif se corrigent. Il ne voit aucun dossier d'étudiant, et la liste des
+   virements reste fermée aux approbateurs.
 
 | Statut d'une demande | |
 |---|---|
@@ -171,6 +219,14 @@ approuve, qui vire.
 | **Approved** | à virer |
 | **Paid** | virée |
 
+![L'écran des virements](../assets/screenshots/bourse-virements.png)
+
+*La liste des virements du comptable : l'étudiant, le versement, l'IBAN masqué, le titulaire et le RIB à télécharger.*
+
+En tête de **Payments**, deux boîtes : **To approve**, pour qui porte la fonction
+d'approbation, et **Reported by students** — les virements qu'un étudiant dit ne pas avoir
+reçus. Neuf fois sur dix, ce sont les coordonnées bancaires.
+
 L'étudiant est prévenu quand un versement est enregistré ; la personne qui a préparé
 la demande et celle qui l'a approuvée le sont à chaque virement, avec un résumé quand
 tout le lot est payé.
@@ -179,33 +235,57 @@ tout le lot est payé.
 > La gestionnaire prépare la demande des avances d'octobre, la directrice l'approuve, le
 > comptable vire et marque payé : les 14 dossiers passent en « Advance paid ».
 
-## Le Beneficiary Module de la Commission
+## Déclarer vos étudiants à l'Agence
 
-**À quoi ça sert.** Produire le fichier attendu par le Beneficiary Module sans le refaire à
-la main, et vérifier que les deux restent d'accord.
+**À quoi ça sert.** Produire le fichier du Beneficiary Module sans partir à la chasse aux
+données manquantes.
 
 **Pour qui.** <span class="al-audience">service bourse</span>
 
-**Comment ça marche.** **Erasmus & mail merge** ouvre l'écran d'export :
+**Comment ça marche.** **Declare to the Agency**, depuis l'écran du programme, ouvre une
+page construite autour d'un seul geste : **Download the Excel file**. À côté du bouton, le
+compte est dit sans détour — combien d'étudiants partent dans le fichier, combien sont
+**à compléter d'abord**, et combien **attendent AroundLink**.
 
-- **Erasmus file** — pour tout le programme ou une sélection, au gabarit exact du
-  Beneficiary Module. Un contrôle passe avant : les lignes qui seraient refusées sont
-  retenues — chaque donnée manquante pointe vers le dossier où la corriger — et un
-  défaut bloquant empêche le téléchargement.
-- **Mail merge file** — le fichier de publipostage des conventions ; les dossiers exportés
-  passent en « Contract sent ».
-- **Export history** — quel fichier, par qui, quand.
+Ce qui manque n'est plus une liste d'erreurs à déchiffrer : **chaque manque est une petite
+tâche**, nommée et chiffrée — « Add birth date · 1 student », « Add nationality »,
+« Add previous Erasmus+ months at this level », « Add means of transport » — avec, sous
+chacune, les étudiants concernés et **le champ pour répondre sur place**. Vous ne quittez
+pas la page.
 
-**Re-import BM file** relie vos dossiers aux identifiants d'activité du Beneficiary Module,
-et **Compare with BM** montre les écarts, en lecture seule, avec **Download the
-differences**. **Export**, sur l'écran du programme, ne donne que la liste affichée.
+Ce que vous ne pouvez pas remplir — les identifiants que seul le registre Erasmus attribue
+aux établissements — est signalé à part : **« AroundLink completes this. Nothing to do on
+your side. »** Et quand tous vos étudiants ont déjà leur numéro, une seule ligne verte le
+dit.
+
+Le fichier se télécharge après les départs, puis de nouveau après les retours : la seconde
+fois met à jour les mêmes étudiants. Deux dossiers ne peuvent pas porter le même numéro de
+Beneficiary Module dans un programme — l'export le refuse. **Check for changes made in the
+Beneficiary Module** compare ce que l'Agence a enregistré avec vos dossiers, et
+**Files already sent** garde l'historique.
+
+![La page de déclaration à l'Agence](../assets/screenshots/bourse-beneficiary-module.png)
+
+*Chaque donnée manquante devient une tâche, avec le champ pour y répondre sans quitter la page.*
 
 **Cas d'usage.**
-> Avant le rapport intermédiaire, la responsable compare son programme au Beneficiary
-> Module : deux montants diffèrent, elle les corrige et exporte le fichier Erasmus.
+> Avant le rapport intermédiaire, la responsable ouvre la page : trois dates de naissance
+> et deux moyens de transport à renseigner, qu'elle remplit en deux minutes dans les menus.
+> Le fichier part complet du premier coup.
 
 ## Côté étudiant
 
-L'onglet **Bourse** de son profil lui demande s'il candidate à une bourse Erasmus+
-(répondre non ne le sort pas d'Erasmus+), lui fait renseigner les détails de sa mobilité et
-déposer ses pièces, et lui montre sa bourse. Voir l'[espace étudiant](../etudiant/decouverte-candidature.md).
+L'onglet **Bourse** de sa mobilité tient sur un écran : en haut, les questions qui
+conditionnent le calcul — mois Erasmus+ déjà faits à ce niveau, moyen de transport, autres
+langues —, puis **le montant**, et en dessous **ses deux versements**, chacun avec la liste
+des pièces qui le débloquent, cochées à mesure.
+
+Quand un versement est enregistré, l'outil le lui demande franchement : *« Your balance of
+€474.90 was paid on 18 December 2026 — did you receive it? »*, avec **Yes, I received it**
+ou **No, something is wrong**. Sa réponse remonte dans votre colonne **Student says**.
+
+![L'onglet Bourse d'un étudiant](../assets/screenshots/bourse-etudiant-versements.png)
+
+*Ses deux versements, les pièces qui les débloquent, et la question posée après chaque virement.*
+
+Voir l'[espace étudiant](../etudiant/decouverte-candidature.md).

@@ -33,7 +33,11 @@ La barre d'outils, à droite de la recherche :
 
 Trois colonnes disent où en est chaque partenaire : **Agreement** (au moins un accord en
 cours, ou non), **Status** (**Active** / **Inactive**, avec son interrupteur) et **Student
-visibility** (**Visible** / **Hidden**). Le bas du tableau les compte : combien de
+visibility**, qui porte lui aussi **son interrupteur** : un clic sur la ligne suffit à
+montrer ou cacher un partenaire à vos étudiants. L'interrupteur se grise quand le
+partenaire est inactif — *Inactive — your students never see this partner, whatever this
+setting says* — sans perdre votre réglage pour le jour où il repasse actif. Le bas du
+tableau les compte : combien de
 partenaires dans votre base, combien d'actifs, combien visibles de vos étudiants.
 
 Cocher des lignes fait apparaître une barre d'actions en lot : **Tags**, **Student filters**,

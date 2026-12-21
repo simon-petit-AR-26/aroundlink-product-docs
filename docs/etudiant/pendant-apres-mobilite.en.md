@@ -89,7 +89,10 @@ mobility if their courses change.
 
 - **Building it.** They tick courses in the partner's catalogue, grouped by field, and see
   the ECTS total. A course missing from the catalogue can be **added**, then ticked. They
-  also enter their mobility dates and the language of instruction with its level.
+  also enter the language of instruction with its level. The **mobility period** is no
+  longer typed in: the **Mobility period** card carries the mobility's own dates — *From
+  your mobility* — and follows any correction until the agreement is signed. No more three
+  different periods for one departure.
 - **Saving or submitting.** The draft can be saved at any time. Submitting requires at least
   one course, valid dates and the language of instruction — the screen says what is missing
   before sending — and counts as their signature: the agreement moves to "Selected by

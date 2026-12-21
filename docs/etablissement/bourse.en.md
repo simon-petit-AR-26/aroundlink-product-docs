@@ -30,38 +30,35 @@ picked on the screen.
 
 ## A programme's screen
 
-**What it's for.** See where the money and each file stand, on one screen.
+**What it's for.** Seeing where the money stands, and above all **what is left to do**,
+file by file.
 
 **Who it's for.** <span class="al-audience">grants office / IRO coordinator</span>
 
-**How it works.** At the top, four figures: **Agency allocation**, **Engaged (signed GA)**,
-**Paid (advances + balances)** and **Docs pending**. If the programme is split into pockets,
-the **Budget by category** table gives each one's planned, committed, paid and
-**remaining** amounts.
+**How it works.** At the top, the envelope and what became of it: **Allocation**, then
+**Awarded**, **Engaged (signed)** (committed by a signed agreement), **Paid** and **Left to
+award**, each with its percentage.
 
-The **Pipeline** bar counts files by status and the oldest wait; a click filters the list.
-Files read as **Kanban** or **Table**:
+Under the toolbar, a table gives one row per file:
 
-| Column | Statuses it groups |
+| Column | What it says |
 |---|---|
-| **Before award** | To award, Zero grant, Waiting list |
-| **Contract** | Contract to generate, Contract sent, Contract signed |
-| **Advance** | Advance to pay, Advance paid |
-| **In mobility** | In mobility |
-| **Final documents** | Final documents expected, Certificate received, Balance to pay, Balance paid |
-| **Closed** | Closed |
+| **Status** | where the file stands: *To award*, *Contract to generate*, *Contract sent*, *Advance to pay*, *In mobility*, *Balance paid*, *Closed* |
+| **Documents** | one dot per required piece — green once validated, red while missing — and the count, "4/6" |
+| **Student says** | what the student answered, and when: *Applying*, or *No answer yet* |
+| **Next action** | **the move that is yours**, and how late it is: "Waiting for the signed contract — 4 days late", "Advance to pay", "To award — or set aside" |
 
-Panels point out what needs action: overpaid files, files waiting on end-of-mobility
-documents (**Remind** chases the students), and documents no longer needed that can be
-deleted.
+**Next action** carries the screen: no more guessing which file needs a move, the column
+says it, and lateness shows in red. Sorting, filters and the choice of columns work as on
+your other lists, and ticking rows brings up the bulk-action bar.
 
-![A grant programme's screen](../assets/screenshots/bourse-pipeline.png)
+![A grant programme's screen](../assets/screenshots/bourse-programme.png)
 
-*The programme's indicators, the Pipeline bar and the files column by column, from award to closure.*
+*The envelope at the top, then each file with its pieces, what the student answered, and the move left to make.*
 
 **Use case.**
-> In September, the head of office opens her programme: the Pipeline bar shows 12 files in
-> "Advance to pay", the oldest waiting for 9 days. One click and the list shows just those.
+> Arriving in the morning, the officer sorts on **Next action**: two contracts to send, one
+> advance to pay, and a transcript seven days late. Her day is set.
 
 ## Awarding grants
 
@@ -98,28 +95,71 @@ instead of letting it through.
 
 **Who it's for.** <span class="al-audience">grants office</span>
 
-**How it works.** The file holds the financial details, bank details, documents and six
-dated milestones: **Grant Agreement signed**, **Learning Agreement signed**, **Arrival
-confirmed**, **Certificate of attendance**, **Transcript of Records**, **EU Survey
-received**.
+**How it works.** The window follows the journey: the **mobility** (type, planned dates,
+special needs, inclusion reason), then the **amount** — **Suggest** works it out from the
+scale — then **the advance and the balance side by side**.
 
-The status follows from those milestones and the payments, in order: a file only reaches
-**Closed** once the balance is paid and the final documents are in.
+Each of those two tiles is a **list of the pieces that release it**: a green tick once a
+piece is validated, a clock while it awaits your check, an empty circle while it is
+missing. Clicking a line scrolls down to the document itself. The tile carries the
+instalment's state: *Ready to pay*, *Waiting*, *In request*, *Paid*, and also **RIB to
+check** or **After the stay** when that is what holds the money.
 
-**Payment conditions.** Depending on your settings, each document can **block nothing**,
-**block the advance** or **block the balance**. The file names what is missing for each
-payment; overriding requires a reason. A recorded payment can no longer be rewritten: to
-correct it, you recalculate the grant.
+Once paid, the tile says **who paid and when**, offers the bank receipt to view or
+download, and shows **the student's answer**: *Received, says the student*, *NOT received,
+says the student*, or *Student hasn't confirmed*.
 
-The grant's journey can also be read on the **student's profile**: a card follows the
-file's progress there, and a cancelled grant stays readable on it.
+You can release a held payment — **Pay anyway (override)** — by writing why. The missing
+piece stays on screen afterwards, with your name and the date: nothing disappears.
+
+Below, **one single list of documents**, grouped by step of the journey, each with its state
+and who uploaded it. A pending piece is **validated or refused from its preview**; a refusal
+asks for a reason, which the student reads before uploading again. A piece you receive by
+email is uploaded from the file, with its dates; a line validated by the online learning
+agreement says so — *Validated via Online Learning Agreement*.
 
 A file can be **deleted** as long as nothing has been paid; after that it is **cancelled**
-(reason required) and can be **reopened**. Its **history** says who changed what, and when.
+(reason required) and can be **reopened**: money already paid stays in the accounts, the
+file leaves the payment circuit. Its **history** says who changed what, and when.
+
+!!! tip "The balance waits for the stay to be over"
+    End-of-mobility pieces may arrive early, **the balance may not**: it is payable only
+    once the planned end date has gone by. Until then the tile reads **After the stay**. On
+    the student's side the same wait is plain: *Your mobility ends — 14 Dec 2026*.
 
 **Use case.**
-> A student's advance stays blocked: the file shows the Learning Agreement is not signed. It
-> is signed the next day, and the advance becomes payable.
+> A student's advance stays blocked: its tile shows the learning agreement is not signed. It
+> is signed the next day, the tick turns green, and the advance becomes payable.
+
+## Bank details, and what they command
+
+**What it's for.** Transferring only to a checked account, without retyping an IBAN.
+
+**Who it's for.** <span class="al-audience">grants office · student</span>
+
+**How it works.** The student types their own IBAN and uploads their RIB. You compare one
+with the other, then validate: the line then reads **Validated** with its date and the note
+"Entered by the student — checked against the RIB". While it waits, the file shows **RIB to
+check**.
+
+This is no longer one setting among others: **no transfer goes out without a validated
+RIB**. Wherever a payment is held for that reason, the screen says so — "RIB not validated"
+— instead of leaving you to look for it.
+
+Once the RIB is validated, **the student can no longer change their number** without
+uploading a new RIB: what you checked does not move behind your back.
+
+The IBAN never shows in full: it stays masked, and **Reveal** uncovers it on demand, for a
+minute. Each time someone reveals it, **their name and the time are recorded**. The student,
+for their part, reads back their own details masked.
+
+![A grant file's bank details](../assets/screenshots/bourse-rib.png)
+
+*The validated RIB: the masked IBAN, the account holder, and the note that every reveal is traced.*
+
+**Use case.**
+> A student uploads her RIB on Monday; the officer compares, validates, and the advance
+> becomes payable the same day — without a single digit retyped.
 
 ## Rates and rules
 
@@ -130,7 +170,11 @@ A file can be **deleted** as long as nothing has been paid; after that it is **c
 **How it works.** **Rates** opens the programme's settings: budget and pockets, funded
 duration, stay rate, travel scale, top-ups, advance percentage, required documents, payment
 blocks — with what differs from the Commission's default —, reminders (first reminder after
-the end of mobility, then every N days) and closing the programme.
+the end of mobility, then every N days) and closing the programme. The RIB is no longer among them: its validation
+now commands every payment, with no setting to make.
+
+The rules that hold for the whole school have left the programme: they live in
+**Settings ▸ Institution ▸ Grants**.
 
 **Use case.**
 > For its regional grant, the school sets the advance at 70% and decides the transcript
@@ -154,9 +198,12 @@ who transfers.
    who prepared the request nor the one who submitted it can approve it: a second pair
    of eyes is required.
 3. **Transfer.** The accountant opens **Payments**, a section of their own under
-   **Institution**: approved batches to transfer, with beneficiary, IBAN, BIC, reference and
-   amount. **Mark as paid** records the transfer, **Attach receipt** adds the proof. They
-   see no student file.
+   **Institution**: **one single flat list**, one row per transfer, with the student and
+   their photo, the instalment (*Advance* or *Balance*), the amount, the masked IBAN and
+   the account holder — both copiable in one click — the RIB to download, and the
+   programme. A transfer is marked paid **only with its bank receipt**; once recorded, its
+   date or its receipt can be corrected. They see no student file, and the transfer list
+   stays closed to approvers.
 
 | Request status | |
 |---|---|
@@ -166,6 +213,14 @@ who transfers.
 | **Approved** | to transfer |
 | **Paid** | transferred |
 
+![The transfers screen](../assets/screenshots/bourse-virements.png)
+
+*The accountant's transfer list: the student, the instalment, the masked IBAN, the account holder and the RIB to download.*
+
+At the top of **Payments**, two boxes: **To approve**, for whoever holds the approval
+function, and **Reported by students** — the transfers a student says never arrived. Nine
+times out of ten, it is the bank details.
+
 The student is told when a payment is recorded; the person who prepared the request
 and the one who approved it are told at each transfer, with a summary once the whole
 batch is paid.
@@ -174,33 +229,54 @@ batch is paid.
 > The officer prepares October's advances request, the director approves it, the accountant
 > transfers and marks it paid: the 14 files move to "Advance paid".
 
-## The Commission's Beneficiary Module
+## Declaring your students to the Agency
 
-**What it's for.** Produce the file the Beneficiary Module expects without rebuilding it by
-hand, and check the two stay in agreement.
+**What it's for.** Producing the Beneficiary Module file without hunting for missing data.
 
 **Who it's for.** <span class="al-audience">grants office</span>
 
-**How it works.** **Erasmus & mail merge** opens the export screen:
+**How it works.** **Declare to the Agency**, from the programme screen, opens a page built
+around a single move: **Download the Excel file**. Next to the button, the count is plain —
+how many students go in the file, how many are **to complete first**, and how many are
+**waiting for AroundLink**.
 
-- **Erasmus file** — for the whole programme or a selection, in the Beneficiary Module's
-  exact template. A check runs first: rows that would be rejected are held back —
-  each missing piece of data points to the file where it can be fixed — and a blocking
-  issue prevents the download.
-- **Mail merge file** — the mail-merge file for grant agreements; exported files move to
-  "Contract sent".
-- **Export history** — which file, by whom, when.
+What is missing is no longer a list of errors to decipher: **each gap is a small task**,
+named and counted — "Add birth date · 1 student", "Add nationality", "Add previous Erasmus+
+months at this level", "Add means of transport" — with, underneath, the students concerned
+and **the field to answer right there**. You never leave the page.
 
-**Re-import BM file** links your files to the Beneficiary Module's activity IDs, and
-**Compare with BM** shows the differences, read-only, with **Download the differences**.
-**Export**, on the programme screen, only gives the list on screen.
+What you cannot fill in — the identifiers only the Erasmus registry assigns to institutions
+— is set apart: **"AroundLink completes this. Nothing to do on your side."** And when every
+student already has their number, one green line says so.
+
+The file is downloaded after departures, then again after returns: the second time updates
+the same students. Two files cannot carry the same Beneficiary Module ID within a
+programme — the export refuses it. **Check for changes made in the Beneficiary Module**
+compares what the Agency recorded with your files, and **Files already sent** keeps the
+history.
+
+![The declare-to-the-Agency page](../assets/screenshots/bourse-beneficiary-module.png)
+
+*Each missing detail becomes a task, with the field to answer it without leaving the page.*
 
 **Use case.**
-> Before the interim report, the head of office compares her programme with the Beneficiary
-> Module: two amounts differ, she fixes them and exports the Erasmus file.
+> Before the interim report, the head of office opens the page: three birth dates and two
+> means of transport to fill in, done in two minutes from the dropdowns. The file goes out
+> complete the first time.
 
 ## On the student side
 
-The **Bourse** tab of their profile asks whether they are applying for an Erasmus+ grant
-(saying no does not take them out of Erasmus+), has them enter their mobility details and
-upload their documents, and shows their grant. See the [student portal](../etudiant/decouverte-candidature.md).
+The **Bourse** tab of their mobility fits on one screen: at the top, the questions that
+drive the calculation — Erasmus+ months already done at this level, means of travel, other
+languages — then **the amount**, and below **their two instalments**, each with the list of
+pieces that release it, ticked as they come in.
+
+When a payment is recorded, the tool asks them plainly: *"Your balance of €474.90 was paid
+on 18 December 2026 — did you receive it?"*, with **Yes, I received it** or **No, something
+is wrong**. Their answer comes back in your **Student says** column.
+
+![A student's Bourse tab](../assets/screenshots/bourse-etudiant-versements.png)
+
+*Their two instalments, the pieces that release them, and the question asked after each transfer.*
+
+See the [student space](../etudiant/decouverte-candidature.md).

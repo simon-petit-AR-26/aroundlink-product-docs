@@ -90,7 +90,10 @@ le soumet, puis le fait évoluer pendant sa mobilité si ses cours changent.
 
 - **Composer.** Il coche ses cours dans le catalogue du partenaire, regroupés par domaine,
   et voit le total d'ECTS. Un cours absent du catalogue peut être **ajouté**, puis coché.
-  Il renseigne aussi ses dates de mobilité et la langue d'enseignement avec son niveau.
+  Il renseigne aussi la langue d'enseignement et son niveau. La **période de mobilité**,
+  elle, ne se saisit plus : la carte **Mobility period** reprend les dates de la mobilité —
+  *From your mobility* — et suit leur correction tant que le contrat n'est pas signé. Fini
+  les trois périodes différentes pour un même départ.
 - **Enregistrer ou soumettre.** Le brouillon s'enregistre à tout moment. La soumission
   demande au moins un cours, des dates valides et la langue d'enseignement — l'écran dit ce
   qui manque avant d'envoyer — et vaut sa signature : le contrat passe à « Sélectionné par
