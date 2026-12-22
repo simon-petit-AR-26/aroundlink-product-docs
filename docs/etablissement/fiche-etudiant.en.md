@@ -1,3 +1,9 @@
+---
+questions:
+  - Where do I see a student's whole file?
+  - A student leaves twice in one year — how do I handle it?
+  - How do I add a new school year to a file?
+---
 # A student's record
 
 Outgoing or incoming, every student has a fiche gathering their whole file: identity,
@@ -49,6 +55,33 @@ set, opening a row opens the file on the row's year.
 > A student who left for one semester during her bachelor leaves again in her
 > master. The office adds the current year in one click: the bachelor mobility
 > stays readable in its year, and the new application starts on a clean profile.
+
+### Several mobilities in the same year
+
+**What it's for.** A student leaving in autumn to one partner and in spring to
+another keeps **one single file** — each mobility has its dates, its learning
+agreement, its transcript and its documents.
+
+**How it works.** As soon as a student has two accepted mobilities in the same
+year, a **Mobility** row appears under the tabs: each button carries the host
+institution and the period. The choice follows from page to page. The documents
+tied to the stay — certificates, transcript, housing, travel, insurance, visa —
+belong to the selected mobility; everything else in the file is shared. On the
+student side, the same selector follows them across their space: their learning
+agreement, their transcript and the host university's deadlines follow the
+displayed mobility.
+
+To create the second mobility, the **Nominate** window offers a **Period**
+field: keep "Student's usual period", or pick the other semester.
+
+![A student file's mobility selector](../assets/screenshots/etudiant-multi-mobilite.png)
+
+*Two mobilities in the same year: the Mobility row switches the file from one to the other, documents included.*
+
+**Use case.**
+> A student spends his autumn in Riga and his spring in Seville. Two learning
+> agreements, two transcripts, two sets of documents — and still one file, one
+> identity, one history.
 
 ### The Mobility tab
 

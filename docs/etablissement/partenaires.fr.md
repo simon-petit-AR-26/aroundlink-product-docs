@@ -1,3 +1,10 @@
+---
+questions:
+  - Comment j'ajoute un partenaire ?
+  - Comment je masque un partenaire à mes étudiants ?
+  - Comment je fusionne deux fiches en double ?
+  - Où je vois si les échanges sont équilibrés avec un partenaire ?
+---
 # Institutions
 
 **International ▸ Institutions** rassemble les établissements avec lesquels votre bureau travaille.
@@ -33,7 +40,11 @@ La barre d'outils, à droite de la recherche :
 
 Trois colonnes disent où en est chaque partenaire : **Agreement** (au moins un accord en
 cours, ou non), **Status** (**Active** / **Inactive**, avec son interrupteur) et **Student
-visibility** (**Visible** / **Hidden**). Le bas du tableau les compte : combien de
+visibility**, qui porte lui aussi **son interrupteur** : un clic sur la ligne suffit à
+montrer ou cacher un partenaire à vos étudiants. L'interrupteur se grise quand le
+partenaire est inactif — *Inactive — your students never see this partner, whatever this
+setting says* — sans perdre votre réglage pour le jour où il repasse actif. Le bas du
+tableau les compte : combien de
 partenaires dans votre base, combien d'actifs, combien visibles de vos étudiants.
 
 Cocher des lignes fait apparaître une barre d'actions en lot : **Tags**, **Student filters**,
@@ -268,6 +279,10 @@ pour vos entrants, chacune séparant ce que le partenaire a **accepté** de ce q
 **attend sa décision**, avec le nombre de places prévues en repère et le solde de
 l'année en pastille — « +2 » quand vous envoyez plus que vous ne recevez. Un menu
 restreint la lecture à un seul accord.
+
+Trois boutons — **All**, **Studies**, **Internships** — séparent les échanges d'études
+des stages : chaque vue ne garde que les étudiants de cette forme de mobilité et masque
+les années vides ; le repère des places prévues ne s'affiche que sur **All**.
 
 ![La balance des échanges d'un partenaire](../assets/screenshots/partenaire-balance.png)
 

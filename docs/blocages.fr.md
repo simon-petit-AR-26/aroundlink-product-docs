@@ -1,3 +1,10 @@
+---
+questions:
+  - Pourquoi ça ne marche pas ?
+  - Pourquoi ce bouton est grisé ?
+  - Mon étudiant ne voit pas sa campagne, pourquoi ?
+  - Le virement ne part pas, pourquoi ?
+---
 # Quand quelque chose ne passe pas
 
 Les situations qu'on rencontre vraiment, avec leur cause et ce qu'il faut faire. Elles ont
@@ -151,3 +158,59 @@ date du test est aussi obligatoire.
 
 Tout composant ajouté ou retiré après validation demande une justification. C'est une
 exigence du contrat, pas un réglage.
+
+## Côté bourse
+
+### « Le virement ne part pas »
+
+Quatre causes, dans cet ordre, et l'écran dit toujours laquelle.
+
+**Pas de RIB validé.** C'est la plus fréquente. L'étudiant a saisi son IBAN, mais personne
+n'a encore comparé le numéro au document : le dossier affiche **RIB to check**, et la ligne
+du virement, **RIB not validated**. Ouvrez le dossier, comparez l'IBAN au RIB déposé, et
+validez.
+
+**Pas d'IBAN du tout**, ou **un IBAN dont la clé est fausse** — *IBAN missing*, *IBAN
+invalid*. L'étudiant doit le saisir, ou le corriger : vous ne le tapez pas à sa place.
+
+**Une pièce manque.** Le carré du versement liste ce qui le débloque, avec un rond vide
+devant ce qui n'est pas arrivé. Si vous voulez payer quand même, **Pay anyway (override)**
+le permet contre un motif écrit — qui reste affiché ensuite, avec votre nom.
+
+**Le séjour n'est pas fini.** Un solde n'est jamais payable avant la date de fin prévue de
+la mobilité, même si toutes les pièces sont là : le carré affiche **After the stay**.
+
+### « Je ne peux pas approuver cette demande de paiement »
+
+Vous l'avez préparée, ou vous l'avez envoyée. Ni l'un ni l'autre ne peut l'approuver : il
+faut un second regard. C'est voulu — c'est ce qui protège l'école autant que vous.
+
+### « Je ne vois pas les coordonnées bancaires en entier »
+
+L'IBAN reste masqué pour tout le monde ; **Reveal** le dévoile une minute, et la
+consultation est enregistrée avec votre nom et l'heure. Si le bouton n'apparaît pas, c'est
+que votre rôle ne porte pas la fonction **Bank details**.
+
+### « Cet étudiant n'apparaît pas dans mon fichier pour l'Agence »
+
+La page **Declare to the Agency** le dit, en haut : *à compléter d'abord*. Chaque donnée
+manquante y est une tâche nommée — date de naissance, nationalité, mois Erasmus+ déjà
+faits, moyen de transport — avec le champ pour répondre sur place.
+
+Deux cas ne viennent pas de vous : un dossier **ni attribué ni annulé** n'entre jamais dans
+le fichier, et les identifiants que seul le registre Erasmus attribue aux établissements
+sont signalés **« AroundLink completes this. Nothing to do on your side. »**
+
+### « Le montant de la bourse a changé tout seul »
+
+Il a été **recalculé** : une date de départ ou de retour corrigée change la durée financée,
+donc le montant. Le dossier le dit en tête, avec l'ancien montant, le nouveau et le détail
+du barème. Si le nouveau montant est inférieur à ce qui a déjà été versé, l'écart s'affiche
+comme **trop-perçu** — à récupérer auprès de l'étudiant, l'outil ne reprend rien tout seul.
+
+### « L'étudiant dit qu'il n'a pas reçu son virement »
+
+Après chaque versement enregistré, l'étudiant répond à la question dans son espace. Un
+« non » remonte dans **Payments ▸ Reported by students** et dans la colonne **Student
+says** de votre programme. Neuf fois sur dix, ce sont les coordonnées bancaires : rouvrez
+le RIB avant de relancer la banque.

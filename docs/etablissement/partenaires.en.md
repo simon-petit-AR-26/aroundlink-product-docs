@@ -1,3 +1,10 @@
+---
+questions:
+  - How do I add a partner?
+  - How do I hide a partner from my students?
+  - How do I merge two duplicate records?
+  - Where do I see whether exchanges are balanced with a partner?
+---
 # Institutions
 
 **International ▸ Institutions** gathers the institutions your office works with. The screen has
@@ -30,8 +37,11 @@ The toolbar, to the right of the search:
 - the "…" menu opens the **Trash**.
 
 Three columns say where each partner stands: **Agreement** (at least one running agreement,
-or not), **Status** (**Active** / **Inactive**, with its switch) and **Student visibility**
-(**Visible** / **Hidden**). The table's footer counts them: how many partners in your base,
+or not), **Status** (**Active** / **Inactive**, with its switch) and **Student visibility**,
+which now carries **its own switch** too: one click on the row shows or hides a partner
+from your students. The switch greys out while the partner is inactive — *Inactive — your
+students never see this partner, whatever this setting says* — without losing your setting
+for the day it goes active again. The table's footer counts them: how many partners in your base,
 how many active, how many visible to your students.
 
 Ticking rows brings up a bulk-action bar: **Tags**, **Student filters**, **Activate**,
@@ -255,6 +265,10 @@ for your incoming ones, each separating what the partner has **accepted** from w
 **awaits their decision**, with the number of planned places as a marker and the
 year's balance as a chip — "+2" when you send more than you receive. A menu narrows
 the reading to a single agreement.
+
+Three buttons — **All**, **Studies**, **Internships** — separate study exchanges from
+internships: each view keeps only the students of that mobility form and hides empty
+years; the planned-places marker only shows on **All**.
 
 ![A partner's exchange balance](../assets/screenshots/partenaire-balance.png)
 

@@ -1,3 +1,9 @@
+---
+questions:
+  - How do I open a student's access?
+  - How do I answer a partner's call?
+  - How do I message a selection of students?
+---
 # Outgoing students
 
 The students you send on mobility. The ones you host have [their own list](etudiants-entrants.md),
@@ -42,3 +48,33 @@ Accepted" does not find a student accepted in another campaign.
 !!! note "Nominating a student"
     Nominating to a partner does not start from this list: it happens from the
     [campaign](campagnes.md), once the student has been assigned to a destination.
+
+## Answering your partners' calls
+
+**What it is for.** When a partner asks for your nominations through a call, everything
+happens on one page — no more student lists sent by email.
+
+**Who it is for.** <span class="al-audience">IRO manager / coordinator</span>
+
+**How it works.** **Outgoing ▸ Calls** lists the calls you received; a badge counts those
+still waiting for your answer. A call's page recalls its periods, its deadline and the
+agreement involved, then you build your list in **Students you nominate**: drag your
+students in, add them one by one with **Add a student**, or drop a file with **Import a
+list**. **Send N nominations** sends everything to the partner.
+
+Your list changes after sending? Fix it and click **Update your nominations**: the partner
+sees exactly what you see. And if you are sending nobody this year, **No nomination this
+year** tells them cleanly — their reminders stop.
+
+When you nominate from a [campaign](campagnes.md), the window offers to answer an open
+call or to nominate **outside any call**: the nomination then lands in the right folder on
+the partner's side.
+
+![The answer page of a call for nominations](../assets/screenshots/appels-repondre.png)
+
+*A partner's call: what they expect on the left, your list of students to nominate, and the one-click send.*
+
+**Use case.**
+> A Spanish partner asks for its autumn nominations. The coordinator drags in her four
+> assigned students, adds a fifth by hand, and sends — the partner is notified within the
+> minute.

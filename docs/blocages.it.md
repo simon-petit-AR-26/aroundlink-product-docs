@@ -148,3 +148,61 @@ anche la data del test è obbligatoria.
 
 Ogni componente aggiunto o rimosso dopo la convalida richiede una giustificazione. È
 un'esigenza del contratto, non un'impostazione.
+
+## Lato borsa
+
+### «Il bonifico non parte»
+
+Quattro cause, in quest'ordine, e la schermata dice sempre quale.
+
+**Nessun RIB validato.** La più frequente. Lo studente ha inserito il suo IBAN, ma nessuno
+ha ancora confrontato il numero con il documento: la pratica mostra **RIB to check**, e la
+riga del bonifico, **RIB not validated**. Aprite la pratica, confrontate l'IBAN con il RIB
+caricato e validatelo.
+
+**Nessun IBAN**, oppure **un IBAN con chiave errata** — *IBAN missing*, *IBAN invalid*. Lo
+studente deve inserirlo o correggerlo: non lo digitate al suo posto.
+
+**Manca un documento.** Il riquadro della rata elenca ciò che la sblocca, con un cerchio
+vuoto davanti a quanto non è arrivato. Se volete pagare comunque, **Pay anyway (override)**
+lo consente a fronte di una motivazione scritta, che resta visibile in seguito con il vostro
+nome.
+
+**Il soggiorno non è finito.** Un saldo non è mai pagabile prima della data di fine prevista
+della mobilità, anche con tutti i documenti presenti: il riquadro mostra **After the stay**.
+
+### «Non riesco ad approvare questa richiesta di pagamento»
+
+L'avete preparata o inviata voi. Né l'una né l'altra cosa consente di approvarla: serve un
+secondo sguardo. È voluto: protegge la scuola tanto quanto voi.
+
+### «Non vedo le coordinate bancarie per intero»
+
+L'IBAN resta mascherato per tutti; **Reveal** lo svela per un minuto, e la consultazione
+viene registrata con il vostro nome e l'ora. Se il pulsante non compare, il vostro ruolo non
+porta la funzione **Bank details**.
+
+### «Questo studente non compare nel file per l'Agenzia»
+
+La pagina **Declare to the Agency** lo dice, in alto: *to complete first*. Ogni dato
+mancante è lì un compito con un nome — data di nascita, nazionalità, mesi Erasmus+ già
+svolti, mezzo di trasporto — con il campo per rispondere sul posto.
+
+Due casi non dipendono da voi: una pratica **né assegnata né annullata** non entra mai nel
+file, e gli identificativi che solo il registro Erasmus assegna agli istituti sono segnalati
+con **«AroundLink completes this. Nothing to do on your side.»**
+
+### «L'importo della borsa è cambiato da solo»
+
+È stato **ricalcolato**: una data di partenza o di rientro corretta cambia la durata
+finanziata, quindi l'importo. La pratica lo dice in alto, con l'importo precedente, quello
+nuovo e il dettaglio della tabella. Se il nuovo importo scende sotto quanto già versato, la
+differenza compare come **eccedenza versata**, da recuperare presso lo studente: lo
+strumento non riprende nulla da solo.
+
+### «Lo studente dice di non aver ricevuto il bonifico»
+
+Dopo ogni pagamento registrato, lo studente risponde alla domanda nel suo spazio. Un «no»
+risale in **Payments ▸ Reported by students** e nella colonna **Student says** del vostro
+programma. Nove volte su dieci sono le coordinate bancarie: riaprite il RIB prima di
+chiamare la banca.

@@ -1,3 +1,11 @@
+---
+questions:
+  - How do I create a campaign?
+  - How do I open my campaign to students?
+  - How do I run the allocation?
+  - Why does a student see no destination?
+  - How do I nominate my students to a partner?
+---
 # Mobility campaigns
 
 The Campaigns module structures application rounds: eligible students rank their
@@ -288,6 +296,10 @@ reason.
 The tab appears as soon as a place is held in the campaign. You can nominate a whole
 selection in one go: the batch is processed in slices, its progress stays visible, and an
 interrupted batch resumes where it stopped instead of starting over.
+
+If the partner asked for your nominations through a [call](etudiants.md#answering-your-partners-calls),
+the window offers to answer it — or to nominate outside any call: your send lands in the
+right folder on their side.
 
 **What the partner receives.** A message **in your colours** — your logo, your name, the
 signature of the person following the file — listing the nominated students with their

@@ -56,6 +56,19 @@ publishes itself and the public registries. **Back to the Atlas** returns to you
 
 *The page of a partner that published its own: its photos, campuses, catalogue, and on the right its next deadlines and student reviews.*
 
+**What the institution declared.** When an institution has completed its page through
+the AroundLink form and its profile has been reviewed, a **Declared by the institution**
+card — subtitled *Reviewed by AroundLink* — joins its page: its accreditations, its
+languages of instruction, the language tests it accepts, the study levels it welcomes,
+and its calendar — autumn and spring semester, each with its dates and its nomination and
+application deadlines. The card's footer, **Follow**, carries its social networks. The
+banner then says it plainly: what the institution declared was reviewed, the rest comes
+from public registries.
+
+![An institution's declared profile card](../assets/screenshots/atlas-profil-declare.png)
+
+*What the institution declared, reviewed before publication: calendar, language requirements, study levels welcomed.*
+
 **Asking it to complete its page.** At the top of an institution's page, a **Page** gauge
 shows where it stands, on four items: contact details, semester dates, language levels,
 social links. While it is not full, **Ask** opens *Ask to complete the page*: you pick one of

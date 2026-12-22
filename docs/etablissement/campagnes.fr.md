@@ -1,3 +1,11 @@
+---
+questions:
+  - Comment je crée une campagne ?
+  - Comment j'ouvre ma campagne aux étudiants ?
+  - Comment je lance l'affectation ?
+  - Pourquoi un étudiant ne voit aucune destination ?
+  - Comment je nomine mes étudiants chez un partenaire ?
+---
 # Campagnes de mobilité
 
 Le module Campagnes structure les sessions de candidature : les étudiants éligibles
@@ -300,6 +308,10 @@ un e-mail ou un appel. Un refus s'accompagne de son motif.
 L'onglet apparaît dès qu'une place est tenue dans la campagne. Vous pouvez nominer toute une
 sélection d'un seul geste : le lot se traite par tranches, son avancement reste visible, et
 un lot interrompu reprend là où il s'est arrêté au lieu de repartir de zéro.
+
+Si le partenaire vous a demandé vos nominations par un [appel](etudiants.md#repondre-aux-appels-de-vos-partenaires),
+la fenêtre propose d'y répondre — ou de nominer hors appel : votre envoi arrive rangé dans
+le bon dossier chez lui.
 
 **Ce que reçoit le partenaire.** Un message **à vos couleurs** — votre logo, votre nom, la
 signature de la personne qui suit le dossier — qui liste les étudiants nommés avec leur

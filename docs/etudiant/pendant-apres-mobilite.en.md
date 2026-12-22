@@ -39,6 +39,13 @@ The to-do tasks take them there.
 > A nominated student reads "Nomination sent — awaiting confirmation"; three weeks later
 > the host confirms and their to-do appears, with the contact to write to about housing.
 
+!!! note "Two mobilities in the same year?"
+    A **Mobility** row appears at the top of My exchange, the learning agreement, the
+    transcript and the agenda: each mobility has its own dates, agreement, transcript and
+    to-do list — the student prepares the next one while on the current one. Their
+    school's dates stay shared; the host university's deadlines follow the selected
+    mobility.
+
 ### Their task list
 
 **How it works.** The page carries **the to-do of their mobility**: the steps of the
@@ -82,7 +89,10 @@ mobility if their courses change.
 
 - **Building it.** They tick courses in the partner's catalogue, grouped by field, and see
   the ECTS total. A course missing from the catalogue can be **added**, then ticked. They
-  also enter their mobility dates and the language of instruction with its level.
+  also enter the language of instruction with its level. The **mobility period** is no
+  longer typed in: the **Mobility period** card carries the mobility's own dates — *From
+  your mobility* — and follows any correction until the agreement is signed. No more three
+  different periods for one departure.
 - **Saving or submitting.** The draft can be saved at any time. Submitting requires at least
   one course, valid dates and the language of instruction — the screen says what is missing
   before sending — and counts as their signature: the agreement moves to "Selected by

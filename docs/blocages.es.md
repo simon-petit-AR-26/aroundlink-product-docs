@@ -146,3 +146,61 @@ del examen también es obligatoria.
 
 Todo componente añadido o retirado tras la validación exige una justificación. Es una
 exigencia del contrato, no un ajuste.
+
+## Del lado de la beca
+
+### «La transferencia no sale»
+
+Cuatro causas, en este orden, y la pantalla siempre dice cuál.
+
+**No hay RIB validado.** La más frecuente. El estudiante ha introducido su IBAN, pero nadie
+ha comparado todavía el número con el documento: el expediente indica **RIB to check**, y la
+línea de la transferencia, **RIB not validated**. Abra el expediente, compare el IBAN con el
+RIB depositado y valídelo.
+
+**No hay IBAN**, o **el IBAN tiene una clave errónea** — *IBAN missing*, *IBAN invalid*. El
+estudiante debe introducirlo o corregirlo: usted no lo teclea en su lugar.
+
+**Falta un documento.** El recuadro del pago enumera lo que lo desbloquea, con un círculo
+vacío delante de lo que no ha llegado. Si aun así quiere pagar, **Pay anyway (override)** lo
+permite a cambio de un motivo escrito, que queda visible después con su nombre.
+
+**La estancia no ha terminado.** Un saldo nunca es pagadero antes de la fecha de fin
+prevista de la movilidad, aunque estén todos los documentos: el recuadro indica **After the
+stay**.
+
+### «No puedo aprobar esta solicitud de pago»
+
+Usted la ha preparado o la ha enviado. Ni lo uno ni lo otro permite aprobarla: hace falta
+una segunda mirada. Es intencionado: protege tanto a la escuela como a usted.
+
+### «No veo los datos bancarios completos»
+
+El IBAN permanece oculto para todos; **Reveal** lo muestra durante un minuto, y la consulta
+queda registrada con su nombre y la hora. Si el botón no aparece, su rol no tiene la función
+**Bank details**.
+
+### «Este estudiante no aparece en mi archivo para la Agencia»
+
+La página **Declare to the Agency** lo indica arriba: *to complete first*. Cada dato que
+falta es allí una tarea con nombre —fecha de nacimiento, nacionalidad, meses Erasmus+ ya
+realizados, medio de transporte— con el campo para responder allí mismo.
+
+Dos casos no dependen de usted: un expediente **ni concedido ni anulado** nunca entra en el
+archivo, y los identificadores que solo el registro Erasmus asigna a las instituciones se
+señalan con **«AroundLink completes this. Nothing to do on your side.»**
+
+### «El importe de la beca ha cambiado solo»
+
+Ha sido **recalculado**: una fecha de salida o de regreso corregida cambia la duración
+financiada y, por tanto, el importe. El expediente lo indica arriba, con el importe
+anterior, el nuevo y el detalle del baremo. Si el nuevo importe queda por debajo de lo ya
+pagado, la diferencia aparece como **exceso pagado**, a recuperar del estudiante: la
+herramienta no recupera nada por su cuenta.
+
+### «El estudiante dice que no ha recibido la transferencia»
+
+Después de cada pago registrado, el estudiante responde a la pregunta en su espacio. Un
+«no» aparece en **Payments ▸ Reported by students** y en la columna **Student says** de su
+programa. Nueve de cada diez veces son los datos bancarios: vuelva a abrir el RIB antes de
+llamar al banco.
