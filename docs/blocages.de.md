@@ -155,6 +155,24 @@ Datum des Tests Pflicht.
 Jeder nach der Freigabe hinzugefügte oder entfernte Bestandteil verlangt eine Begründung. Das
 ist eine Anforderung des Vertrags, keine Einstellung.
 
+### „Ich erhalte eine Nachricht von jemandem, der nicht in meinen Kontakten steht"
+
+Die Nachricht ist nicht verloren: Sie wartet, höchstens zwölf Monate. Es gibt zwei Wege, sie
+zuzuordnen.
+
+Aus Ihrem Postfach legt das **Outlook-Fenster** den Kontakt an, ohne die Nachricht zu
+verlassen: Vorname, Nachname und die Einrichtung, die es anhand der Domain der Adresse
+vorschlägt. Im Werkzeug listet die Seite
+[Kontakte](etablissement/contacts.md#die-personen-die-ihnen-geschrieben-haben) sie alle auf,
+und Sie bearbeiten sie auf einmal.
+
+In beiden Fällen finden sich die bereits ausgetauschten Nachrichten im Profil ein, sobald es
+angelegt ist.
+
+Lehnt das Fenster die Adresse ab, gehört sie **einer Kollegin oder einem Kollegen Ihrer
+eigenen Einrichtung**: Daraus einen Partnerkontakt zu machen, würde die Geschichte der
+Beziehung verwischen.
+
 ## Rund um das Stipendium
 
 ### „Die Überweisung geht nicht raus"

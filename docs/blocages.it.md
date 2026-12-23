@@ -149,6 +149,20 @@ anche la data del test è obbligatoria.
 Ogni componente aggiunto o rimosso dopo la convalida richiede una giustificazione. È
 un'esigenza del contratto, non un'impostazione.
 
+### «Ricevo un messaggio da una persona che non è tra i miei contatti»
+
+Il messaggio non è perso: attende, al massimo dodici mesi. Ci sono due modi per collegarlo.
+
+Dalla vostra posta, il **riquadro Outlook** crea il contatto senza uscire dal messaggio:
+nome, cognome e l'istituto che vi propone in base al dominio dell'indirizzo. Dallo strumento,
+la pagina [Contatti](etablissement/contacts.md#le-persone-che-vi-hanno-scritto) li elenca
+tutti e li trattate in una volta sola.
+
+In entrambi i casi, i messaggi già scambiati raggiungono la scheda appena viene creata.
+
+Se il riquadro rifiuta l'indirizzo, è perché appartiene a **un collega del vostro istituto**:
+farne un contatto di un partner confonderebbe la storia della relazione.
+
 ## Lato borsa
 
 ### «Il bonifico non parte»
