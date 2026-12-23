@@ -114,6 +114,15 @@ Beim Anlegen erreicht ihn nichts: Einen Zugang zu öffnen ist ein eigener Schrit
 Postfach legt auch das Outlook-Add-in einen Kontakt an, ohne die Nachricht zu verlassen — siehe
 [E-Mails](../etablissement/emails.md#e-mails-ablegen-ohne-outlook-zu-verlassen).
 
+### Eine Tabelle vergrößern
+
+1. die **letzte Schaltfläche** der Tabellenleiste;
+2. Menü, Pfad und Kopfzeile verschwinden, und das Fenster geht in den Vollbildmodus;
+3. **Esc** kehrt zur normalen Ansicht zurück.
+
+Spalten, die zuvor überliefen, werden lesbar, ohne die Tabelle zu verschieben. Siehe
+[Ihre Listen](../etablissement/listes.md#eine-tabelle-im-vollbild-ansehen).
+
 ### Die Bankverbindung einer bzw. eines Studierenden freigeben
 
 1. öffnen Sie die Förderakte der bzw. des Studierenden;

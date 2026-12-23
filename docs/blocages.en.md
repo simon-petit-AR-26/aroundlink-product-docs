@@ -156,6 +156,20 @@ date is required too.
 Any component added or removed after validation asks for a justification. That is a
 requirement of the agreement, not a setting.
 
+### "I get a message from someone who is not in my contacts"
+
+The message is not lost: it waits, for twelve months at most. There are two ways to attach it.
+
+From your mailbox, the **Outlook pane** creates the contact without leaving the message:
+first name, last name, and the institution it suggests from the address domain. From the
+tool, the [Contacts](etablissement/contacts.md#the-people-who-wrote-to-you) page lists them
+all and you handle them in one go.
+
+Either way, the messages already exchanged join the file as soon as it exists.
+
+If the pane refuses the address, it belongs to **a colleague at your own institution**:
+making them a partner contact would blur the history of the relationship.
+
 ## On the grant side
 
 ### "The transfer won't go out"

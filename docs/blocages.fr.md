@@ -159,6 +159,20 @@ date du test est aussi obligatoire.
 Tout composant ajouté ou retiré après validation demande une justification. C'est une
 exigence du contrat, pas un réglage.
 
+### « Je reçois un message d'une personne qui n'est pas dans mes contacts »
+
+Le message n'est pas perdu : il attend, douze mois au plus. Deux façons de le rattacher.
+
+Depuis votre messagerie, le **volet Outlook** crée le contact sans quitter le message :
+prénom, nom, et l'établissement qu'il vous propose d'après le domaine de l'adresse. Depuis
+l'outil, la page [Contacts](etablissement/contacts.md#les-personnes-qui-vous-ont-ecrit) les
+liste toutes et vous les traitez d'un coup.
+
+Dans les deux cas, les messages déjà échangés rejoignent la fiche dès sa création.
+
+Si le volet refuse l'adresse, c'est qu'elle appartient à **un collègue de votre
+établissement** : en faire un contact partenaire brouillerait l'historique de la relation.
+
 ## Côté bourse
 
 ### « Le virement ne part pas »

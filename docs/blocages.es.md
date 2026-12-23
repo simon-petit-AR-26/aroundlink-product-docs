@@ -147,6 +147,20 @@ del examen también es obligatoria.
 Todo componente añadido o retirado tras la validación exige una justificación. Es una
 exigencia del contrato, no un ajuste.
 
+### «Recibo un mensaje de una persona que no está en mis contactos»
+
+El mensaje no se pierde: espera, doce meses como máximo. Hay dos formas de vincularlo.
+
+Desde su correo, el **panel de Outlook** crea el contacto sin salir del mensaje: nombre,
+apellidos y la institución que le propone según el dominio de la dirección. Desde la
+herramienta, la página [Contactos](etablissement/contacts.md#las-personas-que-le-han-escrito)
+los lista todos y usted los trata de una vez.
+
+En ambos casos, los mensajes ya intercambiados pasan a la ficha en cuanto se crea.
+
+Si el panel rechaza la dirección, es que pertenece a **un compañero de su institución**:
+convertirlo en contacto de un socio enturbiaría el historial de la relación.
+
 ## Del lado de la beca
 
 ### «La transferencia no sale»

@@ -113,6 +113,16 @@ No le llega nada al crearlo: abrir un acceso es un paso aparte. Desde su correo,
 Outlook también crea un contacto sin salir del mensaje — véase
 [Emails](../etablissement/emails.md#clasificar-sus-emails-sin-salir-de-outlook).
 
+### Agrandar una tabla
+
+1. el **último botón** de la barra de la tabla;
+2. el menú, la ruta de navegación y la cabecera desaparecen, y la ventana pasa a pantalla
+   completa;
+3. **Esc** vuelve a la vista normal.
+
+Las columnas que se desbordaban se vuelven legibles sin arrastrar la tabla. Véase
+[Sus listas](../etablissement/listes.md#ver-una-tabla-a-pantalla-completa).
+
 ### Validar el RIB de un estudiante
 
 1. abra el expediente de beca del estudiante;

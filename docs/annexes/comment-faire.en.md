@@ -109,6 +109,15 @@ Nothing reaches them on creation: opening an access is a separate step. From you
 Outlook add-in also creates a contact without leaving the message — see
 [Emails](../etablissement/emails.md#filing-your-emails-without-leaving-outlook).
 
+### Make a table bigger
+
+1. the **last button** in the table bar;
+2. the menu, the breadcrumb and the header disappear, and the window goes full screen;
+3. **Esc** returns to the normal view.
+
+Columns that used to overflow become readable without dragging the table sideways. See
+[Your lists](../etablissement/listes.md#viewing-a-table-full-screen).
+
 ### Validate a student's RIB
 
 1. open the student's grant file;

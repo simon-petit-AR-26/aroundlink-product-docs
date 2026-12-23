@@ -113,6 +113,16 @@ Non gli arriva nulla alla creazione: aprire un accesso è un gesto a parte. Dall
 l'add-in Outlook crea anche un contatto senza uscire dal messaggio — vedi
 [Email](../etablissement/emails.md#archiviare-le-proprie-email-senza-uscire-da-outlook).
 
+### Ingrandire una tabella
+
+1. l'**ultimo pulsante** della barra della tabella;
+2. il menu, il percorso di navigazione e l'intestazione spariscono, e la finestra passa a
+   schermo intero;
+3. **Esc** torna alla vista normale.
+
+Le colonne che traboccavano diventano leggibili senza trascinare la tabella. Vedi
+[I vostri elenchi](../etablissement/listes.md#vedere-una-tabella-a-schermo-intero).
+
 ### Validare il RIB di uno studente
 
 1. aprite il fascicolo di borsa dello studente;

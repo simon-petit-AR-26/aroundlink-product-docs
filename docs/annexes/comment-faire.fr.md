@@ -113,6 +113,15 @@ Rien ne part chez lui à la création : ouvrir un accès est un geste à part. D
 messagerie, l'add-in Outlook crée aussi un contact sans quitter le message — voir
 [Emails](../etablissement/emails.md#classer-ses-emails-sans-quitter-outlook).
 
+### Agrandir un tableau
+
+1. le **dernier bouton** de la barre du tableau ;
+2. le menu, le fil d'Ariane et l'en-tête disparaissent, la fenêtre passe en plein écran ;
+3. **Échap** revient à l'affichage normal.
+
+Les colonnes qui débordaient redeviennent lisibles sans faire glisser le tableau. Voir
+[Vos listes](../etablissement/listes.md#voir-un-tableau-en-plein-ecran).
+
 ### Valider le RIB d'un étudiant
 
 1. ouvrez le dossier de bourse de l'étudiant ;
