@@ -17,11 +17,25 @@ buscar en el buzón de un colega que está de vacaciones.
 **Para quién.** <span class="al-audience">todo el equipo de movilidad</span>
 
 **Cómo funciona.** Un **add-in de Outlook** clasifica los emails que usted intercambia con sus
-contactos en la ficha correcta, desde su correo electrónico. Un mensaje solo se clasifica si está
-**autenticado** y si concierne a un **contacto presente en AroundLink**. Un mensaje intercambiado
-con una persona que todavía no figura en sus contactos espera, doce meses como máximo: la página
-[Contactos](contacts.md#las-personas-que-le-han-escrito) se lo señala, y sus mensajes
-pasan a su ficha en cuanto usted la crea.
+contactos en la ficha correcta, desde su correo electrónico. Un mensaje solo se clasifica si
+está **autenticado** y si concierne a un **contacto presente en AroundLink**. El panel le indica
+ahora **en qué fichas** se ha clasificado el mensaje, nominalmente — la persona y su
+institución — en lugar de un simple «clasificado».
+
+Un mensaje intercambiado con una persona que todavía no figura en sus contactos **ya no le
+obliga a salir de su correo**: el panel propone **crear el contacto allí mismo**. Usted indica
+el nombre y los apellidos; el add-in reconoce la institución por el dominio de la dirección y
+se la propone, y usted puede buscar otra. El contacto se crea en ese socio, y los mensajes ya
+intercambiados con esa dirección pasan a su ficha.
+
+Dos salvaguardas. Si la dirección ya figura entre sus contactos, el add-in **le muestra la
+ficha existente** en lugar de crear una segunda. Y una dirección que pertenece a un **compañero
+de su propia institución** se rechaza: convertirlo en contacto de un socio no reflejaría nada
+real y enturbiaría el historial de la relación.
+
+Si prefiere tratar a estas personas de una sola vez, la página
+[Contactos](contacts.md#las-personas-que-le-han-escrito) sigue listándolas — un mensaje en
+espera permanece allí doce meses como máximo.
 
 La instalación se hace en seis pasos, indicados directamente en la página — Microsoft solo permite
 añadir un add-in desde una página escondida de su propio sitio, y la segunda mitad

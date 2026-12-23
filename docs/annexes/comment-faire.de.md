@@ -102,6 +102,29 @@ ihre Etiketten wandern in die verbleibende Akte; sie selbst verlässt Ihre Liste
 
 ## Studierende
 
+### Einen Kontakt bei einem Partner anlegen
+
+1. öffnen Sie das Profil des Partners, Reiter **Contacts**;
+2. das **+** in der Werkzeugleiste;
+3. Vorname, Nachname und E-Mail-Adresse genügen;
+4. bestimmen Sie den **Hauptkontakt**, wenn er Ihre Nominierungen und Ihre Nominierungsaufrufe
+   erhalten soll.
+
+Beim Anlegen erreicht ihn nichts: Einen Zugang zu öffnen ist ein eigener Schritt. Aus Ihrem
+Postfach legt auch das Outlook-Add-in einen Kontakt an, ohne die Nachricht zu verlassen — siehe
+[E-Mails](../etablissement/emails.md#e-mails-ablegen-ohne-outlook-zu-verlassen).
+
+### Die Bankverbindung einer bzw. eines Studierenden freigeben
+
+1. öffnen Sie die Förderakte der bzw. des Studierenden;
+2. das Fenster **Bank details**;
+3. vergleichen Sie die eingegebene IBAN mit der **hinterlegten Bankbescheinigung**;
+4. **Validate**.
+
+Solange das nicht geschehen ist, geht für diese Person keine Überweisung hinaus: Der Bildschirm
+zeigt „RIB not validated". Siehe
+[Förderung](../etablissement/bourse.md#eine-bankverbindung-rib-prufen-und-freigeben).
+
 ### Studierende importieren
 
 **Wo.** Settings ▸ **Imports** ▸ **New import** — oder die Schaltfläche **Import / Export**

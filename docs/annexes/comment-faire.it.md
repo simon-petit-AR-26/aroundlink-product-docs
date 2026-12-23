@@ -101,6 +101,28 @@ sue etichette raggiungono la scheda che sopravvive; lui esce dal vostro elenco.
 
 ## Studenti
 
+### Aggiungere un contatto presso un partner
+
+1. aprite la scheda del partner, scheda **Contacts**;
+2. il **+** della barra degli strumenti;
+3. nome, cognome e indirizzo email bastano;
+4. designate il **contatto principale** se è lui a dover ricevere le vostre nomination e i
+   vostri appelli a nomination.
+
+Non gli arriva nulla alla creazione: aprire un accesso è un gesto a parte. Dalla vostra posta,
+l'add-in Outlook crea anche un contatto senza uscire dal messaggio — vedi
+[Email](../etablissement/emails.md#archiviare-le-proprie-email-senza-uscire-da-outlook).
+
+### Validare il RIB di uno studente
+
+1. aprite il fascicolo di borsa dello studente;
+2. il riquadro **Bank details**;
+3. confrontate l'IBAN inserito con il **RIB depositato**;
+4. **Validate**.
+
+Finché non è fatto, nessun bonifico parte per quello studente: la schermata indica
+«RIB not validated». Vedi [Borse](../etablissement/bourse.md#validare-un-rib-e-cio-che-comanda).
+
 ### Importare degli studenti
 
 **Dove.** Settings ▸ **Imports** ▸ **New import** — oppure il pulsante **Import / Export**

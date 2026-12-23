@@ -146,7 +146,7 @@ Konten, das Dossier verlässt den Zahlungsweg. Seine **Historie** sagt, wer was 
 > Der Vorschuss einer studierenden Person bleibt gesperrt: sein Feld zeigt, dass die
 > Lernvereinbarung nicht unterzeichnet ist. Am nächsten Tag ist sie es, der Haken wird grün, und der Vorschuss wird zahlbar.
 
-## Die Bankverbindung und was sie steuert
+## Eine Bankverbindung (RIB) prüfen und freigeben
 
 **Wofür es da ist.** Nur auf ein geprüftes Konto überweisen, ohne eine IBAN neu zu tippen.
 

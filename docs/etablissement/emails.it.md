@@ -17,11 +17,25 @@ cercare nella casella di un collega partito in vacanza.
 **Per chi.** <span class="al-audience">tutto il team mobilità</span>
 
 **Come funziona.** Un **add-in Outlook** archivia le email che scambiate con i vostri
-contatti sulla scheda giusta, direttamente dalla vostra casella di posta. Un messaggio viene archiviato solo se è
-**autenticato** e se riguarda un **contatto presente in AroundLink**. Un messaggio scambiato
-con una persona che non è ancora tra i vostri contatti attende, al massimo dodici mesi: la pagina
-[Contatti](contacts.md#le-persone-che-vi-hanno-scritto) ve lo segnala, e i suoi messaggi
-raggiungono la sua scheda non appena la create.
+contatti sulla scheda giusta, direttamente dalla vostra casella di posta. Un messaggio viene
+archiviato solo se è **autenticato** e se riguarda un **contatto presente in AroundLink**. Il
+riquadro vi dice ora **su quali schede** il messaggio è stato archiviato, per nome — la persona
+e il suo istituto — anziché un semplice «archiviato».
+
+Un messaggio scambiato con una persona che non è ancora tra i vostri contatti **non vi obbliga
+più a uscire dalla posta**: il riquadro propone di **creare il contatto sul posto**. Indicate
+nome e cognome; l'add-in riconosce l'istituto dal dominio dell'indirizzo e ve lo propone, e
+potete cercarne un altro. Il contatto viene creato presso quel partner, e i messaggi già
+scambiati con quell'indirizzo raggiungono la sua scheda.
+
+Due garanzie. Se l'indirizzo è già tra i vostri contatti, l'add-in **vi mostra la scheda
+esistente** invece di crearne una seconda. E un indirizzo che appartiene a un **collega del
+vostro stesso istituto** viene rifiutato: farne un contatto di un partner non rifletterebbe
+nulla di reale e confonderebbe la storia della relazione.
+
+Se preferite trattare queste persone in una volta sola, la pagina
+[Contatti](contacts.md#le-persone-che-vi-hanno-scritto) continua a elencarle — un messaggio in
+attesa vi resta al massimo dodici mesi.
 
 L'installazione avviene in sei passaggi, forniti direttamente sulla pagina — Microsoft consente
 l'aggiunta di un add-in solo da una pagina nascosta del proprio sito, e la seconda metà della

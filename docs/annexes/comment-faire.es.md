@@ -101,6 +101,28 @@ etiquetas pasan a la ficha superviviente; él sale de su lista.
 
 ## Estudiantes
 
+### Añadir un contacto en un socio
+
+1. abra la ficha del socio, pestaña **Contacts**;
+2. el **+** de la barra de herramientas;
+3. nombre, apellidos y dirección de email bastan;
+4. designe el **contacto principal** si es quien debe recibir sus nominaciones y sus
+   convocatorias de nominación.
+
+No le llega nada al crearlo: abrir un acceso es un paso aparte. Desde su correo, el add-in de
+Outlook también crea un contacto sin salir del mensaje — véase
+[Emails](../etablissement/emails.md#clasificar-sus-emails-sin-salir-de-outlook).
+
+### Validar el RIB de un estudiante
+
+1. abra el expediente de beca del estudiante;
+2. el panel **Bank details**;
+3. compare el IBAN introducido con el **RIB depositado**;
+4. **Validate**.
+
+Mientras no se haga, no sale ninguna transferencia para ese estudiante: la pantalla indica
+«RIB not validated». Véase [Becas](../etablissement/bourse.md#validar-un-rib-y-lo-que-condiciona).
+
 ### Importar estudiantes
 
 **Dónde.** Settings ▸ **Imports** ▸ **New import** — o el botón **Import / Export** de la
