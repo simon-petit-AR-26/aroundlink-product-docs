@@ -316,6 +316,13 @@ La pestaña aparece en cuanto hay una plaza ocupada en la campaña. Puede nomina
 selección de una sola vez: el lote se trata por tramos, su avance permanece visible, y un
 lote interrumpido se reanuda donde se detuvo en lugar de empezar de cero.
 
+En una campaña grande, la pestaña se filtra como sus demás listas: **destino, periodo, nivel,
+etiquetas, estado y quién ha confirmado**. Lo suficiente para tratar un socio a la vez, o
+para mirar solo lo que todavía no ha respondido.
+
+![El filtro de la columna Destino, abierto sobre la lista de universidades de acogida de la
+campaña.](../assets/screenshots/campagne-nominations-filtres.png)
+
 Si el socio le ha pedido sus nominaciones mediante una [convocatoria](etudiants.md#responder-a-las-convocatorias-de-sus-socios),
 la ventana propone responderla — o nominar fuera de convocatoria: su envío llega ordenado
 en el expediente correcto en su espacio.

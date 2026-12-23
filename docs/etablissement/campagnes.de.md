@@ -309,6 +309,13 @@ Der Reiter erscheint, sobald in der Kampagne ein Platz belegt ist. Sie können e
 Auswahl in einem Zug nominieren: Das Paket wird in Teilen abgearbeitet, sein Fortschritt bleibt sichtbar, und
 ein unterbrochenes Paket setzt dort fort, wo es stehen geblieben ist, statt von vorn zu beginnen.
 
+Bei einer großen Kampagne lässt sich der Reiter wie Ihre übrigen Listen filtern: **Ziel,
+Zeitraum, Niveau, Tags, Status und wer bestätigt hat**. Genug, um einen Partner nach dem
+anderen zu bearbeiten oder nur das anzusehen, was noch nicht beantwortet ist.
+
+![Der Filter der Spalte Ziel, geöffnet über der Liste der Gasthochschulen der
+Kampagne.](../assets/screenshots/campagne-nominations-filtres.png)
+
 Hat der Partner Sie über einen [Call](etudiants.md#auf-die-aufrufe-ihrer-partner-antworten) um Ihre Nominierungen gebeten,
 bietet das Fenster an, darauf zu antworten — oder außerhalb des Calls zu nominieren: Ihre Sendung kommt bei ihm
 im richtigen Ordner abgelegt an.

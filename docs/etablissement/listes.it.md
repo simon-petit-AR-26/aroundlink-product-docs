@@ -6,7 +6,13 @@ stesso modo. Ciò che si impara su uno vale per gli altri.
 ## Cercare
 
 **In tutto lo strumento.** La lente della barra in alto — o la scorciatoia **⇧ /** — cerca
-ovunque allo stesso tempo: studenti, istituti, contatti.
+ovunque allo stesso tempo: studenti, istituti, contatti e **le pagine stesse dello
+strumento**. I risultati arrivano raggruppati — «Pages», «Institutions», «Students» — e ogni
+pagina trovata indica dove si colloca, così una schermata di cui non ricordate più il percorso
+si riapre in tre lettere anziché frugando nel menu.
+
+![Una ricerca di «bour»: una pagina, Bourse, e un istituto, sotto due intestazioni
+distinte.](../assets/screenshots/recherche-globale-pages.png)
 
 **In un elenco.** La lente della barra della tabella dispiega un campo di ricerca. Mentre digitate,
 propone valori di filtro — «Country: France» — oltre alla ricerca libera, che
@@ -67,6 +73,18 @@ personale e resta propria del vostro browser.
 ![L'impostazione Display](../assets/screenshots/parametres-display.png)
 
 *Settings ▸ Institution ▸ Display: per ogni elenco, la vista di apertura, l'altezza delle righe e la dimensione delle schede.*
+
+## Vedere una tabella a schermo intero
+
+L'**ultimo pulsante della barra della tabella** cancella tutto il resto: il menu di sinistra,
+il percorso di navigazione, l'intestazione. Resta solo la tabella, e la finestra stessa del
+browser passa a schermo intero. Le colonne che traboccavano diventano leggibili — nell'elenco
+degli studenti, «Access» e «Connected» appaiono senza dover scorrere.
+
+**Esc** ne esce, come il pulsante della barra.
+
+![L'elenco degli studenti a schermo intero: il menu è sparito e due colonne in più stanno
+nello schermo.](../assets/screenshots/tableau-plein-ecran.png)
 
 ## Riempire una casella vuota
 

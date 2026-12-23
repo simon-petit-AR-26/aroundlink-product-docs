@@ -309,6 +309,13 @@ La scheda compare non appena un posto è occupato nella campagna. Potete nominar
 selezione con un solo gesto: il blocco si tratta a scaglioni, il suo avanzamento resta visibile, e
 un blocco interrotto riprende da dove si è fermato invece di ripartire da zero.
 
+Su una campagna grande, la scheda si filtra come i vostri altri elenchi: **destinazione,
+periodo, livello, tag, stato e chi ha confermato**. Quanto basta per trattare un partner alla
+volta, o per guardare solo ciò che non ha ancora risposto.
+
+![Il filtro della colonna Destinazione, aperto sull'elenco delle università ospitanti della
+campagna.](../assets/screenshots/campagne-nominations-filtres.png)
+
 Se il partner vi ha chiesto le vostre nomine con un [invito](etudiants.md#rispondere-agli-inviti-dei-vostri-partner),
 la finestra propone di rispondervi — oppure di nominare fuori invito: il vostro invio arriva archiviato nella
 pratica giusta presso di lui.
