@@ -4,7 +4,6 @@
 # depuis la date de la capture, l'image ne montre plus le produit actuel.
 # Format : fichier.png <TAB> route du front <TAB> date de la capture
 # Ce fichier n'est pas publié (il est hors de docs/).
-
 tableau-de-bord.png	/dashboard	2026-12-07
 etudiants-sortants.png	/students/outgoing	2026-12-07
 etudiants-entrants.png	/students/incoming	2026-12-07
@@ -60,7 +59,6 @@ fiche-publique-publiee.png	/aroundlink/:slug	2026-12-07
 mon-etablissement-exigences-langue.png	/my-institution	2026-12-07
 mon-etablissement-annonce-langues.png	/my-institution	2026-12-07
 agenda-demande-dates.png	/agenda	2026-12-07
-recherche-globale.png	/dashboard	2026-10-24
 import-cours.png	/settings/integrations/courses	2026-12-07
 things-to-do.png	/my-institution	2026-12-07
 things-to-do-pastille.png	/my-institution	2026-12-07
@@ -90,3 +88,6 @@ bourse-rib.png	/bourse/:id (dossier)	2026-12-21
 bourse-beneficiary-module.png	/bourse/:id/export	2026-12-21
 bourse-virements.png	/payments	2026-12-21
 bourse-etudiant-versements.png	/student/mobility/bourse	2026-12-21
+tableau-plein-ecran.png	etablissement/listes	2026-12-23
+recherche-globale-pages.png	etablissement/listes	2026-12-23
+campagne-nominations-filtres.png	etablissement/campagnes	2026-12-23

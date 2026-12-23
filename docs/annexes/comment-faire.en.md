@@ -97,6 +97,28 @@ the surviving record; it then leaves your list.
 
 ## Students
 
+### Add a contact at a partner
+
+1. open the partner's fiche, **Contacts** tab;
+2. the **+** in the toolbar;
+3. first name, last name and email address are enough;
+4. name the **main contact** if they are the one who should receive your nominations and your
+   calls for nomination.
+
+Nothing reaches them on creation: opening an access is a separate step. From your mailbox, the
+Outlook add-in also creates a contact without leaving the message — see
+[Emails](../etablissement/emails.md#filing-your-emails-without-leaving-outlook).
+
+### Validate a student's RIB
+
+1. open the student's grant file;
+2. the **Bank details** panel;
+3. compare the IBAN entered with the **RIB on file**;
+4. **Validate**.
+
+Until this is done, no transfer goes out for that student: the screen reads
+"RIB not validated". See [Grants](../etablissement/bourse.md#validating-a-rib-and-what-it-commands).
+
 ### Import students
 
 **Where.** Settings ▸ **Imports** ▸ **New import** — or the **Import / Export** button on

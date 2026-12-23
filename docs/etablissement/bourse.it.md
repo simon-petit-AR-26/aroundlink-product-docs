@@ -145,7 +145,7 @@ esce dal circuito di pagamento. Il suo **storico** dice chi ha cambiato cosa, e 
 > L'anticipo di uno studente resta bloccato: il suo riquadro indica che il contratto formativo non è
 > firmato. Lo è il giorno dopo, la spunta diventa verde e l'anticipo diventa pagabile.
 
-## Le coordinate bancarie, e ciò che comandano
+## Validare un RIB, e ciò che comanda
 
 **A cosa serve.** Fare bonifici solo su un conto verificato, senza riscrivere un IBAN.
 

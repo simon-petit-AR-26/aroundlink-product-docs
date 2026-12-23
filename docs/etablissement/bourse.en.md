@@ -141,7 +141,7 @@ file leaves the payment circuit. Its **history** says who changed what, and when
 > A student's advance stays blocked: its tile shows the learning agreement is not signed. It
 > is signed the next day, the tick turns green, and the advance becomes payable.
 
-## Bank details, and what they command
+## Validating a RIB, and what it commands
 
 **What it's for.** Transferring only to a checked account, without retyping an IBAN.
 

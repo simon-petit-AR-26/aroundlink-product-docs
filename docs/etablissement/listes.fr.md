@@ -6,7 +6,13 @@ même façon. Ce qui s'apprend sur l'une vaut pour les autres.
 ## Chercher
 
 **Dans tout l'outil.** La loupe de la barre du haut — ou le raccourci **⇧ /** — cherche
-partout à la fois : étudiants, établissements, contacts.
+partout à la fois : étudiants, établissements, contacts, et **les pages de l'outil
+elles-mêmes**. Les résultats arrivent groupés — « Pages », « Institutions », « Students » —
+et chaque page trouvée indique où elle se range, de sorte qu'un écran dont vous ne retrouvez
+plus le chemin se rouvre en trois lettres plutôt qu'en fouillant le menu.
+
+![La recherche sur « bour » : une page, Bourse, et un établissement, rangés sous deux
+en-têtes distincts.](../assets/screenshots/recherche-globale-pages.png)
 
 **Dans une liste.** La loupe de la barre du tableau déplie un champ de recherche. En tapant,
 il propose des valeurs de filtre — « Country : France » — en plus de la recherche libre, qui
@@ -67,6 +73,18 @@ personnel et reste propre à votre navigateur.
 ![Le réglage Display](../assets/screenshots/parametres-display.png)
 
 *Settings ▸ Institution ▸ Display : pour chaque liste, la vue d'ouverture, la hauteur des lignes et la taille des cartes.*
+
+## Voir un tableau en plein écran
+
+Le **dernier bouton de la barre du tableau** efface tout le reste : le menu de gauche, le
+fil d'Ariane, l'en-tête. Il ne reste que le tableau, et la fenêtre du navigateur passe
+elle-même en plein écran. Les colonnes qui débordaient deviennent lisibles — sur la liste
+des étudiants, « Access » et « Connected » apparaissent sans qu'on ait à faire défiler.
+
+**Esc** en sort, comme le bouton de la barre.
+
+![La liste des étudiants en plein écran : le menu a disparu et deux colonnes de plus tiennent
+à l'écran.](../assets/screenshots/tableau-plein-ecran.png)
 
 ## Remplir une case vide
 

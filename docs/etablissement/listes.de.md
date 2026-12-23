@@ -6,7 +6,13 @@ dieselbe Weise. Was man an einer lernt, gilt für die anderen.
 ## Suchen
 
 **Im ganzen Werkzeug.** Die Lupe in der oberen Leiste — oder das Tastenkürzel **⇧ /** —
-sucht überall zugleich: Studierende, Hochschulen, Kontakte.
+sucht überall zugleich: Studierende, Hochschulen, Kontakte — und **die Seiten des Werkzeugs
+selbst**. Die Treffer kommen gruppiert — „Pages", „Institutions", „Students" — und jede
+gefundene Seite nennt ihren Ort, sodass sich ein Bildschirm, dessen Weg Sie vergessen haben,
+mit drei Buchstaben wieder öffnet, statt im Menü gesucht zu werden.
+
+![Eine Suche nach „bour": eine Seite, Bourse, und eine Hochschule, unter zwei getrennten
+Überschriften.](../assets/screenshots/recherche-globale-pages.png)
 
 **In einer Liste.** Die Lupe in der Tabellenleiste klappt ein Suchfeld aus. Beim Tippen
 schlägt sie Filterwerte vor — « Country: France » — zusätzlich zur freien Suche, die stets
@@ -69,6 +75,18 @@ bleibt an Ihren Browser gebunden.
 ![Die Einstellung Display](../assets/screenshots/parametres-display.png)
 
 *Settings ▸ Institution ▸ Display: für jede Liste die Startansicht, die Zeilenhöhe und die Kartengröße.*
+
+## Eine Tabelle im Vollbild ansehen
+
+Die **letzte Schaltfläche der Tabellenleiste** räumt alles Übrige fort: das linke Menü, den
+Pfad, die Kopfzeile. Es bleibt nur die Tabelle, und das Browserfenster selbst geht in den
+Vollbildmodus. Spalten, die zuvor überliefen, werden lesbar — in der Studierendenliste
+erscheinen „Access" und „Connected", ohne dass gescrollt werden muss.
+
+**Esc** verlässt ihn, ebenso die Schaltfläche in der Leiste.
+
+![Die Studierendenliste im Vollbild: Das Menü ist verschwunden, und zwei weitere Spalten
+passen auf den Bildschirm.](../assets/screenshots/tableau-plein-ecran.png)
 
 ## Ein leeres Feld füllen
 

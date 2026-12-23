@@ -309,6 +309,13 @@ L'onglet apparaît dès qu'une place est tenue dans la campagne. Vous pouvez nom
 sélection d'un seul geste : le lot se traite par tranches, son avancement reste visible, et
 un lot interrompu reprend là où il s'est arrêté au lieu de repartir de zéro.
 
+Sur une grosse campagne, l'onglet se filtre comme vos autres listes : **destination,
+période, niveau, tags, état, et qui a confirmé**. De quoi ne traiter qu'un partenaire à la
+fois, ou ne regarder que ce qui n'a pas encore répondu.
+
+![Le filtre de la colonne Destination, ouvert sur la liste des universités d'accueil de la
+campagne.](../assets/screenshots/campagne-nominations-filtres.png)
+
 Si le partenaire vous a demandé vos nominations par un [appel](etudiants.md#repondre-aux-appels-de-vos-partenaires),
 la fenêtre propose d'y répondre — ou de nominer hors appel : votre envoi arrive rangé dans
 le bon dossier chez lui.

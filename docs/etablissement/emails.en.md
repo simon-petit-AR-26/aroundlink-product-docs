@@ -17,9 +17,23 @@ through the mailbox of a colleague who is on holiday.
 
 **How it works.** An **Outlook add-in** files the emails you exchange with your contacts on
 the right fiche, from your mail client. A message is filed only when it is **authenticated**
-and involves a **contact in AroundLink**. A message exchanged with someone not in your contacts
-yet waits, for twelve months at most: the [Contacts](contacts.md#the-people-who-wrote-to-you)
-page points them out, and their messages join their file as soon as you create it.
+and involves a **contact in AroundLink**. The pane now tells you **which files** the message
+was filed on, by name — the person and their institution — rather than a plain "filed".
+
+A message exchanged with someone not in your contacts yet **no longer makes you leave your
+mailbox**: the pane offers to **create the contact on the spot**. You give the first and last
+name; the add-in recognises the institution from the address domain and suggests it, and you
+can look for another. The contact is created at that partner, and the messages already
+exchanged with that address join their file.
+
+Two safeguards. If the address is already among your contacts, the add-in **shows you the
+existing file** instead of creating a second one. And an address belonging to a **colleague at
+your own institution** is refused: making them a partner contact would reflect nothing real,
+and would blur the history of the relationship.
+
+If you would rather handle these people in one go, the
+[Contacts](contacts.md#the-people-who-wrote-to-you) page still lists them — a waiting message
+sits there for twelve months at most.
 
 Installation takes six steps, given directly on the page — Microsoft only allows an add-in to
 be added from a buried page of its own site, and the second half of the guide (where to click

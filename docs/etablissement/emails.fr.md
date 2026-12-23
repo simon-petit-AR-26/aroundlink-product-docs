@@ -18,10 +18,24 @@ chercher dans la boîte d'un collègue parti en vacances.
 
 **Comment ça marche.** Un **add-in Outlook** classe les emails que vous échangez avec vos
 contacts sur la bonne fiche, depuis votre messagerie. Un message n'est classé que s'il est
-**authentifié** et s'il concerne un **contact présent dans AroundLink**. Un message échangé
-avec une personne qui n'est pas encore dans vos contacts attend, douze mois au plus : la page
-[Contacts](contacts.md#les-personnes-qui-vous-ont-ecrit) vous la signale, et ses messages
-rejoignent sa fiche dès que vous la créez.
+**authentifié** et s'il concerne un **contact présent dans AroundLink**. Le volet vous dit
+désormais **sur quelles fiches** le message a été classé, nommément — la personne et son
+établissement — plutôt qu'un simple « classé ».
+
+Un message échangé avec une personne qui n'est pas encore dans vos contacts **ne vous oblige
+plus à quitter votre messagerie** : le volet propose de **créer le contact sur place**. Vous
+donnez le prénom et le nom ; l'add-in reconnaît l'établissement au domaine de l'adresse et
+vous le propose, et vous pouvez en chercher un autre. Le contact est créé chez ce partenaire,
+et les messages déjà échangés avec cette adresse rejoignent sa fiche.
+
+Deux garde-fous. Si l'adresse est déjà dans vos contacts, l'add-in **vous montre la fiche
+existante** au lieu d'en créer une seconde. Et une adresse qui appartient à un **collègue de
+votre propre établissement** est refusée : en faire un contact partenaire ne refléterait rien
+de réel, et brouillerait l'historique de la relation.
+
+Si vous préférez traiter ces personnes en une fois, la page
+[Contacts](contacts.md#les-personnes-qui-vous-ont-ecrit) continue de les lister — un message
+en attente y patiente douze mois au plus.
 
 L'installation se fait en six étapes, données directement sur la page — Microsoft ne permet
 l'ajout d'un add-in que depuis une page enfouie de son propre site, et la seconde moitié du

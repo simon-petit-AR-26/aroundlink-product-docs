@@ -20,10 +20,24 @@ im Postfach einer Kollegin zu suchen, die im Urlaub ist.
 **Wie es funktioniert.** Ein **Outlook-Add-in** legt die E-Mails, die Sie mit Ihren Kontakten
 austauschen, im richtigen Profil ab — direkt aus Ihrem Postfach. Eine Nachricht wird nur
 abgelegt, wenn sie **authentifiziert** ist und wenn sie einen **in AroundLink vorhandenen
-Kontakt** betrifft. Eine Nachricht, die mit einer Person ausgetauscht wurde, die noch nicht
-in Ihren Kontakten steht, wartet höchstens zwölf Monate: Die Seite
-[Kontakte](contacts.md#die-personen-die-ihnen-geschrieben-haben) weist Sie darauf hin, und ihre
-Nachrichten finden sich in ihrem Profil ein, sobald Sie es anlegen.
+Kontakt** betrifft. Das Fenster nennt Ihnen jetzt **die Profile**, in denen die Nachricht
+abgelegt wurde — die Person und ihre Einrichtung — statt eines bloßen „abgelegt".
+
+Eine Nachricht, die mit einer Person ausgetauscht wurde, die noch nicht in Ihren Kontakten
+steht, **zwingt Sie nicht mehr aus dem Postfach**: Das Fenster bietet an, **den Kontakt an Ort
+und Stelle anzulegen**. Sie geben Vor- und Nachnamen an; das Add-in erkennt die Einrichtung an
+der Domain der Adresse und schlägt sie vor, und Sie können eine andere suchen. Der Kontakt wird
+bei diesem Partner angelegt, und die bereits mit dieser Adresse ausgetauschten Nachrichten
+finden sich in seinem Profil ein.
+
+Zwei Sicherungen. Steht die Adresse schon unter Ihren Kontakten, **zeigt Ihnen das Add-in das
+bestehende Profil**, statt ein zweites anzulegen. Und eine Adresse, die einer **Kollegin oder
+einem Kollegen Ihrer eigenen Einrichtung** gehört, wird abgelehnt: Daraus einen Partnerkontakt
+zu machen, würde nichts Reales abbilden und die Geschichte der Beziehung verwischen.
+
+Wenn Sie diese Personen lieber auf einmal bearbeiten, listet die Seite
+[Kontakte](contacts.md#die-personen-die-ihnen-geschrieben-haben) sie weiterhin auf — eine
+wartende Nachricht bleibt dort höchstens zwölf Monate.
 
 Die Installation erfolgt in sechs Schritten, die direkt auf der Seite stehen — Microsoft
 erlaubt das Hinzufügen eines Add-ins nur über eine tief vergrabene Seite der eigenen Website,

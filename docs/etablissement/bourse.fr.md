@@ -145,7 +145,7 @@ quitte le circuit de paiement. Son **historique** dit qui a changé quoi, et qua
 > L'avance d'un étudiant reste bloquée : son carré indique que le contrat pédagogique n'est
 > pas signé. Il l'est le lendemain, la coche passe au vert, et l'avance devient payable.
 
-## Les coordonnées bancaires, et ce qu'elles commandent
+## Valider un RIB, et ce que ça commande
 
 **À quoi ça sert.** Ne virer qu'à un compte vérifié, sans retaper un IBAN.
 

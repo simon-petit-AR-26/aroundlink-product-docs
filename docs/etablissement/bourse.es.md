@@ -151,7 +151,7 @@ sale del circuito de pago. Su **historial** dice quién cambió qué, y cuándo.
 > aprendizaje no está firmado. Lo está al día siguiente, la marca pasa a verde, y el
 > anticipo se vuelve pagadero.
 
-## Los datos bancarios, y lo que condicionan
+## Validar un RIB, y lo que condiciona
 
 **Para qué sirve.** Transferir solo a una cuenta verificada, sin volver a teclear un IBAN.
 

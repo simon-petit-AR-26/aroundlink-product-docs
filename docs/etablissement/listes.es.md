@@ -6,7 +6,13 @@ misma manera. Lo que se aprende en una vale para las demás.
 ## Buscar
 
 **En toda la herramienta.** La lupa de la barra superior — o el atajo **⇧ /** — busca
-en todas partes a la vez: estudiantes, instituciones, contactos.
+en todas partes a la vez: estudiantes, instituciones, contactos y **las propias páginas de
+la herramienta**. Los resultados llegan agrupados — «Pages», «Institutions», «Students» — y
+cada página encontrada indica dónde se sitúa, de modo que una pantalla cuyo camino ya no
+recuerda se reabre con tres letras en lugar de rebuscar en el menú.
+
+![Una búsqueda de «bour»: una página, Bourse, y una institución, bajo dos encabezados
+distintos.](../assets/screenshots/recherche-globale-pages.png)
 
 **Dentro de una lista.** La lupa de la barra de la tabla despliega un campo de búsqueda. Al escribir,
 propone valores de filtro — «Country : France» — además de la búsqueda libre, que
@@ -67,6 +73,18 @@ personal suyo y queda ligado a su navegador.
 ![El ajuste Display](../assets/screenshots/parametres-display.png)
 
 *Settings ▸ Institution ▸ Display: para cada lista, la vista de apertura, la altura de las líneas y el tamaño de las tarjetas.*
+
+## Ver una tabla a pantalla completa
+
+El **último botón de la barra de la tabla** borra todo lo demás: el menú de la izquierda, la
+ruta de navegación, la cabecera. Solo queda la tabla, y la propia ventana del navegador pasa
+a pantalla completa. Las columnas que se desbordaban se vuelven legibles — en la lista de
+estudiantes, «Access» y «Connected» aparecen sin tener que desplazarse.
+
+**Esc** sale de ahí, igual que el botón de la barra.
+
+![La lista de estudiantes a pantalla completa: el menú ha desaparecido y caben dos columnas
+más.](../assets/screenshots/tableau-plein-ecran.png)
 
 ## Rellenar una casilla vacía
 

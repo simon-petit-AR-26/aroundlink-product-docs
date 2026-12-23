@@ -297,6 +297,13 @@ The tab appears as soon as a place is held in the campaign. You can nominate a w
 selection in one go: the batch is processed in slices, its progress stays visible, and an
 interrupted batch resumes where it stopped instead of starting over.
 
+On a large campaign, the tab filters like your other lists: **destination, period, level,
+tags, state, and who confirmed**. Enough to handle one partner at a time, or to look only at
+what has not answered yet.
+
+![The Destination column filter, open on the list of host universities in the
+campaign.](../assets/screenshots/campagne-nominations-filtres.png)
+
 If the partner asked for your nominations through a [call](etudiants.md#answering-your-partners-calls),
 the window offers to answer it — or to nominate outside any call: your send lands in the
 right folder on their side.

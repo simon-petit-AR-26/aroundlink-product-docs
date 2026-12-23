@@ -6,7 +6,13 @@ you learn on one holds for the others.
 ## Searching
 
 **Across the tool.** The magnifier in the top bar — or the **⇧ /** shortcut — searches
-everywhere at once: students, institutions, contacts.
+everywhere at once: students, institutions, contacts, and **the tool's own pages**. Results
+come grouped — "Pages", "Institutions", "Students" — and every page found says where it sits,
+so a screen whose path you have forgotten reopens in three letters rather than by digging
+through the menu.
+
+![A search for "bour": one page, Bourse, and one institution, under two separate
+headings.](../assets/screenshots/recherche-globale-pages.png)
 
 **In a list.** The magnifier in the table bar unfolds a search field. As you type, it
 suggests filter values — "Country : France" — on top of the free-text search, which always
@@ -65,6 +71,18 @@ row height, the card size. This setting is personal and stays in your browser.
 ![The Display setting](../assets/screenshots/parametres-display.png)
 
 *Settings ▸ Institution ▸ Display: for each list, the opening view, the row height and the card size.*
+
+## Viewing a table full screen
+
+The **last button in the table bar** clears everything else away: the left menu, the
+breadcrumb, the header. Only the table is left, and the browser window itself goes full
+screen. Columns that used to overflow become readable — on the student list, "Access" and
+"Connected" appear without any scrolling.
+
+**Esc** leaves it, as does the button in the bar.
+
+![The student list full screen: the menu is gone and two more columns fit on
+screen.](../assets/screenshots/tableau-plein-ecran.png)
 
 ## Filling an empty cell
 

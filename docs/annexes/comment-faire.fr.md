@@ -101,6 +101,28 @@ Cherchez le doublon, sélectionnez-le, **Merge**. Ses contacts, son code interne
 
 ## Étudiants
 
+### Ajouter un contact chez un partenaire
+
+1. ouvrez la fiche du partenaire, onglet **Contacts** ;
+2. le **+** de la barre d'outils ;
+3. prénom, nom et adresse e-mail suffisent ;
+4. désignez le **contact principal** si c'est lui qui doit recevoir vos nominations et vos
+   appels à nomination.
+
+Rien ne part chez lui à la création : ouvrir un accès est un geste à part. Depuis votre
+messagerie, l'add-in Outlook crée aussi un contact sans quitter le message — voir
+[Emails](../etablissement/emails.md#classer-ses-emails-sans-quitter-outlook).
+
+### Valider le RIB d'un étudiant
+
+1. ouvrez le dossier de bourse de l'étudiant ;
+2. le volet **Bank details** ;
+3. comparez l'IBAN saisi au **RIB déposé** ;
+4. **Validate**.
+
+Tant que ce n'est pas fait, aucun virement ne part pour cet étudiant : l'écran affiche
+« RIB not validated ». Voir [Bourse](../etablissement/bourse.md#valider-un-rib-et-ce-que-ca-commande).
+
 ### Importer des étudiants
 
 **Où.** Paramètres ▸ **Imports** ▸ **New import** — ou le bouton **Import / Export** de la
