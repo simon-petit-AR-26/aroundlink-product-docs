@@ -147,6 +147,7 @@ authentification, distincte.
 L'API est documentée au format OpenAPI :
 [api.aroundlink.com/apis/docs](https://api.aroundlink.com/apis/docs) ; pour le réseau EWP,
 voir la [référence des API](../ewp/reference-api.md).
+Le mode d'emploi complet pour votre DSI — obtenir une clé d'API, premier appel, erreurs, limites — est dans [API & intégrations (DSI)](../api/index.md).
 
 
 ## Aide contextuelle

@@ -143,6 +143,7 @@ authentication.
 The API is documented in OpenAPI format:
 [api.aroundlink.com/apis/docs](https://api.aroundlink.com/apis/docs); for the EWP network,
 see the [API reference](../ewp/reference-api.md).
+The full guide for your IT department — getting an API key, first call, errors, limits — is in [API & integrations (IT)](../api/index.md).
 
 
 ## Contextual help

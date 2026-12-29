@@ -106,6 +106,14 @@ plugins:
             Réseau EWP: EWP network
             Vue d'ensemble: Overview
             Référence des API (DSI): API reference (IT)
+            API &amp; intégrations (DSI): API &amp; integrations (IT)
+            Démarrer en 5 minutes: Get started in 5 minutes
+            API de lecture: Read API
+            Synchronisation des étudiants: Student synchronisation
+            Diffusion des offres: Offers feed
+            "Abonnement d'agenda": Calendar subscription
+            Assistant IA (MCP): AI assistant (MCP)
+            Ce qui a changé: What has changed
             Authentification unique (DSI): Single sign-on (IT)
             Architecture &amp; technologies: Architecture &amp; technology
             Sécurité &amp; données: Security &amp; data
@@ -145,6 +153,14 @@ plugins:
             Réseau EWP: Red EWP
             Vue d'ensemble: Visión general
             Référence des API (DSI): Referencia de API (TI)
+            API &amp; intégrations (DSI): API e integraciones (TI)
+            Démarrer en 5 minutes: Empezar en 5 minutos
+            API de lecture: API de lectura
+            Synchronisation des étudiants: Sincronización de estudiantes
+            Diffusion des offres: Difusión de ofertas
+            "Abonnement d'agenda": Suscripción de agenda
+            Assistant IA (MCP): Asistente de IA (MCP)
+            Ce qui a changé: Qué ha cambiado
             Authentification unique (DSI): Inicio de sesión único (TI)
             Architecture &amp; technologies: Arquitectura y tecnología
             Sécurité &amp; données: Seguridad y datos
@@ -184,6 +200,14 @@ plugins:
             Réseau EWP: Rete EWP
             Vue d'ensemble: Panoramica
             Référence des API (DSI): Riferimento API (IT)
+            API &amp; intégrations (DSI): API e integrazioni (IT)
+            Démarrer en 5 minutes: Iniziare in 5 minuti
+            API de lecture: API di lettura
+            Synchronisation des étudiants: Sincronizzazione degli studenti
+            Diffusion des offres: Diffusione delle offerte
+            "Abonnement d'agenda": "Abbonamento all'agenda"
+            Assistant IA (MCP): Assistente IA (MCP)
+            Ce qui a changé: Cosa è cambiato
             Authentification unique (DSI): Single sign-on (IT)
             Architecture &amp; technologies: Architettura e tecnologie
             Sécurité &amp; données: Sicurezza e dati
@@ -223,6 +247,14 @@ plugins:
             Réseau EWP: EWP-Netzwerk
             Vue d'ensemble: Überblick
             Référence des API (DSI): API-Referenz (IT)
+            API &amp; intégrations (DSI): API &amp; Integrationen (IT)
+            Démarrer en 5 minutes: In 5 Minuten starten
+            API de lecture: Lese-API
+            Synchronisation des étudiants: Synchronisierung der Studierenden
+            Diffusion des offres: Ausspielung der Angebote
+            "Abonnement d'agenda": Kalender-Abonnement
+            Assistant IA (MCP): KI-Assistent (MCP)
+            Ce qui a changé: Was sich geändert hat
             Authentification unique (DSI): Single Sign-on (IT)
             Architecture &amp; technologies: Architektur und Technik
             Sécurité &amp; données: Sicherheit und Daten
@@ -320,6 +352,14 @@ nav:
           - Microsoft Entra ID: plateforme/sso-microsoft.md
       - Architecture &amp; technologies: plateforme/architecture.md
       - Sécurité &amp; données: plateforme/securite.md
+  - API &amp; intégrations (DSI):
+      - Démarrer en 5 minutes: api/index.md
+      - API de lecture: api/lecture.md
+      - Synchronisation des étudiants: api/synchronisation.md
+      - Diffusion des offres: api/offres.md
+      - Abonnement d'agenda: api/agenda.md
+      - Assistant IA (MCP): api/assistant-ia.md
+      - Ce qui a changé: api/changements.md
   - Annexes:
       - Comment faire: annexes/comment-faire.md
       - Quand quelque chose ne passe pas: blocages.md

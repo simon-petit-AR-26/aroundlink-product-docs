@@ -136,6 +136,8 @@ Para un sistema que funciona solo, use una **clave de integración** y dé a su 
 justo lo que la integración necesita. Una clave se muestra una sola vez: cópiela de
 inmediato. La fecha de último uso, en cada fila, indica si la integración sigue activa.
 
+El detalle técnico para su departamento de TI — autenticación, ejemplos, errores, límites — está en [API e integraciones (TI)](../api/index.md).
+
 !!! warning "Una clave es una credencial sensible"
     No la difunda nunca públicamente. Si ha podido quedar expuesta, sustitúyala: la
     antigua deja de funcionar de inmediato.

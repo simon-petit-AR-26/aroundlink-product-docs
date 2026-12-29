@@ -128,6 +128,8 @@ For a system that runs on its own, use an **integration key** and give its role 
 the integration needs. A key is shown only once: copy it straight away. The date of last
 use, on each row, tells you whether the integration is still running.
 
+The technical detail for your IT department — authentication, examples, errors, limits — is in [API & integrations (IT)](../api/index.md).
+
 !!! warning "A key is a sensitive credential"
     Never share it publicly. If it may have been exposed, replace it: the old one stops
     working at once.

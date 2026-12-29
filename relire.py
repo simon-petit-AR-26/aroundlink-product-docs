@@ -43,6 +43,9 @@ REGLES = {
 # - « à venir » est aussi un libellé de l'agenda (« en retard / à venir / passé »).
 IGNORER = {
     ("jargon interne", "plateforme/architecture.fr.md"),
+    # La rubrique API s'adresse aux DSI : chemins, champs et noms d'outils sont son objet (29/12).
+    *(("jargon interne", f"api/{page}.fr.md")
+      for page in ("index", "lecture", "synchronisation", "offres", "agenda", "assistant-ia", "changements")),
     # La seule feuille de route assumée : SAML / Shibboleth, sans date. Les DSI la demandent.
     ("promesse datée", "plateforme/sso.fr.md"),
 }

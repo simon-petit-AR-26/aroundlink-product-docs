@@ -135,6 +135,8 @@ Pour un système qui tourne seul, prenez une **clé d'intégration** et donnez �
 juste ce dont l'intégration a besoin. Une clé n'est affichée qu'une fois : copiez-la tout
 de suite. La date de dernier usage, sur chaque ligne, dit si l'intégration tourne encore.
 
+Le détail technique pour votre DSI — authentification, exemples, erreurs, limites — est dans [API & intégrations (DSI)](../api/index.md).
+
 !!! warning "Une clé est un identifiant sensible"
     Ne la diffusez jamais publiquement. Si elle a pu être exposée, remplacez-la : l'ancienne
     cesse de fonctionner aussitôt.
