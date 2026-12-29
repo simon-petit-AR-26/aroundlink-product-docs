@@ -136,6 +136,8 @@ Für ein System, das allein läuft, nehmen Sie einen **Integrationsschlüssel** 
 genau das, was die Integration benötigt. Ein Schlüssel wird nur einmal angezeigt: kopieren Sie ihn
 sofort. Das Datum der letzten Nutzung sagt in jeder Zeile, ob die Integration noch läuft.
 
+Die technischen Details für Ihre IT-Abteilung — Authentifizierung, Beispiele, Fehler, Grenzen — finden Sie unter [API & Integrationen (IT)](../api/index.md).
+
 !!! warning "Ein Schlüssel ist ein sensibles Zugangsmerkmal"
     Geben Sie ihn niemals öffentlich weiter. Falls er offengelegt worden sein könnte, ersetzen Sie ihn: der alte
     funktioniert sofort nicht mehr.

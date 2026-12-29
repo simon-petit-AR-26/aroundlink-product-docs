@@ -147,6 +147,7 @@ autenticazione, distinta.
 L'API è documentata in formato OpenAPI:
 [api.aroundlink.com/apis/docs](https://api.aroundlink.com/apis/docs); per la rete EWP,
 vedere il [riferimento delle API](../ewp/reference-api.md).
+La guida completa per il vostro reparto IT — ottenere una chiave API, prima chiamata, errori, limiti — è in [API e integrazioni (IT)](../api/index.md).
 
 
 ## Aiuto contestuale

@@ -147,6 +147,7 @@ davon getrennte Authentifizierung.
 Die API ist im OpenAPI-Format dokumentiert:
 [api.aroundlink.com/apis/docs](https://api.aroundlink.com/apis/docs); für das EWP-Netz
 siehe die [API-Referenz](../ewp/reference-api.md).
+Die vollständige Anleitung für Ihre IT-Abteilung — API-Schlüssel erhalten, erster Aufruf, Fehler, Grenzen — finden Sie unter [API & Integrationen (IT)](../api/index.md).
 
 
 ## Kontextbezogene Hilfe

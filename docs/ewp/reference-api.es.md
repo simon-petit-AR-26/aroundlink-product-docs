@@ -124,12 +124,12 @@ van firmadas con nuestras credenciales.
 
 ### API REST de AroundLink
 
-Más allá de EWP, AroundLink expone su propia **API REST** (API Platform / Hydra)
-para sus recursos de negocio (acuerdos, estudiantes, acuerdos de aprendizaje,
-expedientes…). Su documentación **interactiva** — contrato, recursos y esquemas,
-siempre al día — se genera automáticamente:
+Más allá de EWP, AroundLink se abre a sus sistemas por otras puertas: la API de
+lectura de sus datos, la sincronización de estudiantes desde su sistema de gestión
+académica, la difusión de ofertas, la suscripción de agenda y el asistente de IA. Cada
+una se describe, con sus ejemplos, errores y límites, en la sección:
 
-- :material-api: [Documentación de la API de AroundLink](https://api.aroundlink.com/apis/docs)
+- :material-api: [API e integraciones (TI)](../api/index.md)
 
 ### Especificaciones oficiales EWP
 

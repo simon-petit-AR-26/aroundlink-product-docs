@@ -135,6 +135,8 @@ Per un sistema che gira da solo, prendete una **chiave di integrazione** e asseg
 solo ciò di cui l'integrazione ha bisogno. Una chiave viene mostrata una sola volta: copiatela
 subito. La data di ultimo utilizzo, su ogni riga, dice se l'integrazione gira ancora.
 
+Il dettaglio tecnico per il vostro reparto IT — autenticazione, esempi, errori, limiti — è in [API e integrazioni (IT)](../api/index.md).
+
 !!! warning "Una chiave è una credenziale sensibile"
     Non diffondetela mai pubblicamente. Se ha potuto essere esposta, sostituitela: la vecchia
     smette di funzionare immediatamente.
