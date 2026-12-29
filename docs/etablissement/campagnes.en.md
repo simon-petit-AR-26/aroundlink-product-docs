@@ -370,6 +370,55 @@ asks which one. The nominations export opens a **preview before download**, whic
     has no business in the Dashboard. Traineeships stay out, and subject areas are checked
     before the file is written.
 
+#### What this export does not do
+
+Four limits, worth knowing before the first send. The **?** button in the export window
+recalls them and points here.
+
+1. **The file creates nominations, it cancels none.** A nomination sent by mistake is
+   withdrawn in the Dashboard, by hand.
+2. **It does not update a nomination already sent.** A date or a level corrected in
+   AroundLink does not propagate: the correction is made on both sides.
+3. **The partner's answers do not come back into AroundLink.** What they accept or refuse in
+   the Dashboard, you record here yourself, stating the channel.
+4. **The same student sent twice is nominated twice.** The Dashboard does not recognise a
+   duplicate. That is why the preview leaves out rows that have already gone.
+
+**The order to keep**: nominate in AroundLink first, then send, **once only**.
+
+### Exporting learning agreements for the EWP Dashboard
+
+**What it's for.** Creating in the EWP Dashboard the learning agreements of your nominated
+students, without retyping them one by one.
+
+**Who it's for.** <span class="al-audience">IRO manager / coordinator</span>
+
+**How it works.** In the wish management tab, **Campaign actions ▸ EWP Dashboard OLA file**.
+As for nominations, a **preview** opens before the download: the number of agreements that
+will go, those already sent that stay out, and **the list by name of those left behind, with
+the reason** — unknown mobility dates, missing student email, missing Erasmus code for the
+host institution, or one of the agreement's four contacts not filled in. **Download the
+file** produces the file.
+
+On the Dashboard, it is uploaded under **Mobilities (OLA 3.0) ▸ Upload**.
+
+!!! info "What this file carries, and what it does not"
+    The file **creates the agreement** and names its contacts: the student, their dates, your
+    institution, the host institution, and the four people listed on the agreement — contact
+    and signatory on each side. **It carries no courses**: table A is filled in afterwards, in
+    the Dashboard or in AroundLink.
+
+    Only the agreements of nominations **accepted by the partner** go out, on
+    **inter-institutional agreements** — traineeships stay out. As for nominations,
+    **nothing comes back**: what the partner decides on the Dashboard does not come up
+    here.
+
+!!! warning "An agreement already sent does not go again"
+    The preview leaves out agreements that went in a previous file, and the download marks
+    them as sent. A checkbox makes it possible to **include them again** — it only appears
+    after a first send, and only serves to **catch up a send that failed**: the Dashboard only
+    knows how to create, and a student sent twice has two agreements.
+
 ## A campaign's statistics
 
 **What it's for.** Knowing where a campaign stands, why some students are not placed, and

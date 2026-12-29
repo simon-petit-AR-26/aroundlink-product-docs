@@ -6,6 +6,9 @@ page indicated.
 
 | Date | Entry point | What changes | Page |
 |---|---|---|---|
+| 2026-12-30 | AI assistant | The address accepts a trailing slash (`/mcp/`), the key is read even when preceded by “Bearer” or wrapped in quotation marks, and a public card states how to authenticate — no OAuth to configure | [AI assistant (MCP)](assistant-ia.md) |
+| 2026-12-29 | Application API | The `/apis/docs` Swagger page is now described in English **and in French**, like the read API's | [Get started in 5 minutes](index.md) |
+| 2026-12-28 | AI assistant | Only an institution administrator creates a key; cap of 1,000 calls per day per key; the journal records the call's parameters and is kept for one year; head counts from 1 to 4 come out as "fewer than 5" | [AI assistant (MCP)](assistant-ia.md) |
 | 2026-12-29 | All | Publication of this section: one page per entry point, with examples, errors and limits | [Get started in 5 minutes](index.md) |
 | 2026-12-16 | AI assistant | The `aide_produit` tool answers based on this public documentation | [AI assistant (MCP)](assistant-ia.md) |
 | 2026-12-15 | AI assistant | Next pages on lists, filters by zone, country and partner, current school year, `qualite_donnees` with 11 checks, readable error messages | [AI assistant (MCP)](assistant-ia.md) |

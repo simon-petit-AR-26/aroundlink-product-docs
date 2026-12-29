@@ -61,6 +61,18 @@ rouvre l'étape.
 Le bouton de soumission n'est actif **que s'il y a quelque chose à soumettre**, et la
 jauge de complétude de son profil disparaît quand il atteint 100 %.
 
+**Une étape renvoyée pour correction** remonte **en tête de sa phase**, marquée **To
+correct** en rouge, avec **le motif écrit par le bureau** juste dessous — « Sent back by your
+institution », la raison, puis « Make the change and send it again below. » Le bouton de
+dépôt reste ouvert : il corrige et renvoie au même endroit.
+
+!!! note "Pourquoi la raison passe devant"
+    Une étape refusée reste **à faire**, pas « terminée avec une remarque ». Elle garde donc
+    sa place dans la liste, mais passe en premier : plus bas, elle se perdrait sous les
+    étapes déjà cochées. Les étapes qui en dépendent restent fermées tant qu'elle n'est pas
+    validée, et une version plus ancienne de la même pièce, déjà validée, ne la fait plus
+    repasser au vert. Dès qu'il renvoie sa pièce, **le motif disparaît**.
+
 **Les services de la destination** figurent sous la to-do : logement, assurance et
 accompagnement proposés sur le lieu où il part.
 
@@ -79,6 +91,19 @@ premier vœu à la clôture, rangée en en retard, à venir et passé.
 
 
 ## Contrat pédagogique (OLA)
+
+**Ses cours choisis à l'accueil ouvrent le tableau A.** Quand son établissement d'accueil lui
+fait choisir ses cours dans une étape de son parcours, sa sélection **remplit le tableau A**
+de son contrat pédagogique — le contrat est créé en brouillon s'il n'existe pas encore. Tant
+que le contrat est un brouillon que personne n'a signé, la sélection et le tableau A
+avancent ensemble : un cours décoché s'en retire, un cours ajouté s'y ajoute.
+
+!!! warning "Après la première signature, le tableau A ne bouge plus"
+    Dès qu'une signature est posée — la sienne, celle de son école ou celle de l'établissement
+    d'accueil — **changer sa sélection de cours ne touche plus au contrat**. La modification
+    passe alors par l'**avenant**, sur les écrans du contrat. Et **une ligne qui porte déjà
+    une note n'est jamais retirée**, même si le cours est décoché : une note est un fait
+    acquis.
 
 **À quoi ça sert.** L'étudiant construit son contrat pédagogique en ligne (Learning
 Agreement, OLA) en choisissant ses cours dans le catalogue de l'établissement d'accueil,

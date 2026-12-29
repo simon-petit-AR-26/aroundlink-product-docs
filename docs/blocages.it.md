@@ -42,6 +42,14 @@ hanno dei filtri, devono averne almeno uno in comune.
 [Cosa vedono i vostri studenti](etablissement/parametres.md) — voi e il vostro team
 continuate a vederla.
 
+### «Una delle mie tappe è tornata rossa»
+
+L'ufficio l'ha **rinviata per correzione**. Risale in testa all'elenco, contrassegnata **To
+correct**, con il motivo scritto dall'ufficio in un riquadro rosso. Correggete ciò che viene
+chiesto e **ridepositate nello stesso posto**: il motivo sparisce. Le tappe che dipendevano da
+quella restano chiuse fino alla sua validazione, anche se una versione più vecchia dello
+stesso documento era già stata accettata.
+
 ### «Non ho ricevuto i miei accessi»
 
 Un accesso aperto non è un accesso ricevuto. Guardate la colonna di stato dell'accesso nel
@@ -162,6 +170,25 @@ In entrambi i casi, i messaggi già scambiati raggiungono la scheda appena viene
 
 Se il riquadro rifiuta l'indirizzo, è perché appartiene a **un collega del vostro istituto**:
 farne un contatto di un partner confonderebbe la storia della relazione.
+
+### «La lettera di accettazione del mio studente in entrata non parte»
+
+**Attende un campo vuoto.** Aprite la sua pratica, scheda **Documents ▸ Issued**: il banner
+nomina i campi che la trattengono — spesso la data di nascita, il periodo o le date di
+mobilità, che lo studente inserisce da sé. Non appena sono compilati, **la lettera parte da
+sola**, senza che nessuno debba cliccare di nuovo. Una lettera con dei vuoti non servirebbe
+né per un visto né per un alloggio, da qui l'attesa. Un logo o una firma mancanti, invece,
+non trattengono mai un documento.
+
+Da notare: riguarda solo le nomine accettate **a partire dal 24 dicembre 2026**.
+Un'accettazione più vecchia senza lettera è un istituto che non ne emetteva, non una lettera
+in attesa.
+
+### «Non riesco ad aprire l'accesso di questo studente in entrata»
+
+L'accesso si apre quando **la nomina è accettata presso di voi**. Una nomina ancora in attesa
+della vostra risposta non ne dà uno: accettatela prima. Verificate anche che lo studente sia
+**nel vostro perimetro** — un ruolo limitato a un campus apre solo gli accessi del suo campus.
 
 ## Lato borsa
 

@@ -49,6 +49,37 @@ Accepted" does not find a student accepted in another campaign.
     Nominating to a partner does not start from this list: it happens from the
     [campaign](campagnes.md), once the student has been assigned to a destination.
 
+## Pulling the Erasmus+ mobility report
+
+**What it's for.** Producing, in one move, the table the Agency expects on your mobilities:
+one row per mobility, with the codes and the durations, instead of rebuilding it by hand.
+
+**Who it's for.** <span class="al-audience">IRO manager / coordinator</span>
+
+**How it works.** In **Import / Export**, the **Erasmus+ mobility report** entry gives a
+workbook with **one row per accepted mobility** — a student who left twice counts as two
+rows. The columns are fixed, in the expected order: direction, surname, first name, partner
+institution and its country, the partner's **Erasmus code**, agreement type, mobility type
+(studies or traineeship), **EQF level**, **ISCED code**, start and end dates, and the
+**duration in months** calculated on thirty-day months.
+
+The export follows your screen: **the rows you ticked** if you ticked any, otherwise **every
+student your filters leave visible**. The **Year** filter therefore acts as the year
+selection; without it, every year goes out.
+
+The same entry exists on the [incoming students](etudiants-entrants.md) list: the direction
+column tells the two apart.
+
+!!! note "A missing date stays an empty cell"
+    Dates come first from **certified** arrivals and departures, then from the learning
+    agreement's dates, then from the period's reference window. If none of that exists, the
+    cell stays **empty**: never an invented date, which would distort the duration and the
+    report.
+
+**Use case.**
+> For the end-of-year report, the manager filters on the school year, pulls the workbook,
+> and only has to check the few rows whose dates are missing.
+
 ## Answering your partners' calls
 
 **What it is for.** When a partner asks for your nominations through a call, everything

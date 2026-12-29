@@ -46,6 +46,14 @@ must share at least one.
 That is deliberate, if your institution hid the ranking from students. The setting is in
 [What your students see](etablissement/parametres.md#what-your-students-see) — you and your team still see it.
 
+### "One of my steps has turned red again"
+
+The office **sent it back for correction**. It moves back to the top of the list, marked
+**To correct**, with the reason the office wrote in a red box. Correct what is asked and
+**upload it again in the same place**: the reason disappears. The steps that depended on
+that one stay closed until it is validated, even if an older version of the same piece had
+already been accepted.
+
 ### "I did not get my access"
 
 An access opened is not an access received. Look at the access state column on your student
@@ -169,6 +177,26 @@ Either way, the messages already exchanged join the file as soon as it exists.
 
 If the pane refuses the address, it belongs to **a colleague at your own institution**:
 making them a partner contact would blur the history of the relationship.
+
+### "My incoming student's acceptance letter won't go out"
+
+It is **waiting for an empty field**. Open their record, **Documents ▸ Issued** tab: the
+banner names the fields holding it back — often the date of birth, the period or the
+mobility dates, which the student fills in themselves. As soon as they are filled in, **the
+letter leaves on its own**, with nobody clicking again. A letter with blanks would be no use
+for a visa or for housing, hence the wait. A missing logo or signature, on the other hand,
+never holds a document back.
+
+Worth noting: only nominations accepted **from 24 December 2026 onwards** are concerned. An
+older acceptance with no letter means an institution that did not issue them, not a letter
+on hold.
+
+### "I cannot open this incoming student's access"
+
+The access opens once **the nomination is accepted at your institution**. A nomination still
+waiting for your answer does not give one: accept it first. Check too that the student is
+**within your perimeter** — a role limited to one campus only opens accesses for its own
+campus.
 
 ## On the grant side
 

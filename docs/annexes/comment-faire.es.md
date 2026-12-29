@@ -9,6 +9,9 @@ questions:
   - ¿Cómo abro mi campaña a los estudiantes?
   - ¿Cómo lanzo la asignación?
   - ¿Cómo añado un colega?
+  - ¿Cómo personalizo mi panel de control?
+  - ¿Cómo saco el informe Erasmus+?
+  - ¿Cómo devuelvo un documento para corregir?
   - ¿Dónde hago clic para hacer eso?
 ---
 
@@ -169,6 +172,26 @@ apellido y el correo de conexión; el resto se completa más tarde.
     Un estudiante entrante nace de una **nominación vinculada a un acuerdo** — por una
     convocatoria de nominación, o por la importación de los entrantes. No hay formulario de creación.
 
+### Sacar el informe de movilidad Erasmus+
+
+**Dónde.** Students ▸ Outgoing (o Incoming) ▸ **Import / Export** ▸ *Erasmus+ mobility report*.
+
+1. Filtre primero por **el curso académico** deseado — sin filtro, salen todos los años.
+2. Marque filas si solo quiere una parte; si no, sale todo lo que los filtros dejan ver.
+3. **Erasmus+ mobility report**: el libro se descarga, con una fila por movilidad aceptada.
+
+### Devolver un documento al estudiante para que lo corrija
+
+**Dónde.** Validations ▸ el documento ▸ **Refuse**.
+
+1. Elija **Refuse** y **escriba el motivo**: es lo que el estudiante leerá, palabra por
+   palabra.
+2. La etapa vuelve a **To correct** a la cabeza de su lista de tareas, con su motivo.
+3. El estudiante corrige y vuelve a depositar en el mismo sitio; el motivo desaparece
+   entonces de su pantalla.
+
+Las etapas que dependían de esa siguen cerradas mientras no esté validada.
+
 ## Campañas
 
 ### Crear una campaña
@@ -260,3 +283,16 @@ si sirve para sus salientes o si aparece en su ficha para los entrantes.
 Los roles mismos se componen en Settings ▸ **Roles**: para cada ámbito, tres
 niveles — **View** (consultar), **Prepare** (crear y modificar, nada sale de la herramienta) y
 **Decide** (validar, enviar, eliminar, exportar).
+
+### Personalizar su panel de control
+
+**Dónde.** El panel de control ▸ **Customize**, arriba a la derecha.
+
+1. **Add widget** abre el catálogo: busque la tarjeta, haga clic en ella y se coloca abajo.
+2. **Arrástrela** a su sitio: las demás se apartan solas.
+3. La **cruz** en la parte superior de una tarjeta la quita.
+4. **Done** cierra el modo. Todo está ya guardado — no hay botón *Guardar*, ni anulación.
+   **Reset** devuelve la disposición de origen.
+
+El tamaño de las tarjetas no se ajusta, y la disposición se guarda **en este navegador**, no
+en su cuenta.

@@ -52,6 +52,39 @@ A + Accepted » findet keine studierende Person, die in einer anderen Kampagne a
     aus der [Kampagne](campagnes.md) heraus, sobald die Person einer Destination
     zugeteilt ist.
 
+## Den Erasmus+-Mobilitätsbericht ausgeben
+
+**Wofür es da ist.** Mit einem Handgriff die Tabelle erzeugen, die die Agentur zu Ihren
+Mobilitäten erwartet: eine Zeile pro Mobilität, mit den Codes und den Laufzeiten, statt sie
+von Hand zusammenzustellen.
+
+**Für wen.** <span class="al-audience">IO-Verantwortliche / Koordination</span>
+
+**Wie es funktioniert.** Unter **Import / Export** liefert der Eintrag
+**Erasmus+ mobility report** eine Arbeitsmappe mit **einer Zeile pro angenommener Mobilität** —
+eine studierende Person, die zweimal hinausgegangen ist, zählt zwei Zeilen. Die Spalten liegen
+fest, in der erwarteten Reihenfolge: Richtung, Name, Vorname, Partnerhochschule und ihr Land,
+**Erasmus-Code** des Partners, Abkommensart, Mobilitätsart (Studium oder Praktikum),
+**EQF-Niveau**, **ISCED-Code**, Anfangs- und Enddatum sowie die **Dauer in Monaten**,
+berechnet auf Monate zu dreißig Tagen.
+
+Der Export folgt Ihrem Bildschirm: **die angehakten Zeilen**, wenn Sie welche angehakt haben,
+sonst **alle Studierenden, die Ihre Filter sehen lassen**. Der Filter **Jahr** gilt also als
+Jahresauswahl; ohne ihn gehen alle Jahre hinaus.
+
+Denselben Eintrag gibt es auf der Liste der [eingehenden
+Studierenden](etudiants-entrants.md): Die Richtungsspalte unterscheidet die beiden.
+
+!!! note "Ein fehlendes Datum bleibt eine leere Zelle"
+    Die Daten stammen zuerst aus den **bestätigten** Ankünften und Abreisen, dann aus den
+    Daten der Lernvereinbarung, dann aus dem Referenzfenster des Zeitraums. Gibt es nichts
+    davon, bleibt die Zelle **leer**: niemals ein erfundenes Datum, das die Dauer und den
+    Bericht verfälschen würde.
+
+**Anwendungsfall.**
+> Für den Jahresabschlussbericht filtert die Verantwortliche auf das Studienjahr, gibt die
+> Arbeitsmappe aus und muss nur noch die wenigen Zeilen prüfen, bei denen Daten fehlen.
+
 ## Auf die Aufrufe Ihrer Partner antworten
 
 **Wofür es da ist.** Wenn ein Partner Sie mit einem Aufruf um Ihre Nominierungen bittet, geschieht alles

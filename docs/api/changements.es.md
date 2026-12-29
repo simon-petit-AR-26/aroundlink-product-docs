@@ -6,6 +6,9 @@ leer la página indicada.
 
 | Fecha | Puerta | Lo que cambia | Página |
 |---|---|---|---|
+| 2026-12-30 | Asistente de IA | La dirección acepta una barra final (`/mcp/`), la clave se lee incluso precedida de «Bearer» o entre comillas, y una ficha pública indica cómo autenticarse: ningún OAuth que configurar | [Asistente de IA (MCP)](assistant-ia.md) |
+| 2026-12-29 | API de la aplicación | La página Swagger `/apis/docs` ahora está descrita en inglés **y en francés**, como la de la API de lectura | [Empezar en 5 minutos](index.md) |
+| 2026-12-28 | Asistente de IA | Solo un administrador de la institución crea una clave; tope de 1 000 llamadas por día y por clave; el registro consigna los parámetros de la llamada y se guarda un año; los recuentos de 1 a 4 salen como «menos de 5» | [Asistente de IA (MCP)](assistant-ia.md) |
 | 2026-12-29 | Todas | Publicación de esta sección: una página por puerta, con ejemplos, errores y límites | [Empezar en 5 minutos](index.md) |
 | 2026-12-16 | Asistente de IA | La herramienta `aide_produit` responde a partir de esta documentación pública | [Asistente de IA (MCP)](assistant-ia.md) |
 | 2026-12-15 | Asistente de IA | Páginas siguientes en las listas, filtros por zona, país y socio, curso académico actual, `qualite_donnees` en 11 controles, mensajes de error legibles | [Asistente de IA (MCP)](assistant-ia.md) |

@@ -9,6 +9,9 @@ questions:
   - Comment j'ouvre ma campagne aux étudiants ?
   - Comment je lance l'affectation ?
   - Comment j'ajoute un collègue ?
+  - Comment je personnalise mon tableau de bord ?
+  - Comment je sors le rapport Erasmus+ ?
+  - Comment je renvoie un document à corriger ?
   - Où je clique pour faire ça ?
 ---
 
@@ -168,6 +171,26 @@ connexion suffisent ; le reste se complète plus tard.
     Un étudiant entrant naît d'une **nomination accrochée à un accord** — par un appel à
     nomination, ou par l'import des entrants. Il n'y a pas de formulaire de création.
 
+### Sortir le rapport de mobilité Erasmus+
+
+**Où.** Students ▸ Outgoing (ou Incoming) ▸ **Import / Export** ▸ *Erasmus+ mobility report*.
+
+1. Filtrez d'abord sur **l'année scolaire** voulue — sans filtre, toutes les années partent.
+2. Cochez des lignes si vous ne voulez qu'une partie ; sinon tout ce que les filtres laissent
+   voir part.
+3. **Erasmus+ mobility report** : le classeur se télécharge, une ligne par mobilité acceptée.
+
+### Renvoyer un document à l'étudiant pour correction
+
+**Où.** Validations ▸ le document ▸ **Refuse**.
+
+1. Choisissez **Refuse** et **écrivez le motif** : c'est lui que l'étudiant lira, mot pour
+   mot.
+2. L'étape repasse en **To correct** en tête de sa liste de tâches, avec votre motif.
+3. L'étudiant corrige et redépose au même endroit ; le motif disparaît alors de son écran.
+
+Les étapes qui dépendaient de celle-là restent fermées tant qu'elle n'est pas validée.
+
 ## Campagnes
 
 ### Créer une campagne
@@ -259,3 +282,16 @@ si elle sert à vos sortants ou s'affiche sur votre fiche pour les entrants.
 Les rôles eux-mêmes se composent dans Paramètres ▸ **Roles** : pour chaque domaine, trois
 niveaux — **View** (consulter), **Prepare** (créer et modifier, rien ne sort de l'outil) et
 **Decide** (valider, envoyer, supprimer, exporter).
+
+### Personnaliser son tableau de bord
+
+**Où.** Le tableau de bord ▸ **Customize**, en haut à droite.
+
+1. **Add widget** ouvre le catalogue : cherchez la carte, cliquez-la, elle se pose en bas.
+2. **Faites-la glisser** à sa place : les autres s'écartent toutes seules.
+3. La **croix** en haut d'une carte la retire.
+4. **Done** referme le mode. Tout est déjà enregistré — il n'y a pas de bouton *Enregistrer*,
+   ni d'annulation. **Reset** ramène la disposition d'origine.
+
+La taille des cartes ne se règle pas, et la disposition est gardée **dans ce navigateur**,
+pas sur votre compte.

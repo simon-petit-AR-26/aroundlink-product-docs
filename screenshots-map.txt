@@ -4,7 +4,8 @@
 # depuis la date de la capture, l'image ne montre plus le produit actuel.
 # Format : fichier.png <TAB> route du front <TAB> date de la capture
 # Ce fichier n'est pas publié (il est hors de docs/).
-tableau-de-bord.png	/dashboard	2026-12-07
+tableau-de-bord.png	/dashboard	2026-12-29
+tableau-de-bord-personnaliser.png	/dashboard (mode Customize, catalogue ouvert)	2026-12-29
 etudiants-sortants.png	/students/outgoing	2026-12-07
 etudiants-entrants.png	/students/incoming	2026-12-07
 etudiant-vue-ensemble.png	/students/:id	2026-12-07
@@ -15,7 +16,6 @@ partenaires-contacts.png	/institutions/contacts	2026-12-07
 accords-liste.png	/institutions/agreements	2026-12-07
 partenaire-informations.png	/institutions/:id	2026-12-07
 partenaire-cours.png	/my-institution/student-info/courses	2026-12-07
-partenaire-bibliotheque.png	/institutions/:id/student-info/library	2026-08-31
 places-matrice.png	/institutions/:id/iia-agreements/:id/places	2026-12-07
 diffusion-nouveau-message.png	/diffusion	2026-12-07
 atlas-carte.png	/atlas	2026-12-07
@@ -23,7 +23,6 @@ atlas-cartes.png	/atlas	2026-12-07
 mon-etablissement-fiche-ewp.png	/my-institution/iia-factsheet	2026-12-07
 mon-etablissement-avis.png	/my-institution/student-info/feedback	2026-12-07
 parametres-campus.png	/settings/institution/campuses	2026-12-07
-parametres-periodes.png	/settings/institution/periods	2026-10-24
 parametres-niveaux.png	/settings/institution/academic-levels	2026-12-07
 parametres-tags.png	/settings/institution/partner-tags	2026-12-07
 parametres-types-documents.png	/settings/documents/types	2026-12-07
@@ -46,7 +45,6 @@ campagne-suivi-affectation.png	/campaigns/:id/track	2026-12-07
 campagne-nominations.png	/campaigns/:id	2026-12-07
 campagne-statistiques.png	/campaigns/:id/statistics	2026-12-07
 campagne-statistiques-rapport.png	/campaigns/:id/statistics	2026-12-07
-parametres-imports.png	/settings/integrations	2026-10-01
 connexion.png	/login	2026-12-07
 agenda-mois.png	/agenda	2026-12-07
 mon-etablissement-campus.png	/my-institution	2026-12-07

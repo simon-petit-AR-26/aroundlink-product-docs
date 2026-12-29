@@ -387,6 +387,58 @@ die sagt:
     bestätigte Nominierung hat im Dashboard nichts mehr zu suchen. Praktika bleiben draußen, und die
     Fachrichtungen werden vor dem Schreiben der Datei geprüft.
 
+#### Was dieser Export nicht tut
+
+Vier Grenzen, die man vor dem ersten Versand kennen sollte. Die Schaltfläche **?** im
+Exportfenster erinnert daran und verweist hierher.
+
+1. **Die Datei erzeugt Nominierungen, sie nimmt keine zurück.** Eine irrtümlich gesendete
+   Nominierung wird im Dashboard von Hand zurückgezogen.
+2. **Sie aktualisiert keine bereits gesendete Nominierung.** Ein in AroundLink korrigiertes Datum
+   oder Niveau wird nicht weitergereicht: Die Korrektur erfolgt auf beiden Seiten.
+3. **Die Antworten des Partners kommen nicht nach AroundLink zurück.** Was er im Dashboard annimmt
+   oder ablehnt, tragen Sie hier selbst ein, unter Angabe des Kanals.
+4. **Dieselbe studierende Person, zweimal gesendet, wird zweimal nominiert.** Das Dashboard
+   erkennt keine Dublette. Deshalb lässt die Vorschau die bereits hinausgegangenen Zeilen beiseite.
+
+**Die Reihenfolge, die einzuhalten ist**: zuerst in AroundLink nominieren, dann senden, **ein
+einziges Mal**.
+
+### Die Lernvereinbarungen für das EWP-Dashboard exportieren
+
+**Wofür es da ist.** Im EWP-Dashboard die Lernvereinbarungen Ihrer nominierten Studierenden
+anlegen, ohne sie eine nach der anderen neu zu erfassen.
+
+**Für wen.** <span class="al-audience">IO-Verantwortliche / Koordination</span>
+
+**Wie es funktioniert.** Im Reiter für die Verwaltung der Wünsche:
+**Campaign actions ▸ EWP Dashboard OLA file**. Wie bei den Nominierungen öffnet sich vor dem
+Download eine **Vorschau**: die Anzahl der Vereinbarungen, die hinausgehen, die bereits
+gesendeten, die draußen bleiben, und **die namentliche Liste derer, die am Kai bleiben, mit dem
+Grund** — unbekannte Mobilitätsdaten, fehlende E-Mail-Adresse der studierenden Person,
+fehlender Erasmus-Code der aufnehmenden Hochschule oder eine der vier Ansprechpersonen des
+Abkommens nicht ausgefüllt. **Download the file** erzeugt die Datei.
+
+Im Dashboard wird sie unter **Mobilities (OLA 3.0) ▸ Upload** hochgeladen.
+
+!!! info "Was diese Datei trägt, und was nicht"
+    Die Datei **erzeugt die Vereinbarung** und benennt ihre Ansprechpersonen: die studierende
+    Person, ihre Daten, Ihre Hochschule, die aufnehmende Hochschule und die vier im Abkommen
+    eingetragenen Personen — Kontakt und unterzeichnende Person auf jeder Seite. **Sie trägt
+    keinen einzigen Kurs**: Die Tabelle A wird anschließend ausgefüllt, im Dashboard oder in
+    AroundLink.
+
+    Hinaus gehen nur die Vereinbarungen von Nominierungen, die **vom Partner angenommen wurden**,
+    auf **interinstitutionellen Abkommen** — Praktika bleiben draußen. Wie bei den Nominierungen
+    **kommt nichts zurück**: Was der Partner im Dashboard entscheidet, kommt hier nicht herauf.
+
+!!! warning "Eine bereits gesendete Vereinbarung geht nicht erneut hinaus"
+    Die Vorschau lässt die Vereinbarungen beiseite, die in einer früheren Datei hinausgegangen
+    sind, und der Download markiert sie als gesendet. Ein Kästchen erlaubt es, **sie erneut
+    aufzunehmen** — es erscheint erst nach einem ersten Versand und dient nur dazu, **einen
+    fehlgeschlagenen Versand nachzuholen**: Das Dashboard kann nur anlegen, und eine zweimal
+    gesendete studierende Person hat zwei Vereinbarungen.
+
 ## Die Statistiken einer Kampagne
 
 **Wofür es da ist.** Wissen, wo eine Kampagne steht, warum Studierende nicht

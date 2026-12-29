@@ -131,6 +131,11 @@ refus demande un motif, que l'étudiant lit avant de redéposer. Une pièce que 
 par e-mail se dépose depuis le dossier, avec ses dates ; une ligne validée par le contrat
 pédagogique en ligne le dit — *Validated via Online Learning Agreement*.
 
+![Le dossier d'une bourse : la mobilité, le montant, puis l'avance et le solde côte à côte
+avec les pièces qui les débloquent.](../assets/screenshots/bourse-dossier.png)
+
+*L'avance et le solde face à face : chaque carré liste ses pièces, coche ce qui est validé, et affiche ce qui retient l'argent.*
+
 Un dossier se **supprime** tant que rien n'a été versé ; ensuite, il s'**annule** (motif
 obligatoire) et peut être **rouvert** : l'argent déjà versé reste aux comptes, le dossier
 quitte le circuit de paiement. Son **historique** dit qui a changé quoi, et quand.

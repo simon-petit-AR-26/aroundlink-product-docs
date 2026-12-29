@@ -52,6 +52,37 @@ A + Accepted » ne retrouve pas un étudiant accepté dans une autre campagne.
     depuis la [campagne](campagnes.md), une fois l'étudiant affecté à une
     destination.
 
+## Sortir le rapport de mobilité Erasmus+
+
+**À quoi ça sert.** Produire, en un geste, le tableau que l'Agence attend sur vos mobilités :
+une ligne par mobilité, avec les codes et les durées, au lieu de le reconstituer à la main.
+
+**Pour qui.** <span class="al-audience">gestionnaire RI / coordinateur</span>
+
+**Comment ça marche.** Dans **Import / Export**, l'entrée **Erasmus+ mobility report** donne
+un classeur d'**une ligne par mobilité acceptée** — un étudiant parti deux fois compte deux
+lignes. Les colonnes sont fixes, dans l'ordre attendu : sens, nom, prénom, établissement
+partenaire et son pays, **code Erasmus** du partenaire, type d'accord, type de mobilité
+(études ou stage), **niveau EQF**, **code ISCED**, dates de début et de fin, et la **durée en
+mois** calculée sur des mois de trente jours.
+
+L'export suit votre écran : **les lignes cochées** si vous en avez coché, sinon **tous les
+étudiants que vos filtres laissent voir**. Le filtre **Année** vaut donc sélection d'année ;
+sans lui, toutes les années partent.
+
+La même entrée existe sur la liste des [étudiants entrants](etudiants-entrants.md) : la
+colonne de sens distingue les deux.
+
+!!! note "Une date absente reste une case vide"
+    Les dates viennent d'abord des arrivées et départs **certifiés**, puis des dates du
+    contrat pédagogique, puis de la fenêtre de référence de la période. Si rien de tout cela
+    n'existe, la case reste **vide** : jamais une date inventée, qui fausserait la durée et
+    le rapport.
+
+**Cas d'usage.**
+> Pour le rapport de fin d'année, la gestionnaire filtre sur l'année scolaire, sort le
+> classeur, et n'a plus qu'à vérifier les quelques lignes dont les dates manquent.
+
 ## Répondre aux appels de vos partenaires
 
 **À quoi ça sert.** Quand un partenaire vous demande vos nominations par un appel, tout se

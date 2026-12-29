@@ -61,6 +61,18 @@ reabre la etapa.
 El botón de envío solo está activo **si hay algo que enviar**, y el
 indicador de completitud de su perfil desaparece cuando alcanza el 100 %.
 
+**Una etapa devuelta para corrección** sube **a la cabeza de su fase**, marcada **To
+correct** en rojo, con **el motivo escrito por la oficina** justo debajo — «Sent back by your
+institution», la razón, y después «Make the change and send it again below.» El botón de
+depósito sigue abierto: corrige y vuelve a enviar en el mismo sitio.
+
+!!! note "Por qué la razón va delante"
+    Una etapa rechazada sigue estando **por hacer**, no «terminada con una observación».
+    Conserva por tanto su sitio en la lista, pero pasa la primera: más abajo, se perdería
+    bajo las etapas ya marcadas. Las etapas que dependen de ella siguen cerradas mientras no
+    esté validada, y una versión más antigua del mismo documento, ya validada, no la vuelve
+    a poner en verde. En cuanto vuelve a enviar su documento, **el motivo desaparece**.
+
 **Los servicios del destino** figuran bajo la lista de tareas: alojamiento, seguro y
 acompañamiento ofrecidos en el lugar al que se va.
 
@@ -79,6 +91,20 @@ primer deseo al cierre, ordenada en con retraso, por venir y pasado.
 
 
 ## Contrato de estudios (OLA)
+
+**Las asignaturas que elige en la institución de acogida rellenan la tabla A.** Cuando su
+institución de acogida le hace elegir sus asignaturas en una etapa de su itinerario, su
+selección **rellena la tabla A** de su contrato de estudios — el contrato se crea en borrador
+si todavía no existe. Mientras el contrato sea un borrador que nadie ha firmado, la selección
+y la tabla A avanzan juntas: una asignatura desmarcada se retira de ella, una asignatura
+añadida se añade.
+
+!!! warning "Después de la primera firma, la tabla A ya no se mueve"
+    En cuanto hay una firma puesta — la suya, la de su institución o la de la institución de
+    acogida — **cambiar su selección de asignaturas ya no toca el contrato**. La modificación
+    pasa entonces por la **solicitud de modificación**, en las pantallas del contrato. Y
+    **una línea que ya lleva una nota nunca se retira**, aunque la asignatura se desmarque:
+    una nota es un hecho consumado.
 
 **Para qué sirve.** El estudiante construye su contrato de estudios en línea (Learning
 Agreement, OLA) eligiendo sus asignaturas en el catálogo de la institución de acogida,

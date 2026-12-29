@@ -61,6 +61,20 @@ entzogene Unterschrift öffnet den Schritt erneut.
 Die Schaltfläche zum Einreichen ist **nur aktiv, wenn es etwas einzureichen gibt**, und die
 Fortschrittsanzeige der Profilvollständigkeit verschwindet bei 100 %.
 
+**Ein zur Korrektur zurückgeschickter Schritt** rückt **an die Spitze seiner Phase**, rot mit
+**To correct** gekennzeichnet, mit **dem vom Büro geschriebenen Grund** direkt darunter —
+« Sent back by your institution », der Grund, dann
+« Make the change and send it again below. » Die Schaltfläche zum Einreichen bleibt offen: Sie
+korrigiert und schickt an derselben Stelle erneut.
+
+!!! note "Warum der Grund vorangeht"
+    Ein abgelehnter Schritt bleibt **zu erledigen**, nicht « erledigt mit einer Anmerkung ».
+    Er behält also seinen Platz in der Liste, rückt aber nach vorn: weiter unten ginge er
+    unter den bereits abgehakten Schritten verloren. Die Schritte, die von ihm abhängen,
+    bleiben geschlossen, solange er nicht bestätigt ist, und eine ältere, bereits bestätigte
+    Fassung desselben Nachweises lässt ihn nicht mehr grün werden. Sobald sie ihren Nachweis
+    erneut einreicht, **verschwindet der Grund**.
+
 **Die Dienste der Destination** stehen unter der To-do-Liste: Unterkunft, Versicherung und
 Begleitung, die am Zielort angeboten werden.
 
@@ -79,6 +93,20 @@ ersten Wunsch bis zum Abschluss, geordnet nach überfällig, bevorstehend und ve
 
 
 ## Learning Agreement (OLA)
+
+**Die an der Gasthochschule gewählten Kurse füllen die Tabelle A.** Lässt ihre Gasthochschule
+sie ihre Kurse in einem Schritt ihres Verlaufs wählen, **füllt ihre Auswahl die Tabelle A**
+ihres Learning Agreements — das Agreement wird als Entwurf angelegt, wenn es noch nicht
+besteht. Solange das Agreement ein Entwurf ist, den niemand unterzeichnet hat, laufen die
+Auswahl und die Tabelle A gemeinsam: Ein abgehakter Kurs wird daraus entfernt, ein
+hinzugefügter Kurs kommt hinzu.
+
+!!! warning "Nach der ersten Unterschrift bewegt sich die Tabelle A nicht mehr"
+    Sobald eine Unterschrift gesetzt ist — ihre eigene, die ihrer Hochschule oder die der
+    Gasthochschule —, **berührt eine Änderung ihrer Kursauswahl das Agreement nicht mehr**.
+    Die Änderung läuft dann über den **Nachtrag**, auf den Bildschirmen des Agreements. Und
+    **eine Zeile, die bereits eine Note trägt, wird niemals entfernt**, auch wenn der Kurs
+    abgewählt wird: Eine Note ist eine vollendete Tatsache.
 
 **Wofür es da ist.** Die studierende Person baut ihr Learning Agreement (OLA) online auf, indem
 sie ihre Kurse aus dem Katalog der Gasthochschule wählt,

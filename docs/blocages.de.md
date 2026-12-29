@@ -43,6 +43,15 @@ Das ist beabsichtigt, wenn Ihre Hochschule das Ranking vor den Studierenden verb
 Einstellung steht unter [Was Ihre Studierenden sehen](etablissement/parametres.md) — Sie und
 Ihr Team sehen es weiterhin.
 
+### „Einer meiner Schritte ist wieder rot geworden"
+
+Das Büro hat ihn **zur Korrektur zurückgeschickt**. Er rückt an die Spitze der Liste,
+gekennzeichnet mit **To correct**, mit dem vom Büro geschriebenen Grund in einem roten Kasten.
+Korrigieren Sie, was verlangt wird, und **reichen Sie an derselben Stelle erneut ein**: Der
+Grund verschwindet. Die Schritte, die von diesem abhingen, bleiben bis zu seiner Bestätigung
+geschlossen, selbst wenn eine ältere Fassung desselben Nachweises bereits angenommen worden
+war.
+
 ### „Ich habe meinen Zugang nicht erhalten"
 
 Ein geöffneter Zugang ist kein empfangener Zugang. Sehen Sie in der Spalte zum Zugangsstatus
@@ -172,6 +181,26 @@ angelegt ist.
 Lehnt das Fenster die Adresse ab, gehört sie **einer Kollegin oder einem Kollegen Ihrer
 eigenen Einrichtung**: Daraus einen Partnerkontakt zu machen, würde die Geschichte der
 Beziehung verwischen.
+
+### „Das Annahmeschreiben meiner eingehenden Person geht nicht hinaus"
+
+Es **wartet auf ein leeres Feld**. Öffnen Sie ihre Akte, Reiter **Documents ▸ Issued**: Das
+Band nennt die Felder, die es zurückhalten — oft das Geburtsdatum, den Zeitraum oder die
+Mobilitätsdaten, die die studierende Person selbst einträgt. Sobald sie ausgefüllt sind,
+**geht das Schreiben von selbst hinaus**, ohne dass erneut geklickt wird. Ein Schreiben mit
+Lücken nützte weder für ein Visum noch für eine Unterkunft, daher das Warten. Ein fehlendes
+Logo oder eine fehlende Unterschrift halten dagegen niemals ein Dokument zurück.
+
+Zu beachten: Betroffen sind nur die Nominierungen, die **ab dem 24. Dezember 2026** angenommen
+wurden. Eine ältere Annahme ohne Schreiben ist eine Hochschule, die keines ausstellte, und
+kein wartendes Schreiben.
+
+### „Ich kann den Zugang dieser eingehenden studierenden Person nicht öffnen"
+
+Der Zugang öffnet sich, wenn **die Nominierung bei Ihnen angenommen ist**. Eine Nominierung,
+die noch auf Ihre Antwort wartet, gibt keinen: Nehmen Sie sie zuerst an. Prüfen Sie außerdem,
+dass die studierende Person **in Ihrem Zuständigkeitsbereich** liegt — eine auf einen Campus
+begrenzte Rolle öffnet nur die Zugänge ihres Campus.
 
 ## Rund um das Stipendium
 

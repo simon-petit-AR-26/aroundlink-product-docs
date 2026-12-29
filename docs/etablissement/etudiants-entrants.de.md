@@ -83,6 +83,58 @@ von ihr erwartet.
 > Partner. Zwanzig antworten innerhalb der Woche; die zehn anderen werden automatisch erinnert,
 > ohne dass sie eine einzige E-Mail schreibt.
 
+## Einer eingehenden studierenden Person ihren Zugang geben
+
+**Wofür es da ist.** Einer studierenden Person, die Sie aufnehmen, ihren Bereich öffnen, damit
+sie ihre Nachweise einreichen und ihr Dossier verfolgen kann.
+
+**Für wen.** <span class="al-audience">Verantwortliche für die Eingehenden</span>
+
+**Wie es funktioniert.** Auf der Akte der studierenden Person:
+**Student actions ▸ Send access** — oder **Send access** aus der Tabelle der Aufnahmesession
+heraus, wo es auch **für eine ganze Auswahl** geht. Die studierende Person erhält eine E-Mail
+mit einem Link, um ihr Passwort zu wählen, **sieben Tage lang gültig**. Sobald der Zugang
+hinausgegangen ist, wird aus der Schaltfläche **Resend access**.
+
+Der Zugang öffnet sich, sobald **die Nominierung bei Ihnen angenommen ist**, gleich ob die
+studierende Person über eine Nominierung oder über einen
+[Import](#eingehende-in-eine-aufnahmesession-importieren) gekommen ist. Eine Nominierung, die
+noch auf Ihre Antwort wartet, gibt keinen: Nehmen Sie sie zuerst an.
+
+!!! note "Sie sind es, der ihn öffnet, nicht ihre Herkunftshochschule"
+    Die studierende Person gehört zum Dossier ihrer Herkunftshochschule, aber **der Zugang zu
+    Ihrem Bereich kommt von Ihnen**. Ihr Zuständigkeitsbereich gilt: Eine auf einen Campus
+    begrenzte Rolle öffnet den Zugang der Studierenden ihres Campus.
+
+## Das Annahmeschreiben geht von selbst hinaus
+
+**Wofür es da ist.** Dass die studierende Person ihr Schreiben erhält, ohne dass jemand daran
+denken muss — und dass es **niemals mit Lücken hinausgeht**, da es für ein Visum oder eine
+Unterkunft dient.
+
+**Für wen.** <span class="al-audience">Verantwortliche für die Eingehenden</span>
+
+**Wie es funktioniert.** Wenn Sie eine Nominierung annehmen, wird das Annahmeschreiben
+**automatisch ausgestellt**, auf Grundlage Ihrer [Vorlage](documents.md), und die studierende
+Person wird benachrichtigt.
+
+Wartet die Vorlage auf eine Angabe, die noch niemand erfasst hat — oft das Geburtsdatum, der
+Zeitraum oder die Mobilitätsdaten, die die studierende Person später ausfüllt —, **wartet das
+Schreiben**. Der Reiter **Documents ▸ Issued** ihrer Akte zeigt dann:
+
+> **Acceptance Letter not issued yet**
+> It leaves on its own once these are filled in: *Date of birth, Mobility period…*
+
+Sobald diese Felder ausgefüllt sind — von der studierenden Person in ihrem Profil oder von
+Ihnen auf ihrer Akte —, **geht das Schreiben von selbst hinaus**. Es gibt nichts erneut
+anzuklicken.
+
+!!! note "Diese Meldung ist nur für Sie"
+    Nur die Hochschule, die das Schreiben **ausstellt**, sieht, was es zurückhält. Die
+    Herkunftshochschule und die studierende Person sehen diese Liste nicht: Die studierende
+    Person erhält ihr Schreiben, wenn es vollständig ist, mehr nicht. Ein fehlendes Logo oder
+    eine fehlende Unterschrift halten dagegen niemals ein Dokument zurück.
+
 ## Eingehende in eine Aufnahmesession importieren
 
 **Wofür es da ist.** Eine Liste eingehender Studierender auf einmal hereinholen — per

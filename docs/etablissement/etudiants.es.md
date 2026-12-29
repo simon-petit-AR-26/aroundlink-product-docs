@@ -52,6 +52,38 @@ A + Accepted» no encuentra a un estudiante aceptado en otra campaña.
     [campaña](campagnes.md), una vez que el estudiante está asignado a un
     destino.
 
+## Sacar el informe de movilidad Erasmus+
+
+**Para qué sirve.** Producir, en un solo gesto, la tabla que la Agencia espera sobre sus
+movilidades: una fila por movilidad, con los códigos y las duraciones, en lugar de
+reconstruirla a mano.
+
+**Para quién.** <span class="al-audience">responsable de RI / coordinador</span>
+
+**Cómo funciona.** En **Import / Export**, la entrada **Erasmus+ mobility report** da un
+libro de **una fila por movilidad aceptada** — un estudiante que ha salido dos veces cuenta
+dos filas. Las columnas son fijas, en el orden esperado: sentido, apellido, nombre,
+institución socia y su país, **código Erasmus** del socio, tipo de acuerdo, tipo de
+movilidad (estudios o prácticas), **nivel EQF**, **código ISCED**, fechas de inicio y de
+fin, y la **duración en meses** calculada sobre meses de treinta días.
+
+La exportación sigue a su pantalla: **las filas marcadas** si ha marcado alguna, y si no
+**todos los estudiantes que sus filtros dejan ver**. El filtro **Año** vale por tanto como
+selección de año; sin él, salen todos los años.
+
+La misma entrada existe en la lista de [estudiantes entrantes](etudiants-entrants.md): la
+columna de sentido distingue los dos.
+
+!!! note "Una fecha ausente sigue siendo una casilla vacía"
+    Las fechas vienen primero de las llegadas y salidas **certificadas**, luego de las
+    fechas del contrato de estudios, y después de la ventana de referencia del periodo. Si
+    nada de eso existe, la casilla queda **vacía**: nunca una fecha inventada, que
+    falsearía la duración y el informe.
+
+**Caso de uso.**
+> Para el informe de fin de año, la gestora filtra por el curso académico, saca el libro, y
+> solo le queda comprobar las pocas filas a las que les faltan fechas.
+
 ## Responder a las convocatorias de sus socios
 
 **Para qué sirve.** Cuando un socio le pide sus nominaciones mediante una convocatoria,

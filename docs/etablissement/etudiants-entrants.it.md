@@ -83,6 +83,54 @@ da lui.
 > europei. Venti rispondono nella settimana; gli altri dieci vengono sollecitati
 > automaticamente, senza che lei scriva una sola e-mail.
 
+## Dare il suo accesso a uno studente in entrata
+
+**A cosa serve.** Aprire il suo spazio a uno studente che accogliete, perché depositi i suoi
+documenti e segua la sua pratica.
+
+**Per chi.** <span class="al-audience">responsabile degli studenti in entrata</span>
+
+**Come funziona.** Sulla scheda dello studente, **Student actions ▸ Send access** — oppure
+**Send access** dalla tabella della sessione di accoglienza, dove funziona anche **su
+un'intera selezione**. Lo studente riceve un'e-mail con un link per scegliere la sua password,
+**valido sette giorni**. Una volta partito l'accesso, il pulsante diventa **Resend access**.
+
+L'accesso si apre non appena **la nomina è accettata presso di voi**, che lo studente sia
+arrivato per una nomina o per
+un'[importazione](#importare-studenti-in-entrata-in-una-sessione-di-accoglienza). Una nomina
+ancora in attesa della vostra risposta non ne dà uno: accettatela prima.
+
+!!! note "Siete proprio voi ad aprirlo, non la sua scuola di origine"
+    Lo studente appartiene alla pratica del suo istituto di origine, ma **l'accesso al vostro
+    spazio viene da voi**. Il vostro perimetro si applica: un ruolo limitato a un campus apre
+    l'accesso degli studenti del suo campus.
+
+## La lettera di accettazione parte da sola
+
+**A cosa serve.** Che lo studente riceva la sua lettera senza che nessuno debba pensarci — e
+che non parta **mai con dei vuoti**, visto che serve per un visto o per un alloggio.
+
+**Per chi.** <span class="al-audience">responsabile degli studenti in entrata</span>
+
+**Come funziona.** Quando accettate una nomina, la lettera di accettazione viene **emessa
+automaticamente** a partire dal vostro [modello](documents.md), e lo studente viene avvisato.
+
+Se il modello attende un'informazione che nessuno ha ancora inserito — spesso la data di
+nascita, il periodo o le date di mobilità, che lo studente compila più tardi — **la lettera
+attende**. La scheda **Documents ▸ Issued** della sua pratica mostra allora:
+
+> **Acceptance Letter not issued yet**
+> It leaves on its own once these are filled in: *Date of birth, Mobility period…*
+
+Non appena questi campi sono compilati — dallo studente nel suo profilo, o da voi sulla sua
+scheda — **la lettera parte da sola**. Non c'è nulla da ricliccare.
+
+!!! note "Questo messaggio è solo per voi"
+    Solo l'istituto che **emette** la lettera vede che cosa la trattiene. L'istituto di
+    origine e lo studente non vedono questo elenco: lo studente riceve la sua lettera quando
+    è completa, tutto qui. Un logo o una firma assenti, invece, non trattengono mai un
+    documento.
+
 ## Importare studenti in entrata in una sessione di accoglienza
 
 **A cosa serve.** Far entrare in un colpo solo un elenco di studenti in entrata — ricevuto per
