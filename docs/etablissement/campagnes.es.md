@@ -396,6 +396,57 @@ antes de la descarga**, que indica:
     nominación ya confirmada no tiene nada que hacer en el Dashboard. Las prácticas quedan
     fuera, y las disciplinas se verifican antes de escribir el archivo.
 
+#### Lo que esta exportación no hace
+
+Cuatro límites, que conviene conocer antes del primer envío. El botón **?** de la ventana
+de exportación los recuerda y remite aquí.
+
+1. **El archivo crea nominaciones, no anula ninguna.** Una nominación enviada por error se
+   retira en el Dashboard, a mano.
+2. **No actualiza una nominación ya enviada.** Una fecha o un nivel corregidos en
+   AroundLink no se propagan: la corrección se hace en los dos lados.
+3. **Las respuestas del socio no vuelven a AroundLink.** Lo que acepta o rechaza en el
+   Dashboard lo registra usted mismo aquí, indicando el canal.
+4. **El mismo estudiante enviado dos veces queda nominado dos veces.** El Dashboard no
+   reconoce un duplicado. Por eso la vista previa aparta las filas que ya han salido.
+
+**El orden que hay que respetar**: nomine primero en AroundLink y envíe después, **una sola
+vez**.
+
+### Exportar los contratos de estudios para el Dashboard EWP
+
+**Para qué sirve.** Crear en el Dashboard EWP los contratos de estudios de sus estudiantes
+nominados, sin volver a introducirlos uno a uno.
+
+**Para quién.** <span class="al-audience">responsable de RI / coordinador</span>
+
+**Cómo funciona.** En la pestaña de gestión de las preferencias, **Campaign actions ▸ EWP
+Dashboard OLA file**. Como para las nominaciones, se abre una **vista previa** antes de la
+descarga: el número de contratos que saldrán, los ya enviados que quedan fuera, y **la
+lista nominal de los que se quedan en tierra, con el motivo** — fechas de movilidad
+desconocidas, correo electrónico del estudiante ausente, código Erasmus de la institución
+de acogida ausente, o uno de los cuatro interlocutores del acuerdo sin rellenar. **Download
+the file** produce el archivo.
+
+En el Dashboard se deposita en **Mobilities (OLA 3.0) ▸ Upload**.
+
+!!! info "Lo que lleva este archivo, y lo que no lleva"
+    El archivo **crea el contrato** y nombra a sus interlocutores: el estudiante, sus
+    fechas, su institución, la de acogida, y las cuatro personas inscritas en el acuerdo —
+    contacto y firmante de cada lado. **No lleva ningún curso**: la tabla A se rellena
+    después, en el Dashboard o en AroundLink.
+
+    Solo salen los contratos de las nominaciones **aceptadas por el socio**, sobre
+    **acuerdos interinstitucionales** — las prácticas quedan fuera. Como para las
+    nominaciones, **nada vuelve**: lo que el socio decide en el Dashboard no sube hasta
+    aquí.
+
+!!! warning "Un contrato ya enviado no vuelve a salir"
+    La vista previa aparta los contratos que salieron en un archivo anterior, y la descarga
+    los marca como enviados. Una casilla permite **volver a incluirlos** — solo aparece
+    después de un primer envío, y sirve únicamente para **recuperar un envío fallido**: el
+    Dashboard solo sabe crear, y un estudiante enviado dos veces tiene dos contratos.
+
 ## Las estadísticas de una campaña
 
 **Para qué sirve.** Saber en qué punto está una campaña, por qué hay estudiantes sin

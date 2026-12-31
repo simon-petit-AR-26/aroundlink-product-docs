@@ -49,6 +49,14 @@ C'est volontaire, si votre établissement a masqué le classement aux étudiants
 est dans [Ce que vos étudiants voient](etablissement/parametres.md#ce-que-vos-etudiants-voient) — vous et votre équipe
 continuez de le voir.
 
+### « Une de mes étapes est repassée en rouge »
+
+Le bureau l'a **renvoyée pour correction**. Elle remonte en tête de la liste, marquée **To
+correct**, avec le motif écrit par le bureau dans un encadré rouge. Corrigez ce qui est
+demandé et **redéposez au même endroit** : le motif disparaît. Les étapes qui dépendaient de
+celle-là restent fermées jusqu'à sa validation, même si une version plus ancienne de la même
+pièce avait déjà été acceptée.
+
 ### « Je n'ai pas reçu mes accès »
 
 Un accès ouvert n'est pas un accès reçu. Regardez la colonne d'état de l'accès sur votre
@@ -172,6 +180,26 @@ Dans les deux cas, les messages déjà échangés rejoignent la fiche dès sa cr
 
 Si le volet refuse l'adresse, c'est qu'elle appartient à **un collègue de votre
 établissement** : en faire un contact partenaire brouillerait l'historique de la relation.
+
+### « La lettre d'acceptation de mon entrant ne part pas »
+
+Elle **attend un champ vide**. Ouvrez sa fiche, onglet **Documents ▸ Issued** : le bandeau
+nomme les champs qui la retiennent — souvent la date de naissance, la période ou les dates de
+mobilité, que l'étudiant renseigne lui-même. Dès qu'ils sont remplis, **la lettre part
+d'elle-même**, sans qu'on reclique. Une lettre avec des blancs ne servirait ni pour un visa
+ni pour un logement, d'où l'attente. Un logo ou une signature manquants, eux, ne retiennent
+jamais un document.
+
+À noter : seules les nominations acceptées **à partir du 24 décembre 2026** sont concernées.
+Une acceptation plus ancienne sans lettre est un établissement qui n'en émettait pas, pas une
+lettre en attente.
+
+### « Je ne peux pas ouvrir l'accès de cet étudiant entrant »
+
+L'accès s'ouvre quand **la nomination est acceptée chez vous**. Une nomination encore en
+attente de votre réponse n'en donne pas : acceptez-la d'abord. Vérifiez aussi que l'étudiant
+est **dans votre périmètre** — un rôle limité à un campus n'ouvre que les accès de son
+campus.
 
 ## Côté bourse
 

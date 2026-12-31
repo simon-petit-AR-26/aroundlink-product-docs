@@ -82,6 +82,54 @@ it.
 > Twenty answer within the week; the other ten are reminded automatically, without her
 > writing a single email.
 
+## Giving an incoming student their access
+
+**What it's for.** Opening their space to a student you are hosting, so they can upload
+their pieces and follow their file.
+
+**Who it's for.** <span class="al-audience">incoming students manager</span>
+
+**How it works.** On the student's record, **Student actions ▸ Send access** — or
+**Send access** from the welcome session's table, where it also works **on a whole
+selection**. The student receives an email with a link to choose their password, **valid
+for seven days**. Once the access has gone out, the button becomes **Resend access**.
+
+The access opens as soon as **the nomination is accepted at your institution**, whether the
+student arrived through a nomination or through an
+[import](#import-incoming-students-into-a-welcome-session). A nomination still waiting for
+your answer does not give one: accept it first.
+
+!!! note "You are the one who opens it, not their home school"
+    The student belongs to their home institution's file, but **the access to your space
+    comes from you**. Your perimeter applies: a role limited to one campus opens the access
+    of the students of its campus.
+
+## The acceptance letter goes out on its own
+
+**What it's for.** So the student receives their letter without anyone having to think about
+it — and so it **never goes out with blanks**, since it is used for a visa or for housing.
+
+**Who it's for.** <span class="al-audience">incoming students manager</span>
+
+**How it works.** When you accept a nomination, the acceptance letter is **issued
+automatically** from your [template](documents.md), and the student is notified.
+
+If the template is waiting for information nobody has entered yet — often the date of birth,
+the period or the mobility dates, which the student fills in later — **the letter waits**.
+The **Documents ▸ Issued** tab of their record then shows:
+
+> **Acceptance Letter not issued yet**
+> It leaves on its own once these are filled in: *Date of birth, Mobility period…*
+
+As soon as those fields are filled in — by the student in their profile, or by you on their
+record — **the letter leaves on its own**. There is nothing to click again.
+
+!!! note "This message is for you only"
+    Only the institution that **issues** the letter sees what is holding it back. The home
+    institution and the student do not see this list: the student receives their letter when
+    it is complete, and that is all. A missing logo or signature, on the other hand, never
+    holds a document back.
+
 ## Import incoming students into a welcome session
 
 **What it is for.** Bring in a whole list of incoming students at once — received by email

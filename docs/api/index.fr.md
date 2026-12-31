@@ -102,7 +102,7 @@ essayer depuis le navigateur. AroundLink en publie deux, sur l'adresse de produc
 | Page | Ce qu'elle décrit |
 |---|---|
 | [api.aroundlink.com/api/docs](https://api.aroundlink.com/api/docs) | l'**API de lecture** : chaque opération, chaque champ, chaque réponse, en anglais et en français |
-| [api.aroundlink.com/apis/docs](https://api.aroundlink.com/apis/docs) | l'**API de l'application** : toutes les opérations qu'utilise AroundLink lui-même, dont la [synchronisation des étudiants](synchronisation.md) |
+| [api.aroundlink.com/apis/docs](https://api.aroundlink.com/apis/docs) | l'**API de l'application** : toutes les opérations qu'utilise AroundLink lui-même, dont la [synchronisation des étudiants](synchronisation.md) — en anglais et en français |
 
 Les deux s'ouvrent sans compte. Elles décrivent la production : sur la première, seules
 les lectures peuvent y être essayées.

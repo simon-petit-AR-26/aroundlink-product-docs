@@ -12,12 +12,13 @@ standard aperto che collega un assistente IA a una fonte di dati. Il vostro assi
 i vostri dati **in sola lettura**, con la chiave personale di chi pone la domanda.
 Nulla viene mai scritto attraverso questa porta.
 
-## Collegare il proprio assistente
+## Creare la propria chiave e collegare il proprio assistente
 
-In **Impostazioni ▸ Connectors ▸ MCP**, ciascuno:
+In **Impostazioni ▸ Connectors ▸ MCP**:
 
-1. **crea la propria chiave** — inizia con `alk_mcp_`, vale **6 mesi**, e viene mostrata per
-   intero solo alla sua creazione;
+1. **un amministratore del vostro istituto crea la chiave** — inizia con `alk_mcp_`,
+   vale **6 mesi**, e viene mostrata per intero solo alla sua creazione. Gli altri account
+   vedono la schermata, ma non il pulsante: chiedono la propria chiave a un amministratore;
 2. **sceglie il proprio assistente** (Claude, ChatGPT, Mistral): la schermata fornisce i passaggi esatti,
    con il link alla pagina dei connettori dell'assistente;
 3. **pone la sua prima domanda**, per esempio « Give me an overview of my partners and
@@ -28,6 +29,17 @@ In **Impostazioni ▸ Connectors ▸ MCP**, ciascuno:
 | Claude, Mistral | `https://api.aroundlink.com/mcp` | intestazione `Authorization: Bearer alk_mcp_…` |
 | ChatGPT | `https://api.aroundlink.com/mcp/k/alk_mcp_…` | nell'indirizzo stesso |
 | Claude Code | `claude mcp add --transport http aroundlink https://api.aroundlink.com/mcp --header "Authorization: Bearer alk_mcp_…"` | nel comando |
+
+!!! info "Se il vostro client aggiunge una barra o ripete la parola «Bearer»"
+    L'indirizzo accetta la **barra finale** che alcuni client aggiungono da soli:
+    `https://api.aroundlink.com/mcp/` porta allo stesso punto di `…/mcp`. E la chiave viene
+    letta anche se la schermata del connettore ha già scritto `Bearer` davanti, se è tra
+    virgolette o se è incollata da sola senza prefisso. Non c'è nulla da correggere.
+
+    Il vostro assistente può anche leggere la scheda pubblica del server,
+    `https://api.aroundlink.com/.well-known/oauth-protected-resource`, prima di collegarsi:
+    indica che la chiave viaggia nell'intestazione `Authorization` e che **non c'è alcun OAuth
+    da configurare** — la chiave si crea in Impostazioni ▸ Connectors ▸ MCP, e basta.
 
 !!! warning "Una chiave per persona, da tenere per sé"
     La chiave agisce a nome di chi l'ha creata. Un connettore aggiunto per un'intera
@@ -46,10 +58,24 @@ aggiungerli.
 | Partner: nome, paese, zona, città, stato attivo, nascosto agli studenti | Nessun nome, cognome, e-mail, indirizzo né identificativo di studente |
 | Accordi: tipo, stato, anno di inizio, anno di fine, durata | L'Atlas mondiale, in nessuna forma |
 | Posti previsti: anno, periodo, livello di studio, direzione, numero | I contatti dei partner |
-| Conteggi di studenti, mai una persona: mobilità accettate, in uscita e in entrata per anno, periodo, livello, partner. 1 o 2 vengono mostrati come « meno di 3 », con un link all'elenco in AroundLink | Gli importi delle mobilità a pagamento |
+| Conteggi di studenti, mai una persona: mobilità accettate, in uscita e in entrata per anno, periodo, livello, partner. **Da 1 a 4, la cifra diventa « meno di 5 »**, e ogni numero che permetterebbe di risalirvi per sottrazione viene nascosto. Un link porta all'elenco in AroundLink | Gli importi delle mobilità a pagamento |
 | Le vostre impostazioni: periodi, livelli di studio, campus | Firmatari, note interne, condizioni, clausole e PDF |
 
 Questa tabella è quella mostrata dalla schermata **Impostazioni ▸ Connectors ▸ MCP**.
+
+!!! info "Il fornitore dell'assistente, e il vostro contratto con lui"
+    La schermata di creazione della chiave mostra questa frase, che il vostro reparto IT deve
+    leggere prima di aprire la porta:
+
+    > Answers are sent to the AI assistant you connect, and so to its provider, under your
+    > organisation's agreement with it. That provider is not a sub-processor of AroundLink:
+    > check that your agreement covers this use, including where the data is processed and
+    > whether it may be used to train models.
+
+    In chiaro: le risposte partono verso l'assistente che **voi** collegate, dunque verso il
+    suo editore, sotto **il vostro** contratto con lui. Questo editore non è un
+    sub-responsabile del trattamento di AroundLink. Verificate che il vostro contratto copra
+    questo uso — dove i dati vengono trattati, e se possono servire ad addestrare modelli.
 
 ## Gli strumenti
 
@@ -69,6 +95,10 @@ Questa tabella è quella mostrata dalla schermata **Impostazioni ▸ Connectors 
 
 Gli elenchi procedono per pagine: l'assistente vede quando una risposta è troncata e chiede il
 seguito.
+
+Uno strumento può essere **disattivato**: sparisce allora dall'elenco che vede l'assistente, e
+una chiamata diretta risponde che non è disponibile. La disattivazione vale già dalla chiamata
+successiva, senza toccare la vostra chiave.
 
 ## Esempio completo
 
@@ -109,8 +139,11 @@ in `content`, per gli assistenti che leggono solo quello.*
 ## Il registro delle chiamate
 
 **Impostazioni ▸ Connectors ▸ MCP ▸ Usage journal** mostra chi, nel vostro istituto, ha
-interrogato l'assistente, con quale strumento, quando e con quale risultato. **Ciò che l'IA ha ricevuto
-non viene mai conservato.**
+interrogato l'assistente: lo strumento chiamato, **i parametri inviati** (colonna
+*Parameters*: il paese, l'anno, il partner richiesti), il momento e il risultato.
+
+**La risposta, invece, non viene mai conservata** — né ciò che l'IA ha ricevuto, né ciò che
+ne ha fatto. Il registro si conserva **un anno**, poi si cancella da solo.
 
 ## Gli errori
 
@@ -119,16 +152,20 @@ non viene mai conservato.**
 | `401` | `{"error":"MCP key missing."}` | l'assistente non invia la chiave: rivedere il passaggio « Add your key » |
 | `401` | `{"error":"Invalid or expired MCP key."}` | chiave errata, rigenerata o di oltre 6 mesi: crearne una nuova |
 | `401` | `{"error":"This account no longer has the MCP permission."}` | il ruolo dell'account non consente più l'assistente: rivolgersi a un amministratore |
-| `429` | intestazione `Retry-After: 60` | troppe chiamate: attendere un minuto |
+| `429` | `Too many MCP calls. Please wait a minute and try again.` — intestazione `Retry-After: 60` | più di 60 chiamate nel minuto: attendere un minuto |
+| `429` | `Daily limit of MCP calls reached for this key. It resets at midnight; the AroundLink team can raise it on request.` | il tetto del giorno è raggiunto: riparte a mezzanotte, oppure il team AroundLink lo alza |
 
 Un argomento malformato non interrompe la conversazione: lo strumento risponde con un messaggio leggibile
 che l'assistente corregge da solo, per esempio « Argument inconnu « recherche ». Arguments
 acceptés : nom, zone, pays, page, filtre. »
 
-## I limiti
+## I limiti: chiamate al minuto, al giorno, durata della chiave
 
 - **Sola lettura**, solo sul vostro istituto.
 - **60 chiamate al minuto** e per chiave.
+- **1 000 chiamate al giorno** e per chiave, azzerate a mezzanotte. Il contatore del giorno
+  è mostrato sulla schermata della chiave (*Requests today*). Il team AroundLink alza questo
+  tetto su richiesta; sopravvive alla rigenerazione della chiave.
 - **20 chiavi rifiutate al minuto** da uno stesso indirizzo IP: oltre, l'indirizzo viene
   rallentato per un minuto.
 - **Una chiave per persona**: crearne una nuova sostituisce la precedente.

@@ -136,6 +136,11 @@ documento que recibe por correo se sube desde el expediente, con sus fechas; una
 validada por el acuerdo de aprendizaje en línea lo indica — *Validated via Online Learning
 Agreement*.
 
+![El expediente de una beca: la movilidad, el importe, y después el anticipo y el saldo uno
+al lado del otro con los documentos que los desbloquean.](../assets/screenshots/bourse-dossier.png)
+
+*El anticipo y el saldo frente a frente: cada cuadro enumera sus documentos, marca lo que está validado, y muestra lo que retiene el dinero.*
+
 Un expediente se **elimina** mientras no se haya pagado nada; después se **anula** (motivo
 obligatorio) y puede **reabrirse**: el dinero ya pagado sigue en las cuentas, el expediente
 sale del circuito de pago. Su **historial** dice quién cambió qué, y cuándo.

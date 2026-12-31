@@ -9,6 +9,9 @@ questions:
   - How do I open my campaign to students?
   - How do I run the allocation?
   - How do I add a colleague?
+  - How do I customise my dashboard?
+  - How do I pull the Erasmus+ report?
+  - How do I send a document back to be corrected?
   - Where do I click to do this?
 ---
 
@@ -164,6 +167,27 @@ and login email are enough; the rest can wait.
     An incoming student is born from a **nomination attached to an agreement** — through a
     call for nominations, or the incoming import. There is no creation form.
 
+### Pull the Erasmus+ mobility report
+
+**Where.** Students ▸ Outgoing (or Incoming) ▸ **Import / Export** ▸ *Erasmus+ mobility report*.
+
+1. Filter on the **school year** you want first — without a filter, every year goes out.
+2. Tick rows if you only want some of them; otherwise everything your filters leave visible
+   goes out.
+3. **Erasmus+ mobility report**: the workbook downloads, one row per accepted mobility.
+
+### Send a document back to the student for correction
+
+**Where.** Validations ▸ the document ▸ **Refuse**.
+
+1. Choose **Refuse** and **write the reason**: that is what the student will read, word for
+   word.
+2. The step goes back to **To correct** at the top of their to-do list, with your reason.
+3. The student corrects it and uploads it again in the same place; the reason then
+   disappears from their screen.
+
+The steps that depended on that one stay closed until it is validated.
+
 ## Campaigns
 
 ### Create a campaign
@@ -253,3 +277,17 @@ whether it serves your outgoing students or shows on your fact sheet for incomin
 Roles themselves are composed in Settings ▸ **Roles**: for each area, three levels — **View**
 (consult), **Prepare** (create and edit, nothing leaves the tool) and **Decide** (validate,
 send, delete, export).
+
+### Customise your dashboard
+
+**Where.** The dashboard ▸ **Customize**, top right.
+
+1. **Add widget** opens the catalogue: look for the card, click it, and it lands at the
+   bottom.
+2. **Drag it** into place: the others move aside on their own.
+3. The **cross** at the top of a card removes it.
+4. **Done** closes the mode. Everything is already saved — there is no *Save* button, and
+   no undo. **Reset** brings back the original layout.
+
+Card sizes cannot be adjusted, and the layout is kept **in this browser**, not on your
+account.

@@ -9,6 +9,9 @@ questions:
   - Wie öffne ich meine Kampagne für die Studierenden?
   - Wie starte ich die Zuteilung?
   - Wie füge ich eine Kollegin oder einen Kollegen hinzu?
+  - Wie passe ich mein Dashboard an?
+  - Wie gebe ich den Erasmus+-Bericht aus?
+  - Wie schicke ich ein Dokument zur Korrektur zurück?
   - Wo klicke ich, um das zu tun?
 ---
 
@@ -172,6 +175,29 @@ für die Anmeldung genügen; der Rest wird später ergänzt.
     Nominierung** — über einen Aufruf zur Nominierung oder über den Import der Eingehenden.
     Es gibt kein Formular zum Anlegen.
 
+### Den Erasmus+-Mobilitätsbericht ausgeben
+
+**Wo.** Students ▸ Outgoing (oder Incoming) ▸ **Import / Export** ▸ *Erasmus+ mobility report*.
+
+1. Filtern Sie zuerst auf das gewünschte **Studienjahr** — ohne Filter gehen alle Jahre hinaus.
+2. Haken Sie Zeilen an, wenn Sie nur einen Teil möchten; sonst geht alles hinaus, was Ihre
+   Filter sehen lassen.
+3. **Erasmus+ mobility report**: Die Arbeitsmappe wird heruntergeladen, eine Zeile pro
+   angenommener Mobilität.
+
+### Ein Dokument zur Korrektur an die studierende Person zurückschicken
+
+**Wo.** Validations ▸ das Dokument ▸ **Refuse**.
+
+1. Wählen Sie **Refuse** und **schreiben Sie den Grund**: Genau ihn wird die studierende Person
+   lesen, Wort für Wort.
+2. Der Schritt wechselt zurück auf **To correct**, an die Spitze ihrer Aufgabenliste, mit Ihrem
+   Grund.
+3. Die studierende Person korrigiert und reicht an derselben Stelle erneut ein; der Grund
+   verschwindet dann von ihrem Bildschirm.
+
+Die Schritte, die von diesem abhingen, bleiben geschlossen, bis er bestätigt ist.
+
 ## Kampagnen
 
 ### Eine Kampagne anlegen
@@ -268,3 +294,17 @@ erscheint.
 Die Rollen selbst werden unter Settings ▸ **Roles** zusammengestellt: für jeden Bereich drei
 Stufen — **View** (einsehen), **Prepare** (anlegen und ändern, nichts verlässt das Werkzeug)
 und **Decide** (bestätigen, versenden, löschen, exportieren).
+
+### Das eigene Dashboard anpassen
+
+**Wo.** Das Dashboard ▸ **Customize**, oben rechts.
+
+1. **Add widget** öffnet den Katalog: Suchen Sie die Karte, klicken Sie sie an, sie wird unten
+   platziert.
+2. **Ziehen Sie sie** an ihren Platz: Die anderen weichen von selbst aus.
+3. Das **Kreuz** oben auf einer Karte entfernt sie.
+4. **Done** schließt den Modus. Alles ist bereits gespeichert — es gibt keine Schaltfläche
+   *Speichern* und kein Rückgängigmachen. **Reset** bringt die ursprüngliche Anordnung zurück.
+
+Die Größe der Karten lässt sich nicht einstellen, und die Anordnung wird **in diesem Browser**
+gespeichert, nicht in Ihrem Konto.

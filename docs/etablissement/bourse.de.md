@@ -132,6 +132,11 @@ liest, bevor sie neu hinterlegt. Einen Nachweis, der Sie per E-Mail erreicht, hi
 dem Dossier heraus, mit seinen Daten; eine Zeile, die über die Online-Lernvereinbarung bestätigt
 wurde, sagt es — *Validated via Online Learning Agreement*.
 
+![Das Dossier eines Stipendiums: die Mobilität, der Betrag, dann der Vorschuss und der
+Restbetrag nebeneinander mit den Nachweisen, die sie freigeben.](../assets/screenshots/bourse-dossier.png)
+
+*Der Vorschuss und der Restbetrag einander gegenüber: Jedes Feld listet seine Nachweise auf, hakt ab, was bestätigt ist, und zeigt, was das Geld zurückhält.*
+
 Ein Dossier lässt sich **löschen**, solange nichts ausgezahlt wurde; danach wird es **storniert**
 (Grund verpflichtend) und kann **wieder geöffnet** werden: das bereits gezahlte Geld bleibt in den
 Konten, das Dossier verlässt den Zahlungsweg. Seine **Historie** sagt, wer was wann geändert hat.

@@ -52,6 +52,37 @@ A + Accepted» non ritrova uno studente accettato in un'altra campagna.
     dalla [campagna](campagnes.md), una volta che lo studente è assegnato a una
     destinazione.
 
+## Tirare fuori il rapporto di mobilità Erasmus+
+
+**A cosa serve.** Produrre, con un solo gesto, la tabella che l'Agenzia attende sulle vostre
+mobilità: una riga per mobilità, con i codici e le durate, invece di ricostruirla a mano.
+
+**Per chi.** <span class="al-audience">responsabile RI / coordinatore</span>
+
+**Come funziona.** In **Import / Export**, la voce **Erasmus+ mobility report** dà una
+cartella di lavoro con **una riga per mobilità accettata** — uno studente partito due volte
+conta due righe. Le colonne sono fisse, nell'ordine atteso: direzione, cognome, nome,
+istituto partner e il suo paese, **codice Erasmus** del partner, tipo di accordo, tipo di
+mobilità (studi o tirocinio), **livello EQF**, **codice ISCED**, date di inizio e di fine, e
+la **durata in mesi** calcolata su mesi di trenta giorni.
+
+L'esportazione segue la vostra schermata: **le righe spuntate** se ne avete spuntate,
+altrimenti **tutti gli studenti che i vostri filtri lasciano vedere**. Il filtro **Anno** vale
+quindi come selezione dell'anno; senza di esso, partono tutti gli anni.
+
+La stessa voce esiste sull'elenco degli [studenti in entrata](etudiants-entrants.md): la
+colonna della direzione distingue i due.
+
+!!! note "Una data assente resta una casella vuota"
+    Le date vengono prima dagli arrivi e dalle partenze **certificati**, poi dalle date del
+    contratto pedagogico, poi dalla finestra di riferimento del periodo. Se nulla di tutto
+    questo esiste, la casella resta **vuota**: mai una data inventata, che falserebbe la
+    durata e il rapporto.
+
+**Caso d'uso.**
+> Per il rapporto di fine anno, la responsabile filtra sull'anno accademico, tira fuori la
+> cartella di lavoro, e non le resta che verificare le poche righe a cui mancano le date.
+
 ## Rispondere agli inviti dei vostri partner
 
 **A cosa serve.** Quando un partner vi chiede le vostre nomine con un invito, tutto si

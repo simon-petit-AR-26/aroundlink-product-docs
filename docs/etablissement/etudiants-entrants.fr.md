@@ -83,6 +83,54 @@ de lui.
 > européens. Vingt répondent dans la semaine ; les dix autres sont relancés automatiquement,
 > sans qu'elle écrive un seul e-mail.
 
+## Donner son accès à un étudiant entrant
+
+**À quoi ça sert.** Ouvrir son espace à un étudiant que vous accueillez, pour qu'il dépose
+ses pièces et suive son dossier.
+
+**Pour qui.** <span class="al-audience">gestionnaire des entrants</span>
+
+**Comment ça marche.** Sur la fiche de l'étudiant, **Student actions ▸ Send access** — ou
+**Send access** depuis le tableau de la session d'accueil, où il se fait aussi **sur une
+sélection entière**. L'étudiant reçoit un e-mail avec un lien pour choisir son mot de passe,
+**valable sept jours**. Une fois l'accès parti, le bouton devient **Resend access**.
+
+L'accès s'ouvre dès que **la nomination est acceptée chez vous**, que l'étudiant soit arrivé
+par une nomination ou par un [import](#importer-des-entrants-dans-une-session-daccueil). Une
+nomination encore en attente de votre réponse n'en donne pas : acceptez-la d'abord.
+
+!!! note "C'est bien vous qui l'ouvrez, pas son école d'origine"
+    L'étudiant appartient au dossier de son établissement d'origine, mais **l'accès à votre
+    espace vient de vous**. Votre périmètre s'applique : un rôle limité à un campus ouvre
+    l'accès des étudiants de son campus.
+
+## La lettre d'acceptation part toute seule
+
+**À quoi ça sert.** Que l'étudiant reçoive sa lettre sans que personne ait à y penser — et
+qu'elle ne parte **jamais avec des blancs**, puisqu'elle sert pour un visa ou un logement.
+
+**Pour qui.** <span class="al-audience">gestionnaire des entrants</span>
+
+**Comment ça marche.** Quand vous acceptez une nomination, la lettre d'acceptation est
+**émise automatiquement** à partir de votre [modèle](documents.md), et l'étudiant est
+prévenu.
+
+Si le modèle attend une information que personne n'a encore saisie — souvent la date de
+naissance, la période ou les dates de mobilité, que l'étudiant remplit plus tard — **la
+lettre attend**. L'onglet **Documents ▸ Issued** de sa fiche affiche alors :
+
+> **Acceptance Letter not issued yet**
+> It leaves on its own once these are filled in: *Date of birth, Mobility period…*
+
+Dès que ces champs sont remplis — par l'étudiant dans son profil, ou par vous sur sa fiche —
+**la lettre part d'elle-même**. Il n'y a rien à recliquer.
+
+!!! note "Ce message n'est que pour vous"
+    Seul l'établissement qui **émet** la lettre voit ce qui la retient. L'établissement
+    d'origine et l'étudiant ne voient pas cette liste : l'étudiant reçoit sa lettre quand
+    elle est complète, c'est tout. Un logo ou une signature absents, eux, ne retiennent
+    jamais un document.
+
 ## Importer des entrants dans une session d'accueil
 
 **À quoi ça sert.** Faire entrer d'un coup une liste d'étudiants entrants — reçue par

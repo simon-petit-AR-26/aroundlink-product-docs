@@ -387,6 +387,54 @@ che dice:
     confermata non ha più nulla da fare nel Dashboard. I tirocini restano fuori, e le
     discipline sono verificate prima della scrittura del file.
 
+#### Ciò che questa esportazione non fa
+
+Quattro limiti, da conoscere prima del primo invio. Il pulsante **?** della finestra di
+esportazione li richiama e rimanda qui.
+
+1. **Il file crea delle nomine, non ne annulla nessuna.** Una nomina inviata per errore si
+   ritira nel Dashboard, a mano.
+2. **Non aggiorna una nomina già inviata.** Una data o un livello corretti in AroundLink non
+   si propagano: la correzione si fa da entrambe le parti.
+3. **Le risposte del partner non tornano in AroundLink.** Ciò che accetta o rifiuta nel
+   Dashboard, lo registrate qui voi stessi, indicando il canale.
+4. **Lo stesso studente inviato due volte è nominato due volte.** Il Dashboard non riconosce
+   un doppione. Per questo l'anteprima scarta le righe già partite.
+
+**L'ordine da tenere**: nominate prima in AroundLink, inviate poi, **una sola volta**.
+
+### Esportare i contratti pedagogici per il Dashboard EWP
+
+**A cosa serve.** Creare nel Dashboard EWP i contratti pedagogici dei vostri studenti
+nominati, senza inserirli uno a uno.
+
+**Per chi.** <span class="al-audience">responsabile RI / coordinatore</span>
+
+**Come funziona.** Nella scheda di gestione delle preferenze, **Campaign actions ▸ EWP
+Dashboard OLA file**. Come per le nomine, un'**anteprima** si apre prima del download: il
+numero di contratti che partiranno, quelli già inviati che restano fuori, e **l'elenco
+nominativo di chi resta a terra, con la ragione** — date di mobilità sconosciute, e-mail
+dello studente mancante, codice Erasmus dell'istituto ospitante assente, o uno dei quattro
+interlocutori dell'accordo non compilato. **Download the file** produce il file.
+
+Sul Dashboard, si deposita sotto **Mobilities (OLA 3.0) ▸ Upload**.
+
+!!! info "Ciò che questo file porta, e ciò che non porta"
+    Il file **crea il contratto** e nomina i suoi interlocutori: lo studente, le sue date, il
+    vostro istituto, quello ospitante, e le quattro persone iscritte sull'accordo — contatto
+    e firmatario di ciascuna parte. **Non porta alcun corso**: la tabella A si compila
+    dopo, nel Dashboard o in AroundLink.
+
+    Partono solo i contratti delle nomine **accettate dal partner**, su **accordi
+    interistituzionali** — i tirocini restano fuori. Come per le nomine, **nulla torna
+    indietro**: ciò che il partner decide sul Dashboard non risale fin qui.
+
+!!! warning "Un contratto già inviato non riparte"
+    L'anteprima scarta i contratti partiti in un file precedente, e il download li segna come
+    inviati. Una casella permette di **includerli di nuovo** — compare solo dopo un primo
+    invio, e serve soltanto a **recuperare un invio fallito**: il Dashboard sa solo creare, e
+    uno studente inviato due volte ha due contratti.
+
 ## Le statistiche di una campagna
 
 **A cosa serve.** Sapere a che punto è una campagna, perché degli studenti non sono

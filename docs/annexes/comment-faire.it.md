@@ -9,6 +9,9 @@ questions:
   - Come apro la mia campagna agli studenti?
   - Come avvio l'assegnazione?
   - Come aggiungo un collega?
+  - Come personalizzo la mia dashboard?
+  - Come tiro fuori il rapporto Erasmus+?
+  - Come rinvio un documento da correggere?
   - Dove clicco per farlo?
 ---
 
@@ -170,6 +173,28 @@ accesso bastano; il resto si completa più tardi.
     invito alla nomina, oppure con l'importazione degli studenti in entrata. Non esiste un
     modulo di creazione.
 
+### Tirare fuori il rapporto di mobilità Erasmus+
+
+**Dove.** Students ▸ Outgoing (oppure Incoming) ▸ **Import / Export** ▸ *Erasmus+ mobility report*.
+
+1. Filtrate prima sull'**anno accademico** voluto — senza filtro, partono tutti gli anni.
+2. Spuntate delle righe se ne volete solo una parte; altrimenti parte tutto ciò che i filtri
+   lasciano vedere.
+3. **Erasmus+ mobility report**: la cartella di lavoro si scarica, una riga per mobilità
+   accettata.
+
+### Rinviare un documento allo studente per correzione
+
+**Dove.** Validations ▸ il documento ▸ **Refuse**.
+
+1. Scegliete **Refuse** e **scrivete il motivo**: è quello che lo studente leggerà, parola per
+   parola.
+2. La tappa torna a **To correct** in testa al suo elenco di compiti, con il vostro motivo.
+3. Lo studente corregge e rideposita nello stesso posto; il motivo sparisce allora dalla sua
+   schermata.
+
+Le tappe che dipendevano da quella restano chiuse finché non è validata.
+
 ## Campagne
 
 ### Creare una campagna
@@ -262,3 +287,16 @@ se serve ai vostri studenti in uscita o compare sulla vostra scheda per quelli i
 I ruoli stessi si compongono in Settings ▸ **Roles**: per ogni ambito, tre
 livelli — **View** (consultare), **Prepare** (creare e modificare, nulla esce dallo
 strumento) e **Decide** (convalidare, inviare, eliminare, esportare).
+
+### Personalizzare la propria dashboard
+
+**Dove.** La dashboard ▸ **Customize**, in alto a destra.
+
+1. **Add widget** apre il catalogo: cercate la scheda, cliccatela, si posa in fondo.
+2. **Trascinatela** al suo posto: le altre si scostano da sole.
+3. La **croce** in alto su una scheda la toglie.
+4. **Done** richiude la modalità. Tutto è già salvato — non c'è un pulsante *Salva*, né un
+   annullamento. **Reset** riporta la disposizione originaria.
+
+La dimensione delle schede non si regola, e la disposizione è conservata **in questo
+browser**, non sul vostro account.

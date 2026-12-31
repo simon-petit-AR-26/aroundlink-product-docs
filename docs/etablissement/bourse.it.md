@@ -131,6 +131,11 @@ rifiuto richiede una motivazione, che lo studente legge prima di ricaricare. Un 
 per e-mail si carica dalla pratica, con le sue date; una riga convalidata dal contratto
 formativo online lo dice — *Validated via Online Learning Agreement*.
 
+![La pratica di una borsa: la mobilità, l'importo, poi l'anticipo e il saldo affiancati
+con i documenti che li sbloccano.](../assets/screenshots/bourse-dossier.png)
+
+*L'anticipo e il saldo faccia a faccia: ogni riquadro elenca i suoi documenti, spunta ciò che è convalidato, e mostra ciò che trattiene il denaro.*
+
 Una pratica si **elimina** finché nulla è stato versato; in seguito si **annulla** (motivo
 obbligatorio) e può essere **riaperta**: il denaro già versato resta nei conti, la pratica
 esce dal circuito di pagamento. Il suo **storico** dice chi ha cambiato cosa, e quando.

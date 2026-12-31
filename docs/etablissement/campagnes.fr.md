@@ -387,6 +387,55 @@ qui dit :
     confirmée n'a plus rien à faire dans le Dashboard. Les stages restent dehors, et les
     disciplines sont vérifiées avant l'écriture du fichier.
 
+#### Ce que cet export ne fait pas
+
+Quatre limites, à connaître avant le premier envoi. Le bouton **?** de la fenêtre d'export
+les rappelle et renvoie ici.
+
+1. **Le fichier crée des nominations, il n'en annule aucune.** Une nomination envoyée par
+   erreur se retire dans le Dashboard, à la main.
+2. **Il ne met pas à jour une nomination déjà envoyée.** Une date ou un niveau corrigé dans
+   AroundLink ne se propage pas : la correction se fait des deux côtés.
+3. **Les réponses du partenaire ne reviennent pas dans AroundLink.** Ce qu'il accepte ou
+   refuse dans le Dashboard, vous l'enregistrez ici vous-même, en indiquant le canal.
+4. **Le même étudiant envoyé deux fois est nominé deux fois.** Le Dashboard ne reconnaît pas
+   un doublon. C'est pourquoi l'aperçu écarte les lignes déjà parties.
+
+**L'ordre à tenir** : nominez d'abord dans AroundLink, envoyez ensuite, **une seule fois**.
+
+### Exporter les contrats pédagogiques pour le Dashboard EWP
+
+**À quoi ça sert.** Créer dans le Dashboard EWP les contrats pédagogiques de vos étudiants
+nominés, sans les ressaisir un par un.
+
+**Pour qui.** <span class="al-audience">gestionnaire RI / coordinateur</span>
+
+**Comment ça marche.** Dans l'onglet de gestion des vœux, **Campaign actions ▸ EWP Dashboard
+OLA file**. Comme pour les nominations, un **aperçu** s'ouvre avant le téléchargement : le
+nombre de contrats qui partiront, ceux déjà envoyés qui restent dehors, et **la liste
+nominative de ceux qui restent à quai, avec la raison** — dates de mobilité inconnues,
+e-mail de l'étudiant manquant, code Erasmus de l'établissement d'accueil absent, ou l'un des
+quatre interlocuteurs de l'accord non renseigné. **Download the file** produit le fichier.
+
+Sur le Dashboard, il se dépose sous **Mobilities (OLA 3.0) ▸ Upload**.
+
+!!! info "Ce que porte ce fichier, et ce qu'il ne porte pas"
+    Le fichier **crée le contrat** et nomme ses interlocuteurs : l'étudiant, ses dates, votre
+    établissement, celui d'accueil, et les quatre personnes inscrites sur l'accord — contact
+    et signataire de chaque côté. **Il ne porte aucun cours** : le tableau A se remplit
+    ensuite, dans le Dashboard ou dans AroundLink.
+
+    Ne partent que les contrats des nominations **acceptées par le partenaire**, sur des
+    **accords inter-institutionnels** — les stages restent dehors. Comme pour les
+    nominations, **rien ne revient** : ce que le partenaire décide sur le Dashboard ne
+    remonte pas ici.
+
+!!! warning "Un contrat déjà envoyé ne repart pas"
+    L'aperçu écarte les contrats partis dans un fichier précédent, et le téléchargement les
+    marque comme envoyés. Une case permet de **les inclure à nouveau** — elle n'apparaît
+    qu'après un premier envoi, et ne sert qu'à **rattraper un envoi qui a échoué** : le
+    Dashboard ne sait que créer, un étudiant envoyé deux fois a deux contrats.
+
 ## Les statistiques d'une campagne
 
 **À quoi ça sert.** Savoir où en est une campagne, pourquoi des étudiants ne sont pas

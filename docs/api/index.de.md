@@ -102,7 +102,7 @@ im Browser ausprobieren lässt. AroundLink veröffentlicht zwei davon, unter der
 | Seite | Was sie beschreibt |
 |---|---|
 | [api.aroundlink.com/api/docs](https://api.aroundlink.com/api/docs) | die **Lese-API**: jede Operation, jedes Feld, jede Antwort, auf Englisch und Französisch |
-| [api.aroundlink.com/apis/docs](https://api.aroundlink.com/apis/docs) | die **Anwendungs-API**: alle Operationen, die AroundLink selbst nutzt, darunter die [Synchronisierung der Studierenden](synchronisation.md) |
+| [api.aroundlink.com/apis/docs](https://api.aroundlink.com/apis/docs) | die **Anwendungs-API**: alle Operationen, die AroundLink selbst nutzt, darunter die [Synchronisierung der Studierenden](synchronisation.md) — auf Englisch und Französisch |
 
 Beide lassen sich ohne Konto öffnen. Sie beschreiben die Produktion: Auf der ersten können nur
 Lesevorgänge ausprobiert werden.

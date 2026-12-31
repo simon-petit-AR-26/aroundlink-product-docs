@@ -83,6 +83,55 @@ avisa de que ya no se espera nada de ella.
 > europeos. Veinte responden en la semana; a los otros diez se les reclama automáticamente,
 > sin que ella escriba un solo correo.
 
+## Dar su acceso a un estudiante entrante
+
+**Para qué sirve.** Abrir su espacio a un estudiante que usted acoge, para que deposite sus
+documentos y siga su expediente.
+
+**Para quién.** <span class="al-audience">gestor de entrantes</span>
+
+**Cómo funciona.** En la ficha del estudiante, **Student actions ▸ Send access** — o **Send
+access** desde la tabla de la sesión de acogida, donde también se hace **sobre una selección
+entera**. El estudiante recibe un correo con un enlace para elegir su contraseña, **válido
+siete días**. Una vez enviado el acceso, el botón pasa a ser **Resend access**.
+
+El acceso se abre en cuanto **la nominación está aceptada en su institución**, tanto si el
+estudiante ha llegado por una nominación como por una
+[importación](#importar-entrantes-en-una-sesion-de-acogida). Una nominación que todavía
+espera su respuesta no lo da: acéptela primero.
+
+!!! note "Es usted quien lo abre, no su institución de origen"
+    El estudiante pertenece al expediente de su institución de origen, pero **el acceso a su
+    espacio viene de usted**. Se aplica su perímetro: un rol limitado a un campus abre el
+    acceso de los estudiantes de su campus.
+
+## La carta de aceptación sale sola
+
+**Para qué sirve.** Que el estudiante reciba su carta sin que nadie tenga que pensar en ello
+— y que no salga **nunca con huecos en blanco**, puesto que sirve para un visado o un
+alojamiento.
+
+**Para quién.** <span class="al-audience">gestor de entrantes</span>
+
+**Cómo funciona.** Cuando usted acepta una nominación, la carta de aceptación se **emite
+automáticamente** a partir de su [plantilla](documents.md), y se avisa al estudiante.
+
+Si la plantilla espera un dato que nadie ha introducido todavía — a menudo la fecha de
+nacimiento, el periodo o las fechas de movilidad, que el estudiante rellena más tarde — **la
+carta espera**. La pestaña **Documents ▸ Issued** de su ficha muestra entonces:
+
+> **Acceptance Letter not issued yet**
+> It leaves on its own once these are filled in: *Date of birth, Mobility period…*
+
+En cuanto esos campos están rellenos — por el estudiante en su perfil, o por usted en su
+ficha — **la carta sale sola**. No hay nada que volver a pulsar.
+
+!!! note "Este mensaje es solo para usted"
+    Solo la institución que **emite** la carta ve lo que la retiene. La institución de
+    origen y el estudiante no ven esa lista: el estudiante recibe su carta cuando está
+    completa, eso es todo. Un logotipo o una firma ausentes, en cambio, nunca retienen un
+    documento.
+
 ## Importar entrantes en una sesión de acogida
 
 **Para qué sirve.** Dar entrada de una vez a una lista de estudiantes entrantes — recibida

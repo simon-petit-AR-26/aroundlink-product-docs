@@ -41,6 +41,14 @@ Es intencionado, si su institución ha ocultado la clasificación a los estudian
 está en [Lo que ven sus estudiantes](etablissement/parametres.md) — usted y su equipo siguen
 viéndola.
 
+### «Una de mis etapas ha vuelto a ponerse en rojo»
+
+La oficina la ha **devuelto para corregir**. Sube a la cabeza de la lista, marcada **To
+correct**, con el motivo escrito por la oficina en un recuadro rojo. Corrija lo que se le
+pide y **vuelva a depositar en el mismo sitio**: el motivo desaparece. Las etapas que
+dependían de esa siguen cerradas hasta su validación, aunque una versión más antigua del
+mismo documento ya se hubiera aceptado.
+
 ### «No he recibido mis accesos»
 
 Un acceso abierto no es un acceso recibido. Mire la columna de estado del acceso en su lista
@@ -160,6 +168,26 @@ En ambos casos, los mensajes ya intercambiados pasan a la ficha en cuanto se cre
 
 Si el panel rechaza la dirección, es que pertenece a **un compañero de su institución**:
 convertirlo en contacto de un socio enturbiaría el historial de la relación.
+
+### «La carta de aceptación de mi entrante no sale»
+
+Está **esperando un campo vacío**. Abra su ficha, pestaña **Documents ▸ Issued**: el mensaje
+nombra los campos que la retienen — a menudo la fecha de nacimiento, el periodo o las fechas
+de movilidad, que el propio estudiante rellena. En cuanto están rellenos, **la carta sale
+sola**, sin que haya que volver a pulsar nada. Una carta con huecos en blanco no serviría ni
+para un visado ni para un alojamiento, de ahí la espera. Un logotipo o una firma ausentes, en
+cambio, nunca retienen un documento.
+
+A tener en cuenta: solo afecta a las nominaciones aceptadas **a partir del 24 de diciembre de
+2026**. Una aceptación más antigua sin carta es una institución que no las emitía, no una
+carta en espera.
+
+### «No puedo abrir el acceso de este estudiante entrante»
+
+El acceso se abre cuando **la nominación está aceptada en su institución**. Una nominación
+que todavía espera su respuesta no lo da: acéptela primero. Compruebe también que el
+estudiante está **dentro de su perímetro** — un rol limitado a un campus solo abre los
+accesos de su campus.
 
 ## Del lado de la beca
 

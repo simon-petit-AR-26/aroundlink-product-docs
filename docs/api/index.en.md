@@ -102,7 +102,7 @@ try them from the browser. AroundLink publishes two of them, on the production a
 | Page | What it describes |
 |---|---|
 | [api.aroundlink.com/api/docs](https://api.aroundlink.com/api/docs) | the **Read API**: every operation, every field, every response, in English and in French |
-| [api.aroundlink.com/apis/docs](https://api.aroundlink.com/apis/docs) | the **application API**: all the operations AroundLink itself uses, including [student synchronisation](synchronisation.md) |
+| [api.aroundlink.com/apis/docs](https://api.aroundlink.com/apis/docs) | the **application API**: all the operations AroundLink itself uses, including [student synchronisation](synchronisation.md) — in English and in French |
 
 Both open without an account. They describe production: on the first one, only
 read operations can be tried out.

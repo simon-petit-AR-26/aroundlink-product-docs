@@ -61,6 +61,18 @@ riapre la tappa.
 Il pulsante di invio è attivo **solo se c'è qualcosa da inviare**, e l'
 indicatore di completezza del suo profilo sparisce quando raggiunge il 100 %.
 
+**Una tappa rinviata per correzione** risale **in testa alla sua fase**, contrassegnata **To
+correct** in rosso, con **il motivo scritto dall'ufficio** appena sotto — «Sent back by your
+institution», la ragione, poi «Make the change and send it again below.» Il pulsante di
+deposito resta aperto: corregge e rinvia nello stesso posto.
+
+!!! note "Perché la ragione passa davanti"
+    Una tappa rifiutata resta **da fare**, non «terminata con un'osservazione». Conserva
+    quindi il suo posto nell'elenco, ma passa per prima: più in basso, si perderebbe sotto le
+    tappe già spuntate. Le tappe che ne dipendono restano chiuse finché non è validata, e una
+    versione più vecchia dello stesso documento, già validata, non la fa più tornare verde.
+    Non appena rinvia il suo documento, **il motivo sparisce**.
+
 **I servizi della destinazione** figurano sotto la to-do: alloggio, assicurazione e
 accompagnamento proposti nel luogo in cui parte.
 
@@ -79,6 +91,20 @@ prima preferenza alla chiusura, ordinata in in ritardo, in arrivo e passato.
 
 
 ## Contratto didattico (OLA)
+
+**I corsi che sceglie presso l'istituto ospitante aprono la tabella A.** Quando il suo
+istituto ospitante gli fa scegliere i suoi corsi in una tappa del suo percorso, la sua
+selezione **compila la tabella A** del suo contratto didattico — il contratto viene creato in
+bozza se non esiste ancora. Finché il contratto è una bozza che nessuno ha firmato, la
+selezione e la tabella A avanzano insieme: un corso deselezionato ne viene tolto, un corso
+aggiunto vi si aggiunge.
+
+!!! warning "Dopo la prima firma, la tabella A non si muove più"
+    Non appena una firma è apposta — la sua, quella della sua scuola o quella dell'istituto
+    ospitante — **cambiare la sua selezione di corsi non tocca più il contratto**. La modifica
+    passa allora per la **richiesta di modifica**, sulle schermate del contratto. E **una riga
+    che porta già un voto non viene mai tolta**, anche se il corso è deselezionato: un voto è
+    un fatto acquisito.
 
 **A cosa serve.** Lo studente costruisce il suo contratto didattico online (Learning
 Agreement, OLA) scegliendo i suoi corsi nel catalogo dell'istituto ospitante,

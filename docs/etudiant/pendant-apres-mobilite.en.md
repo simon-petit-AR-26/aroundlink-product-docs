@@ -60,6 +60,18 @@ They also untick if the act is reversed — a withdrawn signature reopens the st
 The submit button is only active **when there is something to submit**, and their
 profile-completion gauge disappears once it reaches 100%.
 
+**A step sent back for correction** moves back **to the top of its phase**, marked **To
+correct** in red, with **the reason written by the office** just below it — "Sent back by your
+institution", the reason, then "Make the change and send it again below." The upload button
+stays open: they correct it and send it again in the same place.
+
+!!! note "Why the reason comes first"
+    A refused step is still **to do**, not "finished with a remark". So it keeps its place
+    in the list, but moves to the front: further down, it would be lost under the steps
+    already ticked. The steps that depend on it stay closed until it is validated, and an
+    older version of the same piece, already validated, no longer turns it green again. As
+    soon as they send their piece back, **the reason disappears**.
+
 **The destination's services** sit under the to-do: housing, insurance and support offered
 where they are going.
 
@@ -78,6 +90,19 @@ from the first wish to the closing, sorted into overdue, upcoming and past.
 
 
 ## Learning agreement (OLA)
+
+**The courses they pick at the host institution open table A.** When their host institution
+has them pick their courses in a step of their path, their selection **fills in table A** of
+their learning agreement — the agreement is created as a draft if it does not exist yet. As
+long as the agreement is a draft that nobody has signed, the selection and table A move
+together: a course unticked is removed from it, a course added is added to it.
+
+!!! warning "After the first signature, table A no longer moves"
+    As soon as one signature is in place — theirs, their school's or the host institution's —
+    **changing their course selection no longer touches the agreement**. The change then goes
+    through the **amendment**, on the agreement's own screens. And **a line that already
+    carries a grade is never removed**, even if the course is unticked: a grade is a settled
+    fact.
 
 **What it's for.** The student builds their online learning agreement (OLA) by choosing
 courses from the host institution's catalogue, submits it, then updates it during their

@@ -128,6 +128,11 @@ asks for a reason, which the student reads before uploading again. A piece you r
 email is uploaded from the file, with its dates; a line validated by the online learning
 agreement says so — *Validated via Online Learning Agreement*.
 
+![A grant file: the mobility, the amount, then the advance and the balance side by side
+with the pieces that unlock them.](../assets/screenshots/bourse-dossier.png)
+
+*The advance and the balance face to face: each box lists its pieces, ticks off what is validated, and shows what is holding the money back.*
+
 A file can be **deleted** as long as nothing has been paid; after that it is **cancelled**
 (reason required) and can be **reopened**: money already paid stays in the accounts, the
 file leaves the payment circuit. Its **history** says who changed what, and when.
