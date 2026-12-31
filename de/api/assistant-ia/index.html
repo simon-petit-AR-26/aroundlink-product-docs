@@ -2260,10 +2260,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#den-eigenen-assistenten-anbinden" class="md-nav__link">
+  <a href="#den-eigenen-schlussel-erstellen-und-den-assistenten-anbinden" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Den eigenen Assistenten anbinden
+        Den eigenen Schlüssel erstellen und den Assistenten anbinden
       
     </span>
   </a>
@@ -2326,10 +2326,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#grenzen" class="md-nav__link">
+  <a href="#grenzen-aufrufe-pro-minute-pro-tag-gultigkeit-des-schlussels" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Grenzen
+        Grenzen: Aufrufe pro Minute, pro Tag, Gültigkeit des Schlüssels
       
     </span>
   </a>
@@ -2550,10 +2550,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#den-eigenen-assistenten-anbinden" class="md-nav__link">
+  <a href="#den-eigenen-schlussel-erstellen-und-den-assistenten-anbinden" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Den eigenen Assistenten anbinden
+        Den eigenen Schlüssel erstellen und den Assistenten anbinden
       
     </span>
   </a>
@@ -2616,10 +2616,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#grenzen" class="md-nav__link">
+  <a href="#grenzen-aufrufe-pro-minute-pro-tag-gultigkeit-des-schlussels" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Grenzen
+        Grenzen: Aufrufe pro Minute, pro Tag, Gültigkeit des Schlüssels
       
     </span>
   </a>
@@ -2655,11 +2655,13 @@ Mistral —, ohne eine Tabelle zu exportieren: « Welche Abkommen laufen dieses 
 offenen Standard, der einen KI-Assistenten mit einer Datenquelle verbindet. Ihr Assistent liest dort
 Ihre Daten <strong>nur lesend</strong>, mit dem persönlichen Schlüssel der Person, die die Frage stellt.
 Über diesen Zugangsweg wird niemals etwas geschrieben.</p>
-<h2 id="den-eigenen-assistenten-anbinden">Den eigenen Assistenten anbinden<a class="headerlink" href="#den-eigenen-assistenten-anbinden" title="Permanent link">¶</a></h2>
-<p>Unter <strong>Einstellungen ▸ Connectors ▸ MCP</strong> geht jede Person so vor:</p>
+<h2 id="den-eigenen-schlussel-erstellen-und-den-assistenten-anbinden">Den eigenen Schlüssel erstellen und den Assistenten anbinden<a class="headerlink" href="#den-eigenen-schlussel-erstellen-und-den-assistenten-anbinden" title="Permanent link">¶</a></h2>
+<p>Unter <strong>Einstellungen ▸ Connectors ▸ MCP</strong>:</p>
 <ol>
-<li><strong>den eigenen Schlüssel erstellen</strong> — er beginnt mit <code>alk_mcp_</code>, gilt <strong>6 Monate</strong> und wird nur
-   bei seiner Erstellung vollständig angezeigt;</li>
+<li><strong>eine Administratorin oder ein Administrator Ihrer Hochschule erstellt den Schlüssel</strong> — er
+   beginnt mit <code>alk_mcp_</code>, gilt <strong>6 Monate</strong> und wird nur bei seiner Erstellung vollständig
+   angezeigt. Die übrigen Konten sehen den Bildschirm, aber nicht die Schaltfläche: Sie fordern
+   ihren Schlüssel bei einer Administratorin oder einem Administrator an;</li>
 <li><strong>den eigenen Assistenten wählen</strong> (Claude, ChatGPT, Mistral): Der Bildschirm zeigt die genauen Schritte,
    mit dem Link zur Connector-Seite des Assistenten;</li>
 <li><strong>die erste Frage stellen</strong>, zum Beispiel « Give me an overview of my partners and
@@ -2691,6 +2693,18 @@ Ihre Daten <strong>nur lesend</strong>, mit dem persönlichen Schlüssel der Per
 </tr>
 </tbody>
 </table>
+<div class="admonition info">
+<p class="admonition-title">Wenn Ihr Client einen Schrägstrich anfügt oder das Wort „Bearer“ wiederholt</p>
+<p>Die Adresse akzeptiert den <strong>abschließenden Schrägstrich</strong>, den manche Clients von sich aus
+anfügen: <code>https://api.aroundlink.com/mcp/</code> führt an dieselbe Stelle wie <code>…/mcp</code>. Und der
+Schlüssel wird auch dann gelesen, wenn die Maske des Konnektors bereits <code>Bearer</code> davor
+geschrieben hat, wenn er in Anführungszeichen steht oder wenn er allein ohne Präfix
+eingefügt wird. Sie müssen nichts korrigieren.</p>
+<p>Ihr Assistent kann vor dem Verbinden auch die öffentliche Karte des Servers lesen,
+<code>https://api.aroundlink.com/.well-known/oauth-protected-resource</code>: Sie nennt den
+<code>Authorization</code>-Header als Weg des Schlüssels und hält fest, dass <strong>kein OAuth einzurichten
+ist</strong> — der Schlüssel entsteht unter Einstellungen ▸ Connectors ▸ MCP, mehr nicht.</p>
+</div>
 <div class="admonition warning">
 <p class="admonition-title">Ein Schlüssel pro Person, für sich behalten</p>
 <p>Der Schlüssel handelt im Namen der Person, die ihn erstellt hat. Ein Connector, der für eine ganze
@@ -2723,7 +2737,7 @@ hinzufügen.</p>
 <td>Die Kontakte der Partner</td>
 </tr>
 <tr>
-<td>Zahlen über Studierende, nie eine Person: angenommene Mobilitäten, entsandte und aufgenommene, nach Jahr, Zeitraum, Niveau, Partner. 1 oder 2 werden als « weniger als 3 » angezeigt, mit einem Link zur Liste in AroundLink</td>
+<td>Zahlen über Studierende, nie eine Person: angenommene Mobilitäten, entsandte und aufgenommene, nach Jahr, Zeitraum, Niveau, Partner. <strong>Von 1 bis 4 wird die Zahl zu « weniger als 5 »</strong>, und jede Zahl, mit der sie sich durch Subtraktion zurückrechnen ließe, wird verborgen. Ein Link führt zur Liste in AroundLink</td>
 <td>Die Beträge der kostenpflichtigen Mobilitäten</td>
 </tr>
 <tr>
@@ -2733,6 +2747,21 @@ hinzufügen.</p>
 </tbody>
 </table>
 <p>Diese Tabelle ist die, die der Bildschirm <strong>Einstellungen ▸ Connectors ▸ MCP</strong> anzeigt.</p>
+<div class="admonition info">
+<p class="admonition-title">Der Anbieter des Assistenten und Ihr Vertrag mit ihm</p>
+<p>Der Bildschirm zur Schlüsselerstellung zeigt diesen Satz, den Ihre IT-Abteilung lesen
+sollte, bevor sie den Zugangsweg öffnet:</p>
+<blockquote>
+<p>Answers are sent to the AI assistant you connect, and so to its provider, under your
+organisation's agreement with it. That provider is not a sub-processor of AroundLink:
+check that your agreement covers this use, including where the data is processed and
+whether it may be used to train models.</p>
+</blockquote>
+<p>Im Klartext: Die Antworten gehen an den Assistenten, den <strong>Sie</strong> anbinden, und damit an
+dessen Anbieter, unter <strong>Ihrem</strong> Vertrag mit ihm. Dieser Anbieter ist kein
+Auftragsverarbeiter von AroundLink. Prüfen Sie, ob Ihr Vertrag diese Nutzung abdeckt — wo
+die Daten verarbeitet werden und ob sie zum Trainieren von Modellen dienen dürfen.</p>
+</div>
 <h2 id="die-werkzeuge">Die Werkzeuge<a class="headerlink" href="#die-werkzeuge" title="Permanent link">¶</a></h2>
 <table>
 <thead>
@@ -2790,6 +2819,9 @@ hinzufügen.</p>
 </table>
 <p>Die Listen sind in Seiten unterteilt: Der Assistent sieht, wenn eine Antwort abgeschnitten ist, und fordert die
 Fortsetzung an.</p>
+<p>Ein Werkzeug kann <strong>abgeschaltet</strong> werden: Es verschwindet dann aus der Liste, die der Assistent
+sieht, und ein direkter Aufruf antwortet, dass es nicht verfügbar ist. Die Abschaltung gilt ab
+dem nächsten Aufruf, ohne dass Ihr Schlüssel angerührt wird.</p>
 <h2 id="vollstandiges-beispiel">Vollständiges Beispiel<a class="headerlink" href="#vollstandiges-beispiel" title="Permanent link">¶</a></h2>
 <p>Was ein Assistent tut, von Hand auf der Demo-Hochschule durchgespielt.</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>https://api.aroundlink.com/mcp<span class="w"> </span><span class="se">\</span>
@@ -2821,8 +2853,11 @@ Fortsetzung an.</p>
 in <code>content</code>, für Assistenten, die nur diesen lesen.</em></p>
 <h2 id="das-aufrufprotokoll">Das Aufrufprotokoll<a class="headerlink" href="#das-aufrufprotokoll" title="Permanent link">¶</a></h2>
 <p><strong>Einstellungen ▸ Connectors ▸ MCP ▸ Usage journal</strong> zeigt, wer in Ihrer Hochschule den
-Assistenten befragt hat, mit welchem Werkzeug, wann und mit welchem Ergebnis. <strong>Was die KI erhalten hat,
-wird niemals gespeichert.</strong></p>
+Assistenten befragt hat: das aufgerufene Werkzeug, <strong>die gesendeten Parameter</strong> (Spalte
+<em>Parameters</em>: das abgefragte Land, Jahr, der abgefragte Partner), den Zeitpunkt und das Ergebnis.</p>
+<p><strong>Die Antwort selbst wird niemals gespeichert</strong> — weder was die KI erhalten hat noch was sie
+damit gemacht hat. Das Protokoll wird <strong>ein Jahr</strong> lang aufbewahrt und löscht sich dann von
+selbst.</p>
 <h2 id="fehler">Fehler<a class="headerlink" href="#fehler" title="Permanent link">¶</a></h2>
 <table>
 <thead>
@@ -2850,18 +2885,26 @@ wird niemals gespeichert.</strong></p>
 </tr>
 <tr>
 <td><code>429</code></td>
-<td>Header <code>Retry-After: 60</code></td>
-<td>zu viele Aufrufe: eine Minute warten</td>
+<td><code>Too many MCP calls. Please wait a minute and try again.</code> — Header <code>Retry-After: 60</code></td>
+<td>mehr als 60 Aufrufe in der Minute: eine Minute warten</td>
+</tr>
+<tr>
+<td><code>429</code></td>
+<td><code>Daily limit of MCP calls reached for this key. It resets at midnight; the AroundLink team can raise it on request.</code></td>
+<td>das Tageslimit ist erreicht: Es beginnt um Mitternacht neu, oder das AroundLink-Team hebt es an</td>
 </tr>
 </tbody>
 </table>
 <p>Ein fehlerhaftes Argument bricht das Gespräch nicht ab: Das Werkzeug antwortet mit einer lesbaren Meldung,
 die der Assistent selbst korrigiert, zum Beispiel « Argument inconnu « recherche ». Arguments
 acceptés : nom, zone, pays, page, filtre. »</p>
-<h2 id="grenzen">Grenzen<a class="headerlink" href="#grenzen" title="Permanent link">¶</a></h2>
+<h2 id="grenzen-aufrufe-pro-minute-pro-tag-gultigkeit-des-schlussels">Grenzen: Aufrufe pro Minute, pro Tag, Gültigkeit des Schlüssels<a class="headerlink" href="#grenzen-aufrufe-pro-minute-pro-tag-gultigkeit-des-schlussels" title="Permanent link">¶</a></h2>
 <ul>
 <li><strong>Nur lesend</strong>, ausschließlich für Ihre Hochschule.</li>
 <li><strong>60 Aufrufe pro Minute</strong> und Schlüssel.</li>
+<li><strong>1 000 Aufrufe pro Tag</strong> und Schlüssel, um Mitternacht auf null zurückgesetzt. Der Zähler des
+  Tages wird auf dem Bildschirm des Schlüssels angezeigt (<em>Requests today</em>). Das AroundLink-Team
+  hebt dieses Limit auf Anfrage an; es überdauert ein Neuerzeugen des Schlüssels.</li>
 <li><strong>20 abgelehnte Schlüssel pro Minute</strong> von derselben IP-Adresse: Darüber hinaus wird die Adresse
   eine Minute lang gedrosselt.</li>
 <li><strong>Ein Schlüssel pro Person</strong>: Ein neu erstellter ersetzt den vorherigen.</li>
@@ -2888,7 +2931,7 @@ acceptés : nom, zone, pays, page, filtre. »</p>
     <span class="md-icon" title="Letztes Update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="29. Dezember 2026 18:05:29 CET">29. Dezember 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="31. Dezember 2026 09:38:11 CET">31. Dezember 2026</span>
   </span>
 
     

@@ -2260,10 +2260,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#brancher-son-assistant" class="md-nav__link">
+  <a href="#creer-sa-cle-et-brancher-son-assistant" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Brancher son assistant
+        Créer sa clé et brancher son assistant
       
     </span>
   </a>
@@ -2326,10 +2326,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#les-limites" class="md-nav__link">
+  <a href="#les-limites-appels-par-minute-par-jour-duree-de-la-cle" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Les limites
+        Les limites : appels par minute, par jour, durée de la clé
       
     </span>
   </a>
@@ -2550,10 +2550,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#brancher-son-assistant" class="md-nav__link">
+  <a href="#creer-sa-cle-et-brancher-son-assistant" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Brancher son assistant
+        Créer sa clé et brancher son assistant
       
     </span>
   </a>
@@ -2616,10 +2616,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#les-limites" class="md-nav__link">
+  <a href="#les-limites-appels-par-minute-par-jour-duree-de-la-cle" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Les limites
+        Les limites : appels par minute, par jour, durée de la clé
       
     </span>
   </a>
@@ -2655,11 +2655,12 @@ Mistral — sans exporter de tableau : « Quels accords arrivent à échéance c
 standard ouvert qui relie un assistant IA à une source de données. Votre assistant y lit
 vos données <strong>en lecture seule</strong>, avec la clé personnelle de celui qui pose la question.
 Rien ne s'écrit jamais par cette porte.</p>
-<h2 id="brancher-son-assistant">Brancher son assistant<a class="headerlink" href="#brancher-son-assistant" title="Permanent link">¶</a></h2>
-<p>Dans <strong>Paramètres ▸ Connectors ▸ MCP</strong>, chacun :</p>
+<h2 id="creer-sa-cle-et-brancher-son-assistant">Créer sa clé et brancher son assistant<a class="headerlink" href="#creer-sa-cle-et-brancher-son-assistant" title="Permanent link">¶</a></h2>
+<p>Dans <strong>Paramètres ▸ Connectors ▸ MCP</strong> :</p>
 <ol>
-<li><strong>crée sa clé</strong> — elle commence par <code>alk_mcp_</code>, vaut <strong>6 mois</strong>, et ne s'affiche en
-   entier qu'à sa création ;</li>
+<li><strong>un administrateur de votre établissement crée la clé</strong> — elle commence par <code>alk_mcp_</code>,
+   vaut <strong>6 mois</strong>, et ne s'affiche en entier qu'à sa création. Les autres comptes voient
+   l'écran, mais pas le bouton : ils demandent leur clé à un administrateur ;</li>
 <li><strong>choisit son assistant</strong> (Claude, ChatGPT, Mistral) : l'écran donne les étapes exactes,
    avec le lien vers la page de connecteurs de l'assistant ;</li>
 <li><strong>pose sa première question</strong>, par exemple « Give me an overview of my partners and
@@ -2691,6 +2692,17 @@ Rien ne s'écrit jamais par cette porte.</p>
 </tr>
 </tbody>
 </table>
+<div class="admonition info">
+<p class="admonition-title">Si votre client ajoute une barre, ou répète le mot « Bearer »</p>
+<p>L'adresse accepte la <strong>barre finale</strong> que certains clients ajoutent d'eux-mêmes :
+<code>https://api.aroundlink.com/mcp/</code> mène au même endroit que <code>…/mcp</code>. Et la clé est lue même
+si l'écran du connecteur a déjà écrit <code>Bearer</code> devant, si elle est entre guillemets, ou si
+elle est collée seule sans préfixe. Vous n'avez rien à corriger.</p>
+<p>Votre assistant peut aussi lire la fiche publique du serveur,
+<code>https://api.aroundlink.com/.well-known/oauth-protected-resource</code>, avant de se brancher :
+elle indique que la clé voyage dans l'en-tête <code>Authorization</code>, et qu'il <strong>n'y a aucun OAuth
+à configurer</strong> — la clé se crée dans Paramètres ▸ Connectors ▸ MCP, et c'est tout.</p>
+</div>
 <div class="admonition warning">
 <p class="admonition-title">Une clé par personne, gardée pour soi</p>
 <p>La clé agit au nom de celui qui l'a créée. Un connecteur ajouté pour toute une
@@ -2723,7 +2735,7 @@ ajouter.</p>
 <td>Les contacts des partenaires</td>
 </tr>
 <tr>
-<td>Des comptes d'étudiants, jamais une personne : mobilités acceptées, parties et reçues par année, période, niveau, partenaire. 1 ou 2 s'affichent « moins de 3 », avec un lien vers la liste dans AroundLink</td>
+<td>Des comptes d'étudiants, jamais une personne : mobilités acceptées, parties et reçues par année, période, niveau, partenaire. <strong>De 1 à 4, le chiffre devient « moins de 5 »</strong>, et tout nombre qui permettrait de le retrouver par soustraction est masqué. Un lien mène à la liste dans AroundLink</td>
 <td>Les montants des mobilités payantes</td>
 </tr>
 <tr>
@@ -2733,6 +2745,21 @@ ajouter.</p>
 </tbody>
 </table>
 <p>Ce tableau est celui qu'affiche l'écran <strong>Paramètres ▸ Connectors ▸ MCP</strong>.</p>
+<div class="admonition info">
+<p class="admonition-title">Le fournisseur de l'assistant, et votre contrat avec lui</p>
+<p>L'écran de création de clé affiche cette phrase, que votre DSI doit lire avant d'ouvrir
+la porte :</p>
+<blockquote>
+<p>Answers are sent to the AI assistant you connect, and so to its provider, under your
+organisation's agreement with it. That provider is not a sub-processor of AroundLink:
+check that your agreement covers this use, including where the data is processed and
+whether it may be used to train models.</p>
+</blockquote>
+<p>En clair : les réponses partent vers l'assistant que <strong>vous</strong> branchez, donc vers son
+éditeur, sous <strong>votre</strong> contrat avec lui. Cet éditeur n'est pas un sous-traitant
+d'AroundLink. Vérifiez que votre contrat couvre cet usage — où les données sont traitées,
+et si elles peuvent servir à entraîner des modèles.</p>
+</div>
 <h2 id="les-outils">Les outils<a class="headerlink" href="#les-outils" title="Permanent link">¶</a></h2>
 <table>
 <thead>
@@ -2790,6 +2817,9 @@ ajouter.</p>
 </table>
 <p>Les listes vont par pages : l'assistant voit quand une réponse est tronquée et demande la
 suite.</p>
+<p>Un outil peut être <strong>coupé</strong> : il disparaît alors de la liste que voit l'assistant, et un
+appel direct répond qu'il n'est pas disponible. La coupure vaut dès l'appel suivant, sans
+toucher à votre clé.</p>
 <h2 id="exemple-complet">Exemple complet<a class="headerlink" href="#exemple-complet" title="Permanent link">¶</a></h2>
 <p>Ce que fait un assistant, rejoué à la main sur l'établissement de démonstration.</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>https://api.aroundlink.com/mcp<span class="w"> </span><span class="se">\</span>
@@ -2821,8 +2851,10 @@ suite.</p>
 dans <code>content</code>, pour les assistants qui ne lisent que celui-là.</em></p>
 <h2 id="le-journal-des-appels">Le journal des appels<a class="headerlink" href="#le-journal-des-appels" title="Permanent link">¶</a></h2>
 <p><strong>Paramètres ▸ Connectors ▸ MCP ▸ Usage journal</strong> montre qui, dans votre établissement, a
-interrogé l'assistant, avec quel outil, quand, et avec quel résultat. <strong>Ce que l'IA a reçu
-n'est jamais conservé.</strong></p>
+interrogé l'assistant : l'outil appelé, <strong>les paramètres envoyés</strong> (colonne <em>Parameters</em> :
+le pays, l'année, le partenaire demandés), le moment et le résultat.</p>
+<p><strong>La réponse, elle, n'est jamais conservée</strong> — ni ce que l'IA a reçu, ni ce qu'elle en a
+fait. Le journal se garde <strong>un an</strong>, puis s'efface de lui-même.</p>
 <h2 id="les-erreurs">Les erreurs<a class="headerlink" href="#les-erreurs" title="Permanent link">¶</a></h2>
 <table>
 <thead>
@@ -2850,18 +2882,26 @@ n'est jamais conservé.</strong></p>
 </tr>
 <tr>
 <td><code>429</code></td>
-<td>en-tête <code>Retry-After: 60</code></td>
-<td>trop d'appels : attendre une minute</td>
+<td><code>Too many MCP calls. Please wait a minute and try again.</code> — en-tête <code>Retry-After: 60</code></td>
+<td>plus de 60 appels dans la minute : attendre une minute</td>
+</tr>
+<tr>
+<td><code>429</code></td>
+<td><code>Daily limit of MCP calls reached for this key. It resets at midnight; the AroundLink team can raise it on request.</code></td>
+<td>le plafond du jour est atteint : il repart à minuit, ou l'équipe AroundLink le relève</td>
 </tr>
 </tbody>
 </table>
 <p>Un argument mal formé ne coupe pas la conversation : l'outil répond avec un message lisible
 que l'assistant corrige seul, par exemple « Argument inconnu « recherche ». Arguments
 acceptés : nom, zone, pays, page, filtre. »</p>
-<h2 id="les-limites">Les limites<a class="headerlink" href="#les-limites" title="Permanent link">¶</a></h2>
+<h2 id="les-limites-appels-par-minute-par-jour-duree-de-la-cle">Les limites : appels par minute, par jour, durée de la clé<a class="headerlink" href="#les-limites-appels-par-minute-par-jour-duree-de-la-cle" title="Permanent link">¶</a></h2>
 <ul>
 <li><strong>Lecture seule</strong>, sur votre établissement seulement.</li>
 <li><strong>60 appels par minute</strong> et par clé.</li>
+<li><strong>1 000 appels par jour</strong> et par clé, remis à zéro à minuit. Le compteur du jour s'affiche
+  sur l'écran de la clé (<em>Requests today</em>). L'équipe AroundLink relève ce plafond sur
+  demande ; il survit à la régénération de la clé.</li>
 <li><strong>20 clés refusées par minute</strong> depuis une même adresse IP : au-delà, l'adresse est
   freinée une minute.</li>
 <li><strong>Une clé par personne</strong> : en créer une nouvelle remplace la précédente.</li>
@@ -2888,7 +2928,7 @@ acceptés : nom, zone, pays, page, filtre. »</p>
     <span class="md-icon" title="Dernière mise à jour">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="29 décembre 2026 18:05:29 CET">29 décembre 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="31 décembre 2026 09:38:11 CET">31 décembre 2026</span>
   </span>
 
     

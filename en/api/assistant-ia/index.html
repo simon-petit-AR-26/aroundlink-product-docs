@@ -2260,10 +2260,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#connecting-your-assistant" class="md-nav__link">
+  <a href="#creating-your-key-and-connecting-your-assistant" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Connecting your assistant
+        Creating your key and connecting your assistant
       
     </span>
   </a>
@@ -2326,10 +2326,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#limits" class="md-nav__link">
+  <a href="#limits-calls-per-minute-calls-per-day-key-lifetime" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Limits
+        Limits: calls per minute, calls per day, key lifetime
       
     </span>
   </a>
@@ -2550,10 +2550,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#connecting-your-assistant" class="md-nav__link">
+  <a href="#creating-your-key-and-connecting-your-assistant" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Connecting your assistant
+        Creating your key and connecting your assistant
       
     </span>
   </a>
@@ -2616,10 +2616,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#limits" class="md-nav__link">
+  <a href="#limits-calls-per-minute-calls-per-day-key-lifetime" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Limits
+        Limits: calls per minute, calls per day, key lifetime
       
     </span>
   </a>
@@ -2655,11 +2655,12 @@ Le Chat — without exporting a spreadsheet: "Which agreements expire this year?
 open standard that connects an AI assistant to a data source. Your assistant reads
 your data there <strong>read-only</strong>, with the personal key of the person asking the question.
 Nothing is ever written through this entry point.</p>
-<h2 id="connecting-your-assistant">Connecting your assistant<a class="headerlink" href="#connecting-your-assistant" title="Permanent link">¶</a></h2>
-<p>In <strong>Settings ▸ Connectors ▸ MCP</strong>, each person:</p>
+<h2 id="creating-your-key-and-connecting-your-assistant">Creating your key and connecting your assistant<a class="headerlink" href="#creating-your-key-and-connecting-your-assistant" title="Permanent link">¶</a></h2>
+<p>In <strong>Settings ▸ Connectors ▸ MCP</strong>:</p>
 <ol>
-<li><strong>creates their key</strong> — it starts with <code>alk_mcp_</code>, is valid for <strong>6 months</strong>, and is displayed
-   in full only when it is created;</li>
+<li><strong>an administrator of your institution creates the key</strong> — it starts with <code>alk_mcp_</code>,
+   is valid for <strong>6 months</strong>, and is displayed in full only when it is created. Other
+   accounts see the screen, but not the button: they ask an administrator for their key;</li>
 <li><strong>chooses their assistant</strong> (Claude, ChatGPT, Mistral): the screen gives the exact steps,
    with the link to the assistant's connectors page;</li>
 <li><strong>asks their first question</strong>, for example "Give me an overview of my partners and
@@ -2691,6 +2692,17 @@ Nothing is ever written through this entry point.</p>
 </tr>
 </tbody>
 </table>
+<div class="admonition info">
+<p class="admonition-title">If your client adds a slash, or repeats the word “Bearer”</p>
+<p>The address accepts the <strong>trailing slash</strong> some clients add on their own:
+<code>https://api.aroundlink.com/mcp/</code> leads to the same place as <code>…/mcp</code>. And the key is read
+even if the connector screen has already written <code>Bearer</code> in front of it, if it sits in
+quotation marks, or if it is pasted on its own with no prefix. You have nothing to fix.</p>
+<p>Your assistant can also read the server's public card,
+<code>https://api.aroundlink.com/.well-known/oauth-protected-resource</code>, before connecting: it
+states that the key travels in the <code>Authorization</code> header, and that there is <strong>no OAuth to
+configure</strong> — the key is created in Settings ▸ Connectors ▸ MCP, and that is all.</p>
+</div>
 <div class="admonition warning">
 <p class="admonition-title">One key per person, kept to yourself</p>
 <p>The key acts on behalf of whoever created it. A connector added for a whole
@@ -2723,7 +2735,7 @@ add them.</p>
 <td>Partners' contacts</td>
 </tr>
 <tr>
-<td>Student counts, never a person: accepted, outgoing and incoming mobilities by year, period, level, partner. 1 or 2 are shown as "fewer than 3", with a link to the list in AroundLink</td>
+<td>Student counts, never a person: accepted, outgoing and incoming mobilities by year, period, level, partner. <strong>From 1 to 4, the figure becomes "fewer than 5"</strong>, and any number that would let it be recovered by subtraction is hidden. A link leads to the list in AroundLink</td>
 <td>The amounts of paid mobilities</td>
 </tr>
 <tr>
@@ -2733,6 +2745,21 @@ add them.</p>
 </tbody>
 </table>
 <p>This table is the one displayed on the <strong>Settings ▸ Connectors ▸ MCP</strong> screen.</p>
+<div class="admonition info">
+<p class="admonition-title">The assistant's provider, and your agreement with it</p>
+<p>The key creation screen displays this sentence, which your IT department should read
+before opening the door:</p>
+<blockquote>
+<p>Answers are sent to the AI assistant you connect, and so to its provider, under your
+organisation's agreement with it. That provider is not a sub-processor of AroundLink:
+check that your agreement covers this use, including where the data is processed and
+whether it may be used to train models.</p>
+</blockquote>
+<p>In plain terms: the answers go to the assistant <strong>you</strong> connect, and so to its
+publisher, under <strong>your</strong> agreement with it. That publisher is not a sub-processor of
+AroundLink. Check that your agreement covers this use — where the data is processed,
+and whether it may be used to train models.</p>
+</div>
 <h2 id="the-tools">The tools<a class="headerlink" href="#the-tools" title="Permanent link">¶</a></h2>
 <table>
 <thead>
@@ -2790,6 +2817,9 @@ add them.</p>
 </table>
 <p>Lists come in pages: the assistant sees when a response is truncated and asks for the
 rest.</p>
+<p>A tool can be <strong>switched off</strong>: it then disappears from the list the assistant sees, and a
+direct call answers that it is not available. The cut-off applies from the very next call,
+without touching your key.</p>
 <h2 id="complete-example">Complete example<a class="headerlink" href="#complete-example" title="Permanent link">¶</a></h2>
 <p>What an assistant does, replayed by hand on the demonstration institution.</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>https://api.aroundlink.com/mcp<span class="w"> </span><span class="se">\</span>
@@ -2821,8 +2851,10 @@ rest.</p>
 in <code>content</code>, for assistants that read only that.</em></p>
 <h2 id="the-call-log">The call log<a class="headerlink" href="#the-call-log" title="Permanent link">¶</a></h2>
 <p><strong>Settings ▸ Connectors ▸ MCP ▸ Usage journal</strong> shows who, in your institution, has
-queried the assistant, with which tool, when, and with what result. <strong>What the AI received
-is never kept.</strong></p>
+queried the assistant: the tool called, <strong>the parameters sent</strong> (<em>Parameters</em> column: the
+country, the year, the partner asked for), the time and the result.</p>
+<p><strong>The answer itself is never kept</strong> — neither what the AI received, nor what it did with
+it. The journal is kept for <strong>one year</strong>, then erases itself.</p>
 <h2 id="errors">Errors<a class="headerlink" href="#errors" title="Permanent link">¶</a></h2>
 <table>
 <thead>
@@ -2850,18 +2882,26 @@ is never kept.</strong></p>
 </tr>
 <tr>
 <td><code>429</code></td>
-<td><code>Retry-After: 60</code> header</td>
-<td>too many calls: wait a minute</td>
+<td><code>Too many MCP calls. Please wait a minute and try again.</code> — <code>Retry-After: 60</code> header</td>
+<td>more than 60 calls in the minute: wait a minute</td>
+</tr>
+<tr>
+<td><code>429</code></td>
+<td><code>Daily limit of MCP calls reached for this key. It resets at midnight; the AroundLink team can raise it on request.</code></td>
+<td>the day's cap is reached: it starts again at midnight, or the AroundLink team raises it</td>
 </tr>
 </tbody>
 </table>
 <p>A malformed argument does not break the conversation: the tool answers with a readable message
 that the assistant corrects on its own, for example "Argument inconnu « recherche ». Arguments
 acceptés : nom, zone, pays, page, filtre." (unknown argument, followed by the accepted ones).</p>
-<h2 id="limits">Limits<a class="headerlink" href="#limits" title="Permanent link">¶</a></h2>
+<h2 id="limits-calls-per-minute-calls-per-day-key-lifetime">Limits: calls per minute, calls per day, key lifetime<a class="headerlink" href="#limits-calls-per-minute-calls-per-day-key-lifetime" title="Permanent link">¶</a></h2>
 <ul>
 <li><strong>Read-only</strong>, on your institution only.</li>
 <li><strong>60 calls per minute</strong> per key.</li>
+<li><strong>1,000 calls per day</strong> per key, reset to zero at midnight. The day's counter is shown
+  on the key's screen (<em>Requests today</em>). The AroundLink team raises this cap on request;
+  it survives a regeneration of the key.</li>
 <li><strong>20 refused keys per minute</strong> from the same IP address: beyond that, the address is
   slowed down for a minute.</li>
 <li><strong>One key per person</strong>: creating a new one replaces the previous one.</li>
@@ -2888,7 +2928,7 @@ acceptés : nom, zone, pays, page, filtre." (unknown argument, followed by the a
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 29, 2026 18:05:29 CET">December 29, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 31, 2026 09:38:11 CET">December 31, 2026</span>
   </span>
 
     
