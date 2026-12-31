@@ -99,6 +99,10 @@ student arrived through a nomination or through an
 [import](#import-incoming-students-into-a-welcome-session). A nomination still waiting for
 your answer does not give one: accept it first.
 
+![An incoming student's file, menu open](../assets/screenshots/entrant-actions-acces.png)
+
+*An incoming student's file, menu open: access having already been sent, the button offers **Resend access**.*
+
 !!! note "You are the one who opens it, not their home school"
     The student belongs to their home institution's file, but **the access to your space
     comes from you**. Your perimeter applies: a role limited to one campus opens the access

@@ -89,3 +89,6 @@ bourse-etudiant-versements.png	/student/mobility/bourse	2026-12-21
 tableau-plein-ecran.png	etablissement/listes	2026-12-23
 recherche-globale-pages.png	etablissement/listes	2026-12-23
 campagne-nominations-filtres.png	etablissement/campagnes	2026-12-23
+etudiants-export-erasmus.png	/students/outgoing	2026-12-31
+campagne-actions-ewp.png	/campaigns/:id	2026-12-31
+entrant-actions-acces.png	/students/:id	2026-12-31

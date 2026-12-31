@@ -100,6 +100,10 @@ estudiante ha llegado por una nominación como por una
 [importación](#importar-entrantes-en-una-sesion-de-acogida). Una nominación que todavía
 espera su respuesta no lo da: acéptela primero.
 
+![La ficha de un estudiante entrante, menú abierto](../assets/screenshots/entrant-actions-acces.png)
+
+*La ficha de un estudiante entrante, menú abierto: al haberse enviado ya el acceso, el botón ofrece **Resend access**.*
+
 !!! note "Es usted quien lo abre, no su institución de origen"
     El estudiante pertenece al expediente de su institución de origen, pero **el acceso a su
     espacio viene de usted**. Se aplica su perímetro: un rol limitado a un campus abre el

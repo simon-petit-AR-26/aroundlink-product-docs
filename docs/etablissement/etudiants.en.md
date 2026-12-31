@@ -70,6 +70,10 @@ selection; without it, every year goes out.
 The same entry exists on the [incoming students](etudiants-entrants.md) list: the direction
 column tells the two apart.
 
+![The Import / Export menu open on *Erasmus+ mobility report*](../assets/screenshots/etudiants-export-erasmus.png)
+
+*The **Import / Export** menu open on *Erasmus+ mobility report*: the description under the entry recalls what the workbook holds.*
+
 !!! note "A missing date stays an empty cell"
     Dates come first from **certified** arrivals and departures, then from the learning
     agreement's dates, then from the period's reference window. If none of that exists, the

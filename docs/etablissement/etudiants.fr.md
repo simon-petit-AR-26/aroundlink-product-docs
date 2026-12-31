@@ -73,6 +73,10 @@ sans lui, toutes les années partent.
 La même entrée existe sur la liste des [étudiants entrants](etudiants-entrants.md) : la
 colonne de sens distingue les deux.
 
+![Le menu Import / Export ouvert sur *Erasmus+ mobility report* ](../assets/screenshots/etudiants-export-erasmus.png)
+
+*Le menu **Import / Export** ouvert sur *Erasmus+ mobility report* : la description sous l'entrée rappelle ce que le classeur contient.*
+
 !!! note "Une date absente reste une case vide"
     Les dates viennent d'abord des arrivées et départs **certifiés**, puis des dates du
     contrat pédagogique, puis de la fenêtre de référence de la période. Si rien de tout cela

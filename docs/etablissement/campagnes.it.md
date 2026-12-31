@@ -327,6 +327,10 @@ in otto. Il destinatario vi riceve un **accesso al proprio spazio**, creato senz
 separato: vi ritrova le pratiche che gli inviate e la vostra scheda, mai il resto
 del vostro spazio.
 
+![Il menu delle azioni della campagna](../assets/screenshots/campagne-actions-ewp.png)
+
+*Il menu della campagna: *EWP Dashboard file* per le nomination, *EWP Dashboard OLA file* per i contratti di studio delle nomination accettate.*
+
 !!! warning "Senza un contatto raggiungibile, la nomina non parte"
     Il messaggio va al **contatto principale** del partner; in mancanza, al firmatario
     dell'accordo, poi al contatto dell'accordo, poi a un coordinatore del partner già su

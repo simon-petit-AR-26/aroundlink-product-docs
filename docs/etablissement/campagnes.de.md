@@ -327,6 +327,10 @@ als acht. Die empfangende Person erhält darin einen **Zugang zu ihrem eigenen B
 erstellt: Dort findet sie die Akten, die Sie ihr senden, und Ihre Akte wieder, nie den Rest
 Ihres Bereichs.
 
+![Das Aktionsmenü der Kampagne](../assets/screenshots/campagne-actions-ewp.png)
+
+*Das Menü der Kampagne: *EWP Dashboard file* für die Nominierungen, *EWP Dashboard OLA file* für die Learning Agreements der angenommenen Nominierungen.*
+
 !!! warning "Ohne erreichbaren Kontakt geht die Nominierung nicht hinaus"
     Die Nachricht geht an den **Hauptkontakt** des Partners; ersatzweise an die unterzeichnende Person des
     Abkommens, dann an den Kontakt des Abkommens, dann an eine Koordination des Partners, die bereits auf

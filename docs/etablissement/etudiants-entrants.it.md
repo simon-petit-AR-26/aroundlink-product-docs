@@ -100,6 +100,10 @@ arrivato per una nomina o per
 un'[importazione](#importare-studenti-in-entrata-in-una-sessione-di-accoglienza). Una nomina
 ancora in attesa della vostra risposta non ne dà uno: accettatela prima.
 
+![La scheda di uno studente in entrata, menu aperto](../assets/screenshots/entrant-actions-acces.png)
+
+*La scheda di uno studente in entrata, menu aperto: poiché l'accesso è già stato inviato, il pulsante propone **Resend access**.*
+
 !!! note "Siete proprio voi ad aprirlo, non la sua scuola di origine"
     Lo studente appartiene alla pratica del suo istituto di origine, ma **l'accesso al vostro
     spazio viene da voi**. Il vostro perimetro si applica: un ruolo limitato a un campus apre

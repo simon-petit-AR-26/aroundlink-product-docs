@@ -73,6 +73,10 @@ quindi come selezione dell'anno; senza di esso, partono tutti gli anni.
 La stessa voce esiste sull'elenco degli [studenti in entrata](etudiants-entrants.md): la
 colonna della direzione distingue i due.
 
+![Il menu Import / Export aperto su *Erasmus+ mobility report*](../assets/screenshots/etudiants-export-erasmus.png)
+
+*Il menu **Import / Export** aperto su *Erasmus+ mobility report*: la descrizione sotto la voce ricorda che cosa contiene la cartella.*
+
 !!! note "Una data assente resta una casella vuota"
     Le date vengono prima dagli arrivi e dalle partenze **certificati**, poi dalle date del
     contratto pedagogico, poi dalla finestra di riferimento del periodo. Se nulla di tutto

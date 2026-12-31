@@ -101,6 +101,10 @@ studierende Person über eine Nominierung oder über einen
 [Import](#eingehende-in-eine-aufnahmesession-importieren) gekommen ist. Eine Nominierung, die
 noch auf Ihre Antwort wartet, gibt keinen: Nehmen Sie sie zuerst an.
 
+![Die Akte einer einreisenden Person, Menü geöffnet](../assets/screenshots/entrant-actions-acces.png)
+
+*Die Akte einer einreisenden studierenden Person, Menü geöffnet: Da der Zugang bereits gesendet wurde, bietet die Schaltfläche **Resend access**.*
+
 !!! note "Sie sind es, der ihn öffnet, nicht ihre Herkunftshochschule"
     Die studierende Person gehört zum Dossier ihrer Herkunftshochschule, aber **der Zugang zu
     Ihrem Bereich kommt von Ihnen**. Ihr Zuständigkeitsbereich gilt: Eine auf einen Campus

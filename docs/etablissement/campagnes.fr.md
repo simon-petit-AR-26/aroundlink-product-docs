@@ -327,6 +327,10 @@ en huit. Le destinataire y reçoit un **accès à son propre espace**, créé sa
 séparée : il y retrouve les dossiers que vous lui envoyez et votre fiche, jamais le reste
 de votre espace.
 
+![Le menu d'actions de la campagne](../assets/screenshots/campagne-actions-ewp.png)
+
+*Le menu de la campagne : *EWP Dashboard file* pour les nominations, *EWP Dashboard OLA file* pour les contrats pédagogiques des nominations acceptées.*
+
 !!! warning "Sans contact joignable, la nomination ne part pas"
     Le message va au **contact principal** du partenaire ; à défaut, au signataire de
     l'accord, puis au contact de l'accord, puis à un coordinateur du partenaire déjà sur
