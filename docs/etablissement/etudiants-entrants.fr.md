@@ -99,6 +99,10 @@ L'accès s'ouvre dès que **la nomination est acceptée chez vous**, que l'étud
 par une nomination ou par un [import](#importer-des-entrants-dans-une-session-daccueil). Une
 nomination encore en attente de votre réponse n'en donne pas : acceptez-la d'abord.
 
+![La fiche d'un étudiant entrant, menu ouvert](../assets/screenshots/entrant-actions-acces.png)
+
+*La fiche d'un étudiant entrant, menu ouvert : l'accès ayant déjà été envoyé, le bouton propose **Resend access**.*
+
 !!! note "C'est bien vous qui l'ouvrez, pas son école d'origine"
     L'étudiant appartient au dossier de son établissement d'origine, mais **l'accès à votre
     espace vient de vous**. Votre périmètre s'applique : un rôle limité à un campus ouvre

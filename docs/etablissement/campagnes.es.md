@@ -334,6 +334,10 @@ ocho. El destinatario recibe en él un **acceso a su propio espacio**, creado si
 invitación aparte: allí encuentra los expedientes que usted le envía y su ficha, nunca el
 resto de su espacio.
 
+![El menú de acciones de la campaña](../assets/screenshots/campagne-actions-ewp.png)
+
+*El menú de la campaña: *EWP Dashboard file* para las nominaciones, *EWP Dashboard OLA file* para los acuerdos de estudios de las nominaciones aceptadas.*
+
 !!! warning "Sin un contacto localizable, la nominación no sale"
     El mensaje va al **contacto principal** del socio; en su defecto, al firmante del
     acuerdo, luego al contacto del acuerdo, y después a un coordinador del socio que ya

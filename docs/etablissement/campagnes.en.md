@@ -315,6 +315,10 @@ eight. The recipient receives an **access to their own space**, created without 
 invitation: they find there the files you send them and your fiche, never the rest of your
 space.
 
+![The campaign actions menu](../assets/screenshots/campagne-actions-ewp.png)
+
+*The campaign menu: *EWP Dashboard file* for nominations, *EWP Dashboard OLA file* for the learning agreements of accepted nominations.*
+
 !!! warning "With no reachable contact, the nomination does not go out"
     The message goes to the partner's **main contact**; failing that, to the agreement's
     signatory, then to the agreement's contact. If none of the three is filled in, the

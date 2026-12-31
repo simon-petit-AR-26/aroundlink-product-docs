@@ -74,6 +74,10 @@ selección de año; sin él, salen todos los años.
 La misma entrada existe en la lista de [estudiantes entrantes](etudiants-entrants.md): la
 columna de sentido distingue los dos.
 
+![El menú Import / Export abierto en *Erasmus+ mobility report*](../assets/screenshots/etudiants-export-erasmus.png)
+
+*El menú **Import / Export** abierto en *Erasmus+ mobility report*: la descripción bajo la entrada recuerda lo que contiene el libro.*
+
 !!! note "Una fecha ausente sigue siendo una casilla vacía"
     Las fechas vienen primero de las llegadas y salidas **certificadas**, luego de las
     fechas del contrato de estudios, y después de la ventana de referencia del periodo. Si

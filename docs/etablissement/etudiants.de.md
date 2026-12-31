@@ -75,6 +75,10 @@ Jahresauswahl; ohne ihn gehen alle Jahre hinaus.
 Denselben Eintrag gibt es auf der Liste der [eingehenden
 Studierenden](etudiants-entrants.md): Die Richtungsspalte unterscheidet die beiden.
 
+![Das Menü Import / Export, geöffnet auf *Erasmus+ mobility report*](../assets/screenshots/etudiants-export-erasmus.png)
+
+*Das Menü **Import / Export**, geöffnet auf *Erasmus+ mobility report*: Die Beschreibung unter dem Eintrag nennt den Inhalt der Arbeitsmappe.*
+
 !!! note "Ein fehlendes Datum bleibt eine leere Zelle"
     Die Daten stammen zuerst aus den **bestätigten** Ankünften und Abreisen, dann aus den
     Daten der Lernvereinbarung, dann aus dem Referenzfenster des Zeitraums. Gibt es nichts
